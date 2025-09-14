@@ -1,0 +1,1 @@
+> Create a table estimating your costs, eg cloud. If you get free compute, include this in a separate column. 
