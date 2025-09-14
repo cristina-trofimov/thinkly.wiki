@@ -1,3 +1,6 @@
+> Describe in bullet points or max one paragraph the most significant risk to the project. Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence)
+
+
 1. ### Infrastructure complexity 
 - (hosting, scaling, and maintaining an online judge system is challenging) 
 - Mitigation: Start with existing open-source judging tools (e.g., Sphere Engine, DomJudge backend), then customize UI and workflows for AlgoTime. Possibly look into using containers to run the code
