@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Home](Home)
-- [Project Overview](Project-Overview)
+- [Meeting Minutes](Meeting Minutes)
 - [Research Topics](Research-Topics)
     - [Topic A](Topic-A)
     - [Topic B](Topic-B)
