@@ -1,0 +1,13 @@
+.Main Section 1
+[%collapsible]
+====
+. link:./PageA[Page A]
+. link:./PageB[Page B]
+====
+
+.Main Section 2
+[%collapsible]
+====
+. link:./PageC[Page C]
+. link:./PageD[Page D]
+====
