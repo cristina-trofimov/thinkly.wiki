@@ -1,13 +1,16 @@
-.Main Section 1
+= Quick Access
+
+.Meeting Minutes
 [%collapsible]
 ====
-. link:./PageA[Page A]
-. link:./PageB[Page B]
+. link:./Friday, September 19th, 2025[Friday, September 19th, 2025]
+. link:./Overview[Project Overview]
+. link:./FAQ[FAQ]
 ====
 
-.Main Section 2
+.Research Topics
 [%collapsible]
 ====
-. link:./PageC[Page C]
-. link:./PageD[Page D]
+. link:./TopicA[Topic A]
+. link:./TopicB[Topic B]
 ====
