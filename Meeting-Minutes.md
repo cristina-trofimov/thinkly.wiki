@@ -8,17 +8,16 @@
 
 # Friday, September 19th, 2025
 
-### Atendance
+**Atendance**  
 Ovyia,Nao, Cristina, Mid, Jackson, Lawrence, Boudour, Brandon, Constance, Julia, Renaud (stakeholder), Paulina (stakeholder)
 
-### Absent
+**Absent**  
 No one 
 
-### Note taker
+**Note taker(s)**  
 Constance & Brandon 
 
-### Notes: 
-
+**Notes**  
 - Want an alternative website that can be personalized instead of using Leetcode
     - Want to keep features from Leetcode like runtime tracking
     - Must be secured
@@ -46,7 +45,7 @@ Constance & Brandon
     - Community features like Leaderboards (might become core in the future)
     - Announcements pop-up in real-time
 
-### Action items
+**Action items**  
 - Riddles will be sent after the first competition (to avoid any leaks), so after October 11th
 - They agreed to have a different name to AlgoTime. We’ll send ideas so that Alex can see it
 > Update : The name was determined to be **Thinkly**
