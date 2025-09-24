@@ -66,8 +66,6 @@ No one
 **Note taker(s)**  
 Constance & Brandon 
 
-**Notes**  
-- 
+**Notes**
 
-**Action items**  
-- 
+**Action items**
