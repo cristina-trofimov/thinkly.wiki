@@ -52,4 +52,22 @@ Constance & Brandon
 - Research on the choice of the judging tool, it needs to actually check the graph 
 
 
+_______________________________________________________________________________________________________________________________
 
+
+# Friday, September 19th, 2025
+
+**Atendance**  
+Ovyia,Nao, Cristina, Mid, Jackson, Lawrence, Boudour, Brandon, Constance, Julia, Renaud (stakeholder), Paulina (stakeholder)
+
+**Absent**  
+No one 
+
+**Note taker(s)**  
+Constance & Brandon 
+
+**Notes**  
+- 
+
+**Action items**  
+- 
