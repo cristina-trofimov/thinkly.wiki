@@ -51,9 +51,9 @@ Constance & Brandon
 > Update : The name was determined to be **Thinkly**
 - Research on the choice of the judging tool, it needs to actually check the graph 
 
-***
 
-#Wednesday, October 1st, 2025
+
+***#Wednesday, October 1st, 2025
 
 **Attendance**
 Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Renaud(Stakeholder), Alex(Stakeholder)
@@ -81,7 +81,7 @@ Constance worked on Architecture
     - On main page we should have a live view of the leaderboard - under the header and description 
     - Have a setting to freeze/hide the leaderboard during the last 30 minutes, or when chosen. Essentially, delay the reveal of winners. 
     - Two types of competition time setting.(Between both types prioritize fixed time competitions)
-    1. Attempt the task within a timeframe given a specific amount of time. 
+    1. Attempt the task within a timeframe given a specific amount of time. <br>
     _Ex: Competition available from 9-5, you have 2 hours to complete as many challenges as possible_
     2. Competition is available for a fixed amount of time, and the best score wins. 
     - Currently:  Everyone is in one room and they all start at the same time
