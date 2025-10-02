@@ -50,3 +50,50 @@ Constance & Brandon
 - They agreed to have a different name to AlgoTime. We’ll send ideas so that Alex can see it
 > Update : The name was determined to be **Thinkly**
 - Research on the choice of the judging tool, it needs to actually check the graph 
+
+#Wednesday, October 1st, 2025
+
+**Attendance**
+Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Renaud(Stakeholder), Alex(Stakeholder)
+
+**Absent**
+Brandon, Cristina, Lawrence 
+
+**Note Taker(s)**
+Oviya 
+
+**Notes**
+Constance worked on Architecture 
+
+- Overview of Figma Mockups till now and our questions 
+> * Do we want 2 separate accounts? 
+> > No, one account for AlgoTime and Competitions.
+> * Do we want a calendar feature? 
+> > Yes, Could be interesting having it on the top banner 
+
+- Possible Features 
+* > We should display a leaderboards while coding
+* > We should not use memory usage while calculating the scores
+* > Use number of attempts and time to determine the scores
+* > Stakeholder said to refer to Kattis website to get an idea of scoreboard and other possible features 
+* > On main page we should have a live view of the leaderboard - under the header and description 
+* > Have a setting to freeze/hide the leaderboard during the last 30 minutes, or when chosen. Essentially, delay the reveal of winners. 
+* > Two types of competition time setting.
+> > 1. Attempt the task within a timeframe given a specific amount of time. 
+> > > Ex: Competition available from 9-5, you have 2 hours to complete as many challenges as possible
+> > 2. Competition is available for a fixed amount of time, and the best score wins. 
+> > > Between both types prioritize fixed time competitions
+- Currently:  Everyone is in one room and they all start at the same time
+
+
+- Infrastructure
+* > > They do not already have servers
+* > > Max number of people in a competition is 100
+* > > Monthly Budget is 50$
+* > > Prefer cloud based
+* > > Prefer to not school for server
+**Action Items**
+- Meeting 4th of October, to go over features and determine story points with the team ->Finish user stories by then
+- Meeting with stakeholder next Tuesday, Oct 7th to finalize features 
+- Send Alex list of features on the 6th 
+
