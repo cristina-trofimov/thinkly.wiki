@@ -51,6 +51,30 @@ Constance & Brandon
 > Update : The name was determined to be **Thinkly**
 - Research on the choice of the judging tool, it needs to actually check the graph 
 
+# Wednesday, September 24th, 2025
+**Attendance**
+Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Cristina, Lawrence , Renaud(Stakeholder), 
+
+**Absent**
+Brandon
+
+**Note Taker(s)**
+Constance, Oviya
+
+**Notes**
+- Went over general features and discussed those that were relevant
+- Verified List done by Tina
+- Separateed action items for next week 
+
+**Action Items**
+- Figma Mockups - Boudour, Julia, Midhurshaan 
+- Setting up Pipelines - Nao 
+- Architecture - Constance
+- User Stories - Cristina, Jackson
+- Personas - Oviya 
+
+
+
 # Wednesday, October 1st, 2025
 
 **Attendance**
