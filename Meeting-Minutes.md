@@ -51,9 +51,7 @@ Constance & Brandon
 > Update : The name was determined to be **Thinkly**
 - Research on the choice of the judging tool, it needs to actually check the graph 
 
-
-
-###Wednesday, October 1st, 2025
+# Wednesday, October 1st, 2025
 
 **Attendance**
 Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Renaud(Stakeholder), Alex(Stakeholder)
