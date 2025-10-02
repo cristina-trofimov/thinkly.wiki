@@ -53,7 +53,7 @@ Constance & Brandon
 
 
 
-***#Wednesday, October 1st, 2025
+###Wednesday, October 1st, 2025
 
 **Attendance**
 Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Renaud(Stakeholder), Alex(Stakeholder)
