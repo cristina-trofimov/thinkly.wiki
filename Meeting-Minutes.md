@@ -118,6 +118,6 @@ Constance worked on Architecture
 
 **Action Items**
 - Meeting 4th of October, to go over features and determine story points with the team ->Finish user stories by then
-- Meeting with stakeholder next Tuesday, Oct 7th to finalize features 
+- Meeting with stakeholder next Tuesday, Oct 8th at 8pm to finalize features 
 - Send Alex list of features on the 6th 
 
