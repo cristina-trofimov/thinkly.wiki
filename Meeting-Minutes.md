@@ -121,3 +121,102 @@ Constance worked on Architecture
 - Meeting with stakeholder next Tuesday, Oct 8th at 8pm to finalize features 
 - Send Alex list of features on the 6th 
 
+# Saturday, October 4th, 2025
+**Atendance:** Cristina, Jackson, Julia, Lawrence, Mid, Nao, Oviya, Brandon <br>
+**Absent:** Boudour, Constance <br>
+**Note taker:** Nao, Oviya <br>
+**Notes:** 
+Today we are doing planning poker <br> <br>
+
+### Issues done: (FORMAT: issues number - notes) <br> <br>
+
+- Parent: #5 - Admin operation  <br>
+    - #32 - Quick issue and doesnt have too much impact <br>
+    - #33 - <br>
+    - #34 - <br>
+    - #35 - The riddles will be considered as any other questions for us <br>
+    - #36 - <br><br>
+
+
+- Parent: #7 - Scoreboard<br>
+    - #17 - scoreboard will auto update every minute regardless of what. We will not use a  cache database so we are limited in how often and how quick to update<br>
+    - #18 - Static leader board.<br>
+    - #8 -  we are unsure this issue needs to exist, we will ask stakeholder next time<br><br>
+
+
+- Parent #12- Authentification & Accounts<br>
+    - #19 - Email sign up: user can choose any email they want (conU mail, gmail, ect.)<br>
+    - #20 - Login & logout sessions: <br>
+    - #21 - Admin vs user login: 1 login and it redirects to correct type (user, admin)<br><br>
+
+- Parent #14- Competition Vue<br>
+    - #22: Competition vue admin<br>
+    - #23:Competition vue user<br>
+
+- Parent #15 - riddle locks<br>
+    - #24: high prio because audio is heavy, issues is a nice to have<br>
+    - #25: same as question management<br><br>
+
+- Parent #16 - Community Tools<br>
+    - #26: post forms, add to issue: report to admin button if they wish to report the post<br>
+    - #27: unsure of exact format (visually)<br><br>
+
+- Stand alone issues<br>
+    - #13: all documentation for databases ( we will add an issue for implementing the db)<br>
+
+### other notes
+
+- For DB issues
+    - 1 issue for schema
+    - 1 issue for actual implementation
+- add screenshots of figma to all  ui issues
+
+- What patterns to use: observer (notifs), consumer producer ( when one thing update then everything elser that follows will)
+
+- Cristina will start more of a timeline for all issues: exp: issues in progress for the ones for this iteration, visual planning for next sprints (roadmap)
+
+### Questions for Stakeholders:
+1- do they only want notification in the app or also via email/phone message<br>
+2- ask about issues 8: export leaderboard<br>
+3- do we want history of leaderboard? <br>
+4- Deployment plan<br>
+5- what exactly are the notifications  <- asked on discord<br>
+
+### Questions: for release notes
+Estimate how much you would charge the stakeholder for this iteration:  what do they mean
+-> ask the teacher: does he mean how much we paid in $$ or about our labour?
+For now we will leave as how much we paid ( 0$ in iteration 1 but we will link the budget)
+
+**Action items:**
+
+### TO-DO  <br>
+- Flow Diagram, Sequence diagrams, Domain Model  <br>
+- Db Schemas  <br>
+- Look into design patterns  <br>
+- Finish up the mockups and paste them in their corresponding issues <br>
+- Fill up the wikis  <br>
+    - Architecture and class diagram  <br>
+    - Deployment  <br>
+    - Missing knowledge (whenever research is done) not a to-do <br>
+    - Name conventions <br>
+    - Security (Constance) <br>
+- Look into launch darkly  <br> <br>
+
+### split
+- Mids: finish mockups 
+- Jackson: finish issues, Diagrams
+- Julia: Diagrams
+- Brandon: DB schemas, commit naming research
+- Nao: DB notifications, look into Postgres and setting up Railway.app
+- Boudour: Deployment and name conventions wiki (steal a popular naming convention, 1 for react and 1 for python)
+- Lawrence: SonarQube
+- Oviya: diagrams
+- Constance: judge0, security wiki
+- Cristina: planning for next few sprints (Backlog)
+
+
+
+
+
+
+
