@@ -1,6 +1,6 @@
 > What is your plan for making your system secure? 
 
-Let's observe the OWASP 2021 and analyze which vulnerability is the most relevant and how we will handle them. 
+Let's observe the OWASP 2021 and analyze which vulnerabilities are the most relevant and how we will handle them. 
 
 # Injection
 
