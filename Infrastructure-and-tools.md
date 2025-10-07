@@ -17,11 +17,11 @@
 * Pytest (Testing framework for backend)
 * FastAPI-CORS Middleware (For secure cross-origin requests between frontend and backend)
 
-### React/Typescript frameworks:
+### UI frameworks/tools:
 
 * React with TypeScript
-* ____ (UI styling)
-* ____ (component library)
+* Shadcn component library 
+* Tailwind : CSS framework for inline styling
 * CodeMirror/Monaco Editor (in-browser IDE) MAYBE
 * Jest + React Testing Library (Testing frameworks for frontend)
 * Cypress (end-to-end testing)
