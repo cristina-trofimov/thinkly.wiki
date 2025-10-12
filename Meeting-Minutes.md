@@ -216,9 +216,75 @@ For now we will leave as how much we paid ( 0$ in iteration 1 but we will link t
 - Constance: judge0, security wiki
 - Cristina: planning for next few sprints (Backlog)
 
+# Saturday, October 8th, 2025
+
+**Atendance:** Cristina, Jackson, Julia, Mid, Nao, Oviya, Brandon, Constance, Boudour, Lawrence, Renaud(Stakeholder), Alex(Stakeholder)<br>
+**Absent:** None <br>
+**Note taker:** Julia, Oviya <br>
+**Notes:** 
+
+General Questions:<br>
+- Did we want a history for the leaderboard?: competition page shows upcoming or current, and the bottom could have “show past competition button”/”show more”. <br>
+
+> > Ideally, all competition history. Past contest: default leaderboard top 5, but can see all, also show questions<br>
+
+- Make the leaderboard copyable into an Excel sheet (cells are copied) or make export csv if easier. Copy paste more user-friendly
+
+- Email: “Competition starts in 1 day, are you interested?”, send an email 5 min before a competition to everyone with an account and after the competition
+- Toggle: sends notification -> to decide if they want to send a notif or not
+- While making the competition: name, date, time, location -> go into email template
+- Automate template - redirect to page. When you get an email it redirects you to the page
+- Show upcoming competitions (dates,) and past comps buttons on the same page
+- At the bottom there's a button to see past competition which opens a new page 
+- Hacker rank competition: they use DSL to format a question for many languages -> NOT RECOMMENDED FINALLY -> don't support day datatypes
+
+Overview of all the issues: <br>
+
+Chats: <br>
+- No need to have chats, threads are okay to have 
+
+Riddles: <br>
+- Some questions not part of comp could also have a riddle lock (have the option to add one)
+- Competitions may or may not have a riddle
+- Competitions could have 1 or more questions. Add toggle for “must be completed before moving on”
+- Changed attempts limited on issue #15 Riddle locks 
+
+Competition Setup:<br>
+- If there are 1 or more competitions, click on them, then show when it starts, otherwise say available now.
+- Click join, and see the competition dashboard
+- Can we rename to question view and then competition view - issue #14
+- When you click the competition, it says upcoming then it gives a description.
+- If it is competition time, when you open, you click join. At the top you'll see a leaderboard, a list of questions, a description of the - competition (room details, welcome message, general info)
+- There is a fixed start time
+- Once competition finished no one can edit
+- Cooldown period for riddles
+
+Roles:<br>
+- 3 roles: generic user roles, admin, owner
+- Admin vs owner: owner can assign and unassign admins
+- Only one owner
+
+Pages:<br>
+- My account page: Number of competitions you completed, how many competitions you won, if possible also link to the questions that you completed
+- Calendar View Page 
+- Home page: It has questions tab-home page (all questions), algotime tab, competitions tab, stats tab/profile (4 tabs total)
+
+Scoreboard:<br>
+- You track time, score of competitions, number of questions completed, number of questions completed and when it was completed
+
+Admin Pages: <br>
+- Admins should be able to go in user and do crud, can update competition and do crud 
+
+What does the admin submit when making a competition? <br>
+- Define function signature, this function takes in these parameters, bla bla, then upload test cases, the rest should work for different languages 
+
+
+Interesting to look at from stakeholders 
+Algolounge GitHub -> public -> questions -> will see how they handle questions
 
 
 
 
 
 
+***
