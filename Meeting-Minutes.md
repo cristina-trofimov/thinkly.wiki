@@ -279,7 +279,7 @@ What does the admin submit when making a competition? <br>
 - Define function signature, this function takes in these parameters, bla bla, then upload test cases, the rest should work for different languages 
 
 
-Interesting to look at from stakeholders 
+Interesting to look at from stakeholders :
 Algolounge GitHub -> public -> questions -> will see how they handle questions
 
 
