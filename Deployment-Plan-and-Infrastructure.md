@@ -149,6 +149,15 @@ After deployment, verify the system’s stability and user accessibility:
 <li>Basic maintenance guide for future volunteers</li>
 </ul>
 <hr>
+<html><head></head><body><h1>Deployment Record</h1>
+<p>Track all deployments across environments with details, status, and any issues encountered.</p>
+
+Date | Version | Environment | Deployed By | Status | Changes/Features | Issues | Rollback
+-- | -- | -- | -- | -- | -- | -- | --
+TBD |TBD| TBD | TBD | TBD | TBD | TBD | TBD
+
+
+</pre>
 
 
 
