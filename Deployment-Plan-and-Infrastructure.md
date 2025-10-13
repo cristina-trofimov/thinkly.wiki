@@ -28,6 +28,45 @@ SECRET_KEY=&lt;to be filled later&gt;
 ENVIRONMENT=&lt;to be filled later&gt;
 </code></pre>
 
+<html><head></head><body><h1>Deployment Plan</h1>
+<h2>Pre-deployment checklist</h2>
+Before deploying any release, ensure the following items are completed:
+<ul>
+<li>[ ] All code merged into _main_ branch (or release branch if applicable)</li>
+<li>[ ] CI/CD pipelines successfully pass build</li>
+<li>[ ] End-to-end tests (Cypress) passing </li>
+<li>[ ] No critical bugs or security vulnerabilities</li>
+<li>[ ] Stakeholders have signed off on current sprint features</li>
+</ul>
+<h2>Deployment Procedure</h2>
+Step-by-step instructions for deploying a release:
+<ul>
+<li>[ ] Take a backup of the production database.</li>
+<li>[ ] Set environment variables for production on Vercel and Railway.</li>
+<li>[ ] Ensure Docker containers (Judge0) are running correctly.</li>
+<li>[ ] Push backend changes to Railway production branch.</li>
+<li>[ ] Run database migrations.</li>
+<li>[ ] Deploy frontend build to Vercel production.</li>
+</ul>
+<h2>Post-Deployment checklist</h2>
+After deployment, verify the system’s stability and user accessibility:
+<ul>
+<li>[ ] Monitor logs and dashboards for any anomalies.</li>
+<li>[ ] Check system health (frontend, backend & database queries) </li>
+<li>[ ] Post release notes on GitHub (tag the new version  e.g: v1.0.0, v1.1.0) </li>
+<li>[ ] Check system health (frontend, backend & database queries) </li>
+<li>[ ] Update team and stakeholders on team Discord  </li>
+<li>[ ] Send URL to alpha/beta users when applicable  </li>
+</ul>
+<h2>Rollback Strategy</h2>
+<p>In case of critical issues during any release phase:</p>
+<ol>
+<li><strong>Immediate Actions</strong>: Notify users, revert to previous stable deployment, document issue</li>
+<li><strong>Communication</strong>: Share post-mortem with stakeholders and timeline for fix</li>
+<li><strong>Recovery</strong>: Fix in staging, conduct regression testing, re-deploy the updated version</li>
+</ol>
+<hr>
+
 <html><head></head><body><h1>Deployment Diagram</h1>
 <img width="1201" height="1744" alt="image" src="https://github.com/user-attachments/assets/fb72191e-7367-4db4-b5ff-e8f24fde6727" />
 
@@ -68,7 +107,7 @@ ENVIRONMENT=&lt;to be filled later&gt;
 <li><strong>Access</strong>: Invitation-only, email whitelist</li>
 </ul>
 <hr>
-<h2>Phase 3: Beta Release (Concordia Students)</h2>
+<h2>Phase 3: Beta Release </h2>
 <p><strong>Timeline</strong>: Iteration 10 - Due February 23rd<br>
 <strong>Audience</strong>: Around 30 friends and peers in CS/SOEN programs at Concordia<br>
 <strong>Purpose</strong>: Real-world validation with target users who represent typical AlgoTime participants</p>
@@ -102,21 +141,13 @@ ENVIRONMENT=&lt;to be filled later&gt;
 <li>[ ] Privacy policy and terms of service</li>
 </ul>
 <h3>Handoff Plan for SCS Concordia</h3>
-<p>Since the team will be graduating, the platform will be handed off to SCS Concordia with:</p>
+<p>Since the team will be graduating, the platform will be handed off to SCS Concordia with the following:</p>
 <ul>
 <li>Complete documentation (deployment, troubleshooting, user guides)</li>
 <li>Admin access and credentials</li>
 <li>Railway/Vercel project ownership transfer</li>
 <li>Basic maintenance guide for future volunteers</li>
 </ul>
-<hr>
-<h2>Rollback Strategy (All Phases)</h2>
-<p>In case of critical issues during any release phase:</p>
-<ol>
-<li><strong>Immediate Actions</strong>: Notify users, revert to previous stable deployment, document issue</li>
-<li><strong>Communication</strong>: Share post-mortem with stakeholders and timeline for fix</li>
-<li><strong>Recovery</strong>: Fix in staging, conduct regression testing, re-deploy the updated version</li>
-</ol>
 <hr>
 
 
