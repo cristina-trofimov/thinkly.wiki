@@ -4,3 +4,5 @@ Put in your highlevel arch diagram (ie the major components)
 <img width="1111" height="819" alt="image" src="https://github.com/user-attachments/assets/6ea8b3d9-55a4-4825-a8bd-a35b6d146abe" />
 <img width="1786" height="852" alt="image" src="https://github.com/user-attachments/assets/edcb811a-4f15-4846-811e-1abf8acda25b" />
 
+## ER Diagram
+<img width="650" height="409" alt="image" src="https://github.com/user-attachments/assets/f5ebfa78-0c3d-4bfe-a921-01959a35cf4f" />
