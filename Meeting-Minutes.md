@@ -294,7 +294,7 @@ Constance, Julia
 **Note Taker(s)**
 Midhurshaan 
 
-**Notes:** <br><br>
+**Notes:** <br>
 Finished DB schemas
 Need to add them to Wiki
 Need to modify class diagrams
@@ -314,7 +314,7 @@ Questions:
 Do we want to have google login
 We will assume tht we do
 
-**Action items: **  <br>
+**Action items:**  <br>
 TODO:
 - Jackson -> issue #34
 - Boudour and Julia -> issue #33
