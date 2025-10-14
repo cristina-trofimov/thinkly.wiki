@@ -284,6 +284,46 @@ Algolounge GitHub -> public -> questions -> will see how they handle questions
 
 
 
+# Monday, October 13, 2025
+**Attendance**
+Midhurshaan, Tina, Boudour, Brandon, Jackson, Lawrence, Nao, Oviya
+
+**Absent** 
+Constance, Julia
+
+**Note Taker(s)**
+Midhurshaan 
+
+**Notes** 
+Finished DB schemas
+Need to add them to Wiki
+Need to modify class diagrams
+Make stakeholder requested changes
+Make sequence diagrams
+Finished mockups on figma
+Update the images attached to issues on github
+Make sub-tasks for DB or increase story points
+Max number of people = 100 (in a competition)
+We could have more accounts than tht
+Email sending
+One the day before
+One the day after
+Add a component for adding questions in dashboard, they want a bank of questions where they can assign questions to specific competitions
+Make iterations end on sundays to not get overdue for iterations
+Questions:
+Do we want to have google login
+We will assume tht we do
+
+TODO:
+- Jackson -> issue #34
+- Boudour and Julia -> issue #33
+- mid -> issue #36 (Hard-code stuff for now)
+  - also update the screenshots in the issues
+- brandon, nao -> DB
+- constance -> judge0
+-Law->Frontend
+- Ovi -> UI for home page
+- Tina -> google sign in
 
 
 
