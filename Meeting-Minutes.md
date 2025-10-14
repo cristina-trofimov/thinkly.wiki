@@ -125,10 +125,10 @@ Constance worked on Architecture
 **Atendance:** Cristina, Jackson, Julia, Lawrence, Mid, Nao, Oviya, Brandon <br>
 **Absent:** Boudour, Constance <br>
 **Note taker:** Nao, Oviya <br>
-**Notes:** 
+**Notes:**  <br>
 Today we are doing planning poker <br> <br>
 
-### Issues done: (FORMAT: issues number - notes) <br> <br>
+***Issues done: (FORMAT: issues number - notes)*** <br> <br>
 
 - Parent: #5 - Admin operation  <br>
     - #32 - Quick issue and doesnt have too much impact <br>
@@ -164,7 +164,7 @@ Today we are doing planning poker <br> <br>
 - Stand alone issues<br>
     - #13: all documentation for databases ( we will add an issue for implementing the db)<br>
 
-### other notes
+***other notes***
 
 - For DB issues
     - 1 issue for schema
@@ -175,7 +175,7 @@ Today we are doing planning poker <br> <br>
 
 - Cristina will start more of a timeline for all issues: exp: issues in progress for the ones for this iteration, visual planning for next sprints (roadmap)
 
-### Questions for Stakeholders:
+***Questions for Stakeholders:*** <br>
 1- do they only want notification in the app or also via email/phone message<br>
 2- ask about issues 8: export leaderboard<br>
 3- do we want history of leaderboard? <br>
@@ -184,14 +184,14 @@ Today we are doing planning poker <br> <br>
 
 > answers:<br> 1- emails <br> 2- export as a table when looking at the leaderboard to be able to cleanly paste else export as excel <br> 3- see past competitions buttons in show past competition: NICE TO HAVE, all competition history with all placements (by default show 5 and then expand to see everyone) also nice to show the questions <br> 4- test it internally within algo time <br> 5- sign up for competition notification (day before and 5 min before) by default - everyone with an account - on sign up: get notification yes/no (NICE TO HAVE). toggle is for send email or not about competition. BASIC TEMPLATE IS SEND AND THEN PUT HYPERLINK OR SMT IN EMAIL SO THEY GET MORE INFO OR PUT EVERYTHING IN EMAIL. ADMIN DOESNT NEED TO WRITE THE EMAIL. (see meeting notes for 8 september)
 
-### Questions: for release notes
+***Questions: for release notes***
 Estimate how much you would charge the stakeholder for this iteration:  what do they mean
 -> ask the teacher: does he mean how much we paid in $$ or about our labour?
 For now we will leave as how much we paid ( 0$ in iteration 1 but we will link the budget)
 
 **Action items:**
 
-### TO-DO  <br>
+***TO-DO***  <br>
 - Flow Diagram, Sequence diagrams, Domain Model  <br>
 - Db Schemas  <br>
 - Look into design patterns  <br>
@@ -204,7 +204,7 @@ For now we will leave as how much we paid ( 0$ in iteration 1 but we will link t
     - Security (Constance) <br>
 - Look into launch darkly  <br> <br>
 
-### split
+***split***
 - Mids: finish mockups 
 - Jackson: finish issues, Diagrams
 - Julia: Diagrams
