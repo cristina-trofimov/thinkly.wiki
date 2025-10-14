@@ -295,21 +295,23 @@ Constance, Julia
 Midhurshaan 
 
 **Notes:** <br>
-Finished DB schemas
-Need to add them to Wiki
-Need to modify class diagrams
-Make stakeholder requested changes
-Make sequence diagrams
-Finished mockups on figma
-Update the images attached to issues on github
-Make sub-tasks for DB or increase story points
-Max number of people = 100 (in a competition)
-We could have more accounts than tht
-Email sending
-One the day before
+Finished DB schemas<br>
+Need to add them to Wiki<br>
+Need to modify class diagrams<br>
+Make stakeholder requested changes<br>
+Make sequence diagrams<br>
+Finished mockups on figma<br>
+Update the images attached to issues on github<br>
+Make sub-tasks for DB or increase story points<br>
+Max number of people = 100 (in a competition)<br>
+We could have more accounts than tht<br>
+Email sending<br>
+One the day before<br>
 One the day after
-Add a component for adding questions in dashboard, they want a bank of questions where they can assign questions to specific competitions
+Add a component for adding questions in dashboard, they want a bank of questions where they can assign questions to specific competitions<br>
 Make iterations end on sundays to not get overdue for iterations
+<br><br>
+
 Questions:
 Do we want to have google login
 We will assume tht we do
