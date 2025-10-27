@@ -6,3 +6,7 @@ Put in your highlevel arch diagram (ie the major components)
 
 ## ER Diagram
 <img width="650" height="409" alt="image" src="https://github.com/user-attachments/assets/f5ebfa78-0c3d-4bfe-a921-01959a35cf4f" />
+
+##Sequence Diagrams 
+<img width="742" height="3512" alt="image" src="https://github.com/user-attachments/assets/d62865d1-d0b5-4aa3-8e2e-ed71ae4bcae4" />
+
