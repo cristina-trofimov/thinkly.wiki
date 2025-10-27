@@ -5,7 +5,7 @@ Put in your highlevel arch diagram (ie the major components)
 <img width="1786" height="852" alt="image" src="https://github.com/user-attachments/assets/edcb811a-4f15-4846-811e-1abf8acda25b" />
 
 ## ER Diagram
-<img width="650" height="409" alt="image" src="https://github.com/user-attachments/assets/f5ebfa78-0c3d-4bfe-a921-01959a35cf4f" />
+<img width="550" height="240" alt="image" src="https://github.com/user-attachments/assets/ca193b78-1c4c-4816-8431-a4145a31fe7b" />
 
 ##Sequence Diagrams 
 <img width="742" height="3512" alt="image" src="https://github.com/user-attachments/assets/d62865d1-d0b5-4aa3-8e2e-ed71ae4bcae4" />
