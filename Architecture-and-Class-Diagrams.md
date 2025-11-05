@@ -1,5 +1,5 @@
 ## Domain Model
-<img width="1226" height="730" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
+<img width="1000" height="550" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
 
 > Since our project uses Flask, which is a backend framework that doesn’t rely on object-oriented classes, a class diagram isn’t very applicable to our project. Instead, we created a domain model to represent our system.
 
@@ -20,8 +20,10 @@ The `Participation` entity tracks each user’s activity in a competition, inclu
 * **Catalogs and Enums:**
 `UserCatalog`, `ProblemCatalog`, and `LeaderboardCatalog` organize collections of users, problems, and leaderboards. Enums like `CodingLanguage` (Java, Python, C++, C#) and `SubmissionStatus` (Success, CompileError) define fixed categories used throughout the system.
 
+***
+
 ## Flow Diagrams
-<img width="1223" height="871" alt="SOEN490_diagrams-Flow Diagram-participant drawio" src="https://github.com/user-attachments/assets/395a078f-b57d-4e4a-84ee-96978a18ddbf" />
+<img width="1000" height="650" alt="SOEN490_diagrams-Flow Diagram-participant drawio" src="https://github.com/user-attachments/assets/395a078f-b57d-4e4a-84ee-96978a18ddbf" />
 
 This flow diagram illustrates the main user interactions within the system, as a participant, from signing up or logging in to participating in activities like solving problems or viewing results.
 
@@ -31,15 +33,19 @@ The process begins when the user opens the application. The system first checks 
 * **Leaderboard**, which displays user rankings and scores.
 * **Profile**, which allows users to view or edit their credentials and view their analytics.
 
-<img width="1524" height="871" alt="SOEN490_diagrams-Flow Diagram drawio (1)" src="https://github.com/user-attachments/assets/c0dfd6df-a042-40f2-a412-3f980a9b34fd" />
+<img width="1000" height="650" alt="SOEN490_diagrams-Flow Diagram drawio (1)" src="https://github.com/user-attachments/assets/c0dfd6df-a042-40f2-a412-3f980a9b34fd" />
 
 The flow diagram for the admin follows a similar structure to the user flow diagram. However, it includes additional functionalities specific to admins.
 
 Admins have access to an additional page:
 * **Admin Dashboard**, which provides CRUD (Create, Read, Update, Delete) operations for managing both participants and problems. They can also manage email announcements through that page.
 
+***
+
 ## ER Diagram
-<img width="550" height="240" alt="image" src="https://github.com/user-attachments/assets/ca193b78-1c4c-4816-8431-a4145a31fe7b" />
+<img width="850" height="540" alt="image" src="https://github.com/user-attachments/assets/ca193b78-1c4c-4816-8431-a4145a31fe7b" />
+
+***
 
 ## Sequence Diagrams 
 <img width="742" height="3512" alt="image" src="https://github.com/user-attachments/assets/d62865d1-d0b5-4aa3-8e2e-ed71ae4bcae4" />
