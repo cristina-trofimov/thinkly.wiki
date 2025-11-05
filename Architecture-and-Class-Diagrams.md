@@ -43,7 +43,7 @@ Admins have access to an additional page:
 ***
 
 ## ER Diagram
-<img width="11650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
+<img width="6650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
 
 
 ***
