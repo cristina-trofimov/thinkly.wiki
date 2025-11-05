@@ -43,7 +43,60 @@ Admins have access to an additional page:
 ***
 
 ## ER Diagram
+
+This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
+It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
+
 <img width="6650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
+
+---
+
+##  User & Authentication Layer
+
+| Entity | Description |
+|---------|--------------|
+| **User** | Core table storing platform users. Contains username, email, names, user preferences, password salt, and type (`user`, `admin`, or `owner`). |
+| **UserPreferences** | Linked 1-to-1 with User; holds customizable UI settings such as theme, notification toggles, and favourite programming language. |
+| **Session** | Manages authentication tokens (`jwt_token`), timestamps (`created_at`, `expires_at`), and active session states per user. |
+
+---
+
+## Question System
+
+| Entity | Description |
+|---------|--------------|
+| **BaseQuestion** | Base model for all questions. Includes basic information such as title, description, media, difficulty (`easy`, `medium`, `hard`), and solution fields. |
+| **QuestionTag** | Stores tags associated with each question for topic categorization, meant for filterization. |
+| **QuestionSet** | Groups all questions together [question bank] then separated into (e.g., weekly sets, themed challenges, comeptition questions). |
+| **algo_question_set** | Many-to-many junction linking algorithm questions to question sets. |
+| **AlgoTimeQuestion** | Extends `BaseQuestion` for “AlgoTime” mode questions, tracking a base score value. |
+
+---
+
+## Competition Layer
+
+| Entity | Description |
+|---------|--------------|
+| **Competition** | Represents a coding competition event. Includes fields like name, location, date, start/end times, and cooldown. |
+| **CompetitionQuestion** | Links specific questions to a competition, with a base score per question. |
+| **Participation** | Tracks user particpation per competition. |
+| **CompetitionQuestionStats** | Logs user metrics for analytics such as attempts, completion status, and scores. |
+| **UserResult** | Aggregates total score and rank per user in each competition. |
+| **Scoreboard** | Similar to `UserResult` but designed for leaderboard updates. |
+| **UserCooldown** | Manages per-user cooldowns after submissions (e.g., preventing repeated spam submissions). |
+
+---
+
+## Performance Tracking
+
+| Entity | Description |
+|---------|--------------|
+| **UserAnswer** | Stores each user’s submission text and timestamp per question. |
+| **UserAlgoTimeStats** | Tracks per-user performance for AlgoTime mode: number of attempts, best time, completion state, and awarded score. |
+
+---
+
+
 
 
 ***
