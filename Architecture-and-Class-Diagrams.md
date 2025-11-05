@@ -21,8 +21,22 @@ The `Participation` entity tracks each user’s activity in a competition, inclu
 `UserCatalog`, `ProblemCatalog`, and `LeaderboardCatalog` organize collections of users, problems, and leaderboards. Enums like `CodingLanguage` (Java, Python, C++, C#) and `SubmissionStatus` (Success, CompileError) define fixed categories used throughout the system.
 
 ## Flow Diagrams
-<img width="1111" height="819" alt="image" src="https://github.com/user-attachments/assets/6ea8b3d9-55a4-4825-a8bd-a35b6d146abe" />
-<img width="1786" height="852" alt="image" src="https://github.com/user-attachments/assets/edcb811a-4f15-4846-811e-1abf8acda25b" />
+<img width="1223" height="871" alt="SOEN490_diagrams-Flow Diagram-participant drawio" src="https://github.com/user-attachments/assets/395a078f-b57d-4e4a-84ee-96978a18ddbf" />
+
+This flow diagram illustrates the main user interactions within the system, as a participant, from signing up or logging in to participating in activities like solving problems or viewing results.
+
+The process begins when the user opens the application. The system first checks if the user already has an account. If no, the user proceeds to the **Sign Up page**, where they create an account. Once the account is successfully created, they can continue to log in. Otherwise, the user moves directly to the **Login page**. If the login attempt fails, they are prompted to try again. Successful login leads to the Home Page. From the **Home Page**, the user can access four pages: 
+* **AlgoTime**, which leads to the workshop area where users can solve practice problems, 
+* **Competitions Page**, which shows available competitions (If it’s not yet competition time, the system displays a countdown timer. If the competition is live, the user can start solving the riddle, then the coding question.
+* **Leaderboard**, which displays user rankings and scores.
+* **Profile**, which allows users to view or edit their credentials and view their analytics.
+
+<img width="1524" height="871" alt="SOEN490_diagrams-Flow Diagram drawio (1)" src="https://github.com/user-attachments/assets/c0dfd6df-a042-40f2-a412-3f980a9b34fd" />
+
+The flow diagram for the admin follows a similar structure to the user flow diagram. However, it includes additional functionalities specific to admins.
+
+Admins have access to an additional page:
+* **Admin Dashboard**, which provides CRUD (Create, Read, Update, Delete) operations for managing both participants and problems. They can also manage email announcements through that page.
 
 ## ER Diagram
 <img width="550" height="240" alt="image" src="https://github.com/user-attachments/assets/ca193b78-1c4c-4816-8431-a4145a31fe7b" />
