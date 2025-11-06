@@ -1,7 +1,7 @@
 ## Domain Model
 
 This diagram illustrates the key entities and relationships that define our system’s core structure.
-Since our project is built with Flask, a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t fully applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
+Since our project is built with a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t fully applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
 
 <img width="1000" height="550" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
 
