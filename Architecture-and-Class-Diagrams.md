@@ -1,4 +1,5 @@
 ## Domain Model
+
 This diagram illustrates the key entities and relationships that define our system’s core structure.
 Since our project is built with Flask, a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t fully applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
 
@@ -122,5 +123,37 @@ It captures entities related to **users**, **competitions**, **questions**, and 
 
 
 ## Sequence Diagrams 
-<img width="742" height="3512" alt="image" src="https://github.com/user-attachments/assets/d62865d1-d0b5-4aa3-8e2e-ed71ae4bcae4" />
+
+These diagrams illustrate the step-by-step interactions between users and the system for key workflows within the web application.
+
+
+### AlgoTime User Participating at AlgoTime
+
+This sequence shows how a user engages with the AlgoTime workshotmode, from logging in to submitting solutions.
+
+<img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AlgotimeUserInAlgotime drawio" src="https://github.com/user-attachments/assets/b3f11b34-517d-4a4c-8c7b-53df8016f452" />
+
+| Step | Description |
+|---------|--------------|
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | User provides login credentials to the system. |
+
+
+### Admin Manipulating a Question
+
+<img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AdminManipulatingQuestion drawio" src="https://github.com/user-attachments/assets/6f77db5c-cd6a-4d0d-a284-5765592a72cc"/>
+
+### User Starting a Competition
+
+<img width="500" height="650" alt="SOEN490_diagrams-Sequence Diagram-UserStartingComp drawio" src="https://github.com/user-attachments/assets/cb79f0ab-af19-40f2-9aae-993f03fd47bb" />
+
+### Admin Publishing a Competition
+
+<img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AdminPublishingComp drawio" src="https://github.com/user-attachments/assets/57d0f857-4f7f-450a-919a-9f37f41a8ec4" />
 
