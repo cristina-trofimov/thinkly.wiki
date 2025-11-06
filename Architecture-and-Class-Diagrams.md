@@ -142,7 +142,17 @@ This sequence shows how a user engages with the AlgoTime workshotmode, from logg
 
 ### Admin Manipulating a Question
 
+This sequence demonstrates how an administrator manipulates questions in the system.
+
 <img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AdminManipulatingQuestion drawio" src="https://github.com/user-attachments/assets/6f77db5c-cd6a-4d0d-a284-5765592a72cc"/>
+
+| Step | Description |
+|---------|--------------|
+| **1. Login** | The admin provides login credentials to the system, and the system displays the **Home Page** with an option to navigate to the **Admin Dashboard** tab after successful authentication. Questions are displayed on the dashboard for the user. New questions appear during AlgoTime. |
+| **2. Manage Questions** | The admin navigates to the **Admin Dashboard** and clicks on the link to manage questions, where the system presents the list of existing questions. |
+| **3. Question Creation** | The admin clicks on the **new** button and fills out the form that the system presents to them. When done, the admin clicks on save, and the system redirects them to the page with the list of existing questions. |
+| **4. Question Manipulation Options** | The admin clicks on the three dots button, opening the action menu to manipulate questions. The system presents the choices to modify, delete, add to a competition, and add to the bank of questions in an AlgoTime workshop. |
+
 
 ### User Starting a Competition
 
