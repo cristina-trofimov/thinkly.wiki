@@ -135,14 +135,9 @@ This sequence shows how a user engages with the AlgoTime workshotmode, from logg
 
 | Step | Description |
 |---------|--------------|
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
-| **1. Login** | User provides login credentials to the system. |
+| **1. Login** | The user provides login credentials to the system, and the system displays the **Home Page** dashboard after successful authentication. Questions are displayed on the dashboard for the user. New questions appear during AlgoTime. |
+| **2. Question Selection** | The user selects and clicks on a question, and the system opens the coding view for it. |
+| **3. Question Submission** | The user submits a solution to the question. If the solution is a success, the system returns to the user their statistics and a place on the leaderboard. Otherwise, the system returns an error message. |
 
 
 ### Admin Manipulating a Question
