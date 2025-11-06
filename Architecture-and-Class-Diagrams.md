@@ -148,7 +148,7 @@ This sequence demonstrates how an administrator manipulates questions in the sys
 
 | Step | Description |
 |---------|--------------|
-| **1. Login** | The admin provides login credentials to the system, and the system displays the **Home Page** with an option to navigate to the **Admin Dashboard** tab after successful authentication. Questions are displayed on the dashboard for the user. New questions appear during AlgoTime. |
+| **1. Login** | The admin provides login credentials to the system, and the system displays the **Home Page** with an option to navigate to the **Admin Dashboard** tab after successful authentication. |
 | **2. Manage Questions** | The admin navigates to the **Admin Dashboard** and clicks on the link to manage questions, where the system presents the list of existing questions. |
 | **3. Question Creation** | The admin clicks on the **new** button and fills out the form that the system presents to them. When done, the admin clicks on save, and the system redirects them to the page with the list of existing questions. |
 | **4. Question Manipulation Options** | The admin clicks on the three dots button, opening the action menu to manipulate questions. The system presents the choices to modify, delete, add to a competition, and add to the bank of questions in an AlgoTime workshop. |
@@ -156,9 +156,26 @@ This sequence demonstrates how an administrator manipulates questions in the sys
 
 ### User Starting a Competition
 
+This sequence outlines the workflow when a user joins and participates in a live competition.
+
 <img width="500" height="650" alt="SOEN490_diagrams-Sequence Diagram-UserStartingComp drawio" src="https://github.com/user-attachments/assets/cb79f0ab-af19-40f2-9aae-993f03fd47bb" />
+
+| Step | Description |
+|---------|--------------|
+| **1. Login** | The user provides login credentials to the system, and the system displays the **Home Page**. If it is not competition time, the page will display the next available competition time. Otherwise, the page will display a button to join the competition. |
+| **2. Start Competition** | The user clicks to start a competition, and the system displays a riddle for the user to solve before proceeding with the competition. |
+| **3. Solve Riddles** | The user solves the riddle and submits a solution. If it is a success, the system will display positive feedback, and the user can proceed to the competition questions if there are no more riddles left. Otherwise, the user will receive an error and will have to retry. |
+| **4. Solve Questions** | The user solves a question and submits a solution. The result is similar to solving riddles. If the solution is correct, the system displays the next question if there is one. When done with all questions, the system displays positive feedback. |
+
 
 ### Admin Publishing a Competition
 
+This sequence shows how an administrator creates and publishes a new competition for users to join.
+
 <img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AdminPublishingComp drawio" src="https://github.com/user-attachments/assets/57d0f857-4f7f-450a-919a-9f37f41a8ec4" />
 
+| Step | Description |
+|---------|--------------|
+| **1. Login** | The admin provides login credentials to the system, and the system displays the **Home Page** with an option to navigate to the **Admin Dashboard** tab after successful authentication. |
+| **2. Manage Competitions** | The admin navigates to the **Admin Dashboard** and clicks on the link to manage competitions, where the system presents the list of existing competitions. |
+| **3. Competition Creation** | The admin clicks on the **new** button and fills out the form that the system presents to them, which includes fields such as the duration, description, start time, end time, email content, and questions to select. When done, the admin clicks on preview, and the system shows a summary of the competition details, along with the email to be sent. The admin can then click to publish, and the system will let them know that it has been published. |
