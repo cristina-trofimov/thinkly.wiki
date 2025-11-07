@@ -43,5 +43,3 @@
 
 # Links
 [Link](https://www.figma.com/design/r1n5LHTpSjDzdUu0Nq2QGw/Thinkly---SOEN-490?node-id=3003-1352&p=f&t=FTOcanlrFrWPHPoa-0) to Figma.
-
-[Link](https://www.canva.com/design/DAG3s7A2TG8/Z8PfTZ41G6EtdSkjjvppIQ/edit?utm_content=DAG3s7A2TG8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) to Canva.
