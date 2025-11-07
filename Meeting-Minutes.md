@@ -388,6 +388,13 @@ Cristina, Lawrence
 
 Reviewing what everyone has done and the progress to date based on the project dashboard
 
+**Release prep:**  <br>
+* Checking in that everyone is confident on their contribution for the release
+* Push Lawrence’s PR so that we can present
+* Have planning for next iteration
+* Adding frameworks justification
+* Set up presentation
+
 **Action items:**  <br>
 TODO:
 - Fix Sonnarqube small issues, rework question creation schema (Brandon)
@@ -416,10 +423,4 @@ TODO:
 - Work on presentation (everyone)
 - Peer evaluation (due: 17 nov)
 
-**Release prep : :**  <br>
-* Checking in that everyone is confident on their contribution for the release
-* Push Lawrence’s PR so that we can present to the 
-* Have planning for next iteration
-* Adding frameworks justification
-* Set up presentation
 
