@@ -189,6 +189,6 @@ CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
 [**GitHub Actions**](https://github.com/cristina-trofimov/thinkly/actions)
 
-[**SonarQube Dashboard**](https://app.codecov.io/gh/cristina-trofimov/thinkly)
+[**SonarQube Dashboard**](https://sonarcloud.io/project/overview?id=cristina-trofimov_thinkly)
 
-[**Codecov Dashboard**](https://sonarcloud.io/project/overview?id=cristina-trofimov_thinkly)
+[**Codecov Dashboard**](https://app.codecov.io/gh/cristina-trofimov/thinkly)
