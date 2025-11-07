@@ -1,3 +1,22 @@
+
+This page contains all the mockups for our product. There are 6 main pages : Login, Homepage, Riddle Pop-up, Coding Page, Dashboard and Leaderboard. 
+
+Login: The login page has options to login with email or sign in with your google account. You can also create a new account by signing up.
+
+HomePage: The homepage is the main view a user sees upon a successful login. If a competition has started, the user can see a big banner on which they click to access the competition. They also see a bank of existing questions they can use for practice. Users can also view a calendar where upcoming competitions are displayed. There is also a navigation bar from which users can access the different pages. 
+
+Riddle Pop-up: This view appears when a user enters a competition. Admins can choose to create a riddle for a competition. Upon successful completion of the riddle, the user gets access to the rest of the questions.
+
+Coding Page : The coding page is one of the core features of our application. It resembles LeetCode’s coding page. On this page, users get access to the competition question and are able to try and solve them. Once a user has attempted a question, they can then submit their question and get it verified. There are 4 tabs : Description, submission, leaderboard and discussion. 
+
+eaderboard page: The Leaderboard page allows the user to view the leaderboards of past competitions. Once a competition is clicked on, the user should see a new page with the leaderboard of that corresponding competition.
+
+Admin dashboard: The Dashboard page shows to admins many different components and actions that are exclusive to them. They should see useful statististics related to the website, and they should see components that link to new pages, such as: manage accounts, manage competitions, and manage questions.
+
+Dashboard - manage comp: The Manage Competitions page allows admins to view and modify pre-existing competitions by clicking on them, as well as to add more competitions. The list of competitions should be displayed for the user to easily search and see.
+
+Dashboard - create comp: The Create Competition pop-up displays a single form for the admins to fill out when creating a competition. The user should be able to scroll through and fill out all of the fields, including general information about the competition, the questions and riddles that are going to be used, and information about the email announcement that will be sent out to all users for the competition
+
 # Login Page
 <img width="754" height="375" alt="image" src="https://github.com/user-attachments/assets/572bf3f4-26c8-4611-8d6a-39d7e65120ab" />
 
