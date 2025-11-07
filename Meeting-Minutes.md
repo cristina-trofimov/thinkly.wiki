@@ -370,3 +370,56 @@ Open questions (needs quick decisions)
 * 	Official tests visibility: show only sample tests; hide full suite until after competition?
 * 	Language set at launch: Python/Java/C++ confirmed—do we also include JS?
 * 	Account deletion policy: hard delete vs. soft delete (recommend soft delete to preserve metrics).
+
+
+
+***
+# Thursday, November 6th 2025
+**Attendance**
+Midhurshaan, Cristina, Boudour, Brandon, Jackson, Lawrence, Nao, Oviya, Julia
+
+**Absent** 
+Constance
+
+**Note Taker(s)**
+Cristina, Lawrence
+
+**Notes:** <br>
+
+Reviewing what everyone has done and the progress to date based on the project dashboard
+
+**Action items:**  <br>
+TODO:
+- Fix Sonnarqube small issues, rework question creation schema (Brandon)
+- Follow the same api standard (use axios)
+- Add any and every independent learning (everyone)
+- Add missing issues, Linter (eslint) (Cristina)
+- Create competition UI (Julia)
+- Finish homepage backend (Oviya)
+- Create competition backend (Jackson)
+- Manage user back and frontend connections (Mid)
+- Wiki: add frameworks and libraries justification
+- Evolution of design and implementation (in issues for everyone)
+- Wiki: Societal risk -  improve or add?
+- IN ALL RELEASES: (If you were consultants or employees, how much would the project cost?)
+- Wiki: pipeline steps (Nao & Law)
+- Continuing on code editor and terminal (Lawrence)
+- Rework the read me
+- Wiki: which parts of the projects are covered by tests & mention mock frame (Cristina)
+- Wiki: which logging utility you used for frontend and backend and config file
+- Check Central logger utility (Cristina)
+- Load testing or profilers tools (Pick some areas for which you want to improve performance. Write a short explanation with evidence in wiki. Provide links to the code. Some examples: caching, pagination, lazy loading, efficient data structures and algorithms, etc. , If the app has no performance requirements, mention why. If the app has no performance requirements, mention why. ) (Nao)
+- Wiki: document security considerations and how you addressed them and provide links to code. If the app has different or no security needs, mention it in the wiki and explain why. You can implement different security
+- Wiki: what flows you have implemented that don’t just call third-party APIs and provide links to them in the code.
+- Wiki: list which framework best practices you followed, with links to implementation in code. 
+- Wiki, mention architecture and how it matches your directory structure.
+- Work on presentation (everyone)
+- Peer evaluation (due: 17 nov)
+
+**Release prep : :**  <br>
+* Checking in that everyone is confident on their contribution for the release
+* Push Lawrence’s PR so that we can present to the 
+* Have planning for next iteration
+* Adding frameworks justification
+* Set up presentation
+
