@@ -340,7 +340,7 @@ Brandon
 Oviya
 
 **Notes:** <br>
-# Assigned everyone their tasks:
+Assigned everyone their tasks:
 - assigning new task to Julia making a new mockup for email page 
 - Julia creates FE for competitions
 - Nao works on databse
