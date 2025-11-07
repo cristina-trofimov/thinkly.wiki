@@ -32,7 +32,7 @@
 <img width="793" height="366" alt="image" src="https://github.com/user-attachments/assets/e029b4d0-2649-4cc1-8070-8415ca701f1f" />
 
 ## Dashboard - Create Competition
-<img width="686" height="495" alt="image" src="https://github.com/user-attachments/assets/08a4249d-2513-43c0-a63b-f4ef54c93918" />
+<img width="906" height="588" alt="image" src="https://github.com/user-attachments/assets/db133918-5428-4cbb-8958-e7a015bc054b" />
 
 ---
 
