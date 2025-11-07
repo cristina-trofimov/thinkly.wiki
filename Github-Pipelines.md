@@ -84,3 +84,114 @@ This spins up the frontend, waits for it to be ready, and then executes Cypress 
 
 ---
 
+## Code Analysis Pipeline
+
+**File:** `.github/workflows/code-analysis.yml`
+
+### Overview
+This workflow performs code quality analysis and test coverage reporting using:
+- SonarQube
+- Codecov
+
+It helps maintain code quality, coverage visibility, and consistency across frontend and backend.
+
+### Trigger
+```yaml
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+```
+Runs on every branch push and on pull requests.
+
+### Steps
+
+#### 1. Checkout
+Ensures a full clone (fetch-depth: 0) for accurate analysis history.
+
+#### 2. Frontend Setup
+- Installs Node.js dependencies
+- Runs Jest tests with coverage output (lcov.info)
+```yaml
+run: npm test -- --coverage
+```
+
+#### 3. Backend Setup
+- Creates a virtual environment
+- Installs dependencies from requirements.txt
+- Runs pytest with coverage reporting to coverage.xml
+```yaml
+pytest --cov=src --cov-branch --cov-report=xml:coverage.xml
+```
+
+#### 4. SonarQube Scan
+Uses the official SonarSource GitHub Action to analyze both frontend and backend.
+
+**Key configuration:**
+```yaml
+-Dsonar.sources=./frontend/src,./backend/src
+-Dsonar.tests=./frontend/tests,./backend/tests
+-Dsonar.javascript.lcov.reportPaths=./frontend/coverage/lcov.info
+-Dsonar.python.coverage.reportPaths=./backend/coverage.xml
+```
+
+SonarQube uses these reports to measure:
+- Code coverage
+- Code smells
+- Bugs and vulnerabilities
+- Maintainability metrics
+
+**Requires:**
+```yaml
+SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+```
+
+#### 5. Upload Coverage to Codecov
+Uploads coverage results from both frontend and backend to Codecov for unified visibility.
+```yaml
+files: ./frontend/coverage/lcov.info,./backend/coverage.xml
+```
+
+**Requires:**
+```yaml
+CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
+```
+
+### Summary
+| Step | Tool | Purpose |
+|------|------|---------|
+| Node setup | npm / Jest | Run frontend tests with coverage |
+| Python setup | pytest | Run backend tests with coverage |
+| SonarQube | SonarSource | Analyze code quality |
+| Codecov | codecov-action | Upload coverage results |
+
+---
+
+## Secrets Used
+| Secret | Description |
+|--------|-------------|
+| SONAR_TOKEN | Authentication token for SonarQube server |
+| CODECOV_TOKEN | Token for uploading coverage reports to Codecov |
+
+---
+
+## Benefits
+- Automated quality control on every commit  
+- Unified test coverage for frontend and backend  
+- Early detection of bugs and regressions  
+- Metrics on code health and maintainability  
+- Confidence in merges and releases
+
+---
+
+## Viewing Pipeline Results
+
+**GitHub Actions:**
+[**GitHub Actions**](https://github.com/cristina-trofimov/thinkly/actions)
+
+**SonarQube Dashboard:**
+Go to https://app.codecov.io/gh/cristina-trofimov/thinkly
+
+**Codecov Dashboard:**  
+Go to https://sonarcloud.io/project/overview?id=cristina-trofimov_thinkly
