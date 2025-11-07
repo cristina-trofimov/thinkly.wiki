@@ -9,7 +9,7 @@ Riddle Pop-up: This view appears when a user enters a competition. Admins can ch
 
 Coding Page : The coding page is one of the core features of our application. It resembles LeetCode’s coding page. On this page, users get access to the competition question and are able to try and solve them. Once a user has attempted a question, they can then submit their question and get it verified. There are 4 tabs : Description, submission, leaderboard and discussion. 
 
-eaderboard page: The Leaderboard page allows the user to view the leaderboards of past competitions. Once a competition is clicked on, the user should see a new page with the leaderboard of that corresponding competition.
+Leaderboard page: The Leaderboard page allows the user to view the leaderboards of past competitions. Once a competition is clicked on, the user should see a new page with the leaderboard of that corresponding competition.
 
 Admin dashboard: The Dashboard page shows to admins many different components and actions that are exclusive to them. They should see useful statististics related to the website, and they should see components that link to new pages, such as: manage accounts, manage competitions, and manage questions.
 
