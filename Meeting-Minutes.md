@@ -328,10 +328,37 @@ TODO:
 - Ovi -> UI for home page
 - Tina -> google sign in
 
+***
+# Monday, October 27, 2025
+**Attendance**
+Midhurshaan, Cristina, Boudour, Jackson, Lawrence, Nao, Oviya, Julia, Constance
 
+**Absent** 
+Brandon
+
+**Note Taker(s)**
+Oviya
+
+**Notes:** <br>
+# Assigned everyone their tasks:
+- assigning new task to Julia making a new mockup for email page 
+- Julia creates FE for competitions
+- Nao works on databse
+- Jackson works on BE for competitions 
+- Oviya works on Home Page BE
+- Mid works on BE for crud operations for admin
+- Constance works on Judge0
+- Law works on coding page and sonarqube
+- Boudour does manage competition UI and admin dashboard BE
+- Jackson, Oviya, Julia finish diagrams
+- Anyone who is free will take up any wiki pages left 
+
+
+For next meeting: 
+- Need to go over requirements for release 
 
 ***
-# Monday, October 13, 2025
+# Monday, October 29, 2025
 **Attendance**
 Midhurshaan, Cristina, Boudour, Brandon, Jackson, Lawrence, Nao, Oviya, Julia
 
