@@ -72,14 +72,6 @@ Python-dotenv loads configuration from `.env` files into environment variables, 
 **Purpose**: Data manipulation and numerical computing libraries.  
 NumPy provides efficient array operations for scoring calculations, while Pandas offers powerful data structures (DataFrames) for analyzing competition results, generating reports, and processing bulk user data with SQL-like operations.
 
-### Matplotlib & Seaborn
-**Purpose**: Data visualization libraries for analytics and reporting.  
-These libraries generate charts and graphs for competition statistics, performance trends, and user progress visualization, with Matplotlib providing low-level plotting control and Seaborn offering high-level statistical visualizations.
-
-### BeautifulSoup4, Selenium & lxml
-**Purpose**: Web scraping and parsing libraries (if needed).  
-These tools enable automated data collection from external sources like problem repositories, scraping competition problems from other platforms for practice, or gathering educational content, with Selenium handling JavaScript-heavy sites.
-
 ### Pytest & pytest-cov
 **Purpose**: Testing framework and coverage reporting for backend.  
 Pytest provides a simple yet powerful testing framework with fixtures, parametrization, and plugins, while pytest-cov measures code coverage to ensure comprehensive test suites that catch bugs before deployment.
