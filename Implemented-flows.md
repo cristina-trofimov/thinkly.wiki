@@ -447,5 +447,3 @@ GOOGLE_CLIENT_ID=your-google-client-id-here
 | `/auth/logout` | POST | Yes | Revoke JWT token |
 | `/auth/admin/dashboard` | GET | Yes (Admin) | Protected admin route example |
 
-
-**3- Homepage flow**
