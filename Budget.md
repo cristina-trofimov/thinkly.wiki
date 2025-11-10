@@ -43,12 +43,12 @@ The following breakdown estimates how much it would cost if this project were de
 |-----------|--------------|-------------------------------|--------------------|
 | **Frontend Development** | React/Next.js app with ShadCN UI components, user dashboard, competition page, and forum integration (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | 
 | **Backend Development** | FastAPI or Flask API with PostgreSQL, authentication, Judge0 integration, question bank, leaderboard logic, and REST endpoints (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | 
-| **DevOps & Cloud Engineering** | CI/CD (GitHub Actions), containerization, deployment on Render/AWS, infrastructure management | [~$120,000](https://www.salaryexpert.com/salary/job/devops-engineer/canada/quebec/montreal) | ~$60,000 |
-| **UI/UX Design** | Figma mockups, branding, accessibility, and responsive design for Concordia/SCS theme | [~$67,000](https://www.payscale.com/research/CA/Job=UX_Designer/Salary/6af4ca97/Montr%C3%A9al-QC) | ~$32,000 | 
-| **Quality Assurance (QA)** | Testing across browsers/devices, bug triage, regression tests, usability sessions | [~$65,000](https://www.payscale.com/research/CA/Job=Quality_Assurance_(QA)_Specialist/Salary/a29cb398/Montr%C3%A9al-QC) | ~$30,000 | 
-| **Product Management / Coordination** | Sprint planning, documentation, feature roadmap, coordination with SCS stakeholders | [~$98,000](https://www.payscale.com/research/CA/Job=Senior_Product_Manager/Salary/c0bd2d30/Montr%C3%A9al-QC) | ~$49,000 |
-| **Overhead & Contingency (15%)** | Administrative costs, benefits, software licenses, unexpected revisions | — | — | **$35,000 – $45,000** |
-| **Total Development (6 months)** | **Complete MVP Build (Montréal rates)** | — | — | 
+| **DevOps & Cloud Engineering** | CI/CD (GitHub Actions), containerization, deployment on Render/AWS, infrastructure management (1 dev × 4 mo) | [~$120,000](https://www.salaryexpert.com/salary/job/devops-engineer/canada/quebec/montreal) | ~$40,000 |
+| **UI/UX Design** | Figma mockups, branding, accessibility, and responsive design for Concordia/SCS theme (1 designer × 3 mo) | [~$67,000](https://www.payscale.com/research/CA/Job=UX_Designer/Salary/6af4ca97/Montr%C3%A9al-QC) | ~$16,000 | 
+| **Quality Assurance (QA)** | Testing across browsers/devices, bug triage, regression tests, usability sessions (1 QA × 3 mo) | [~$65,000](https://www.payscale.com/research/CA/Job=Quality_Assurance_(QA)_Specialist/Salary/a29cb398/Montr%C3%A9al-QC) | ~$15,000 | 
+| **Product Management / Coordination** | Sprint planning, documentation, feature roadmap, coordination with SCS stakeholders (1 manager × 6 mo) | [~$98,000](https://www.payscale.com/research/CA/Job=Senior_Product_Manager/Salary/c0bd2d30/Montr%C3%A9al-QC) | ~$49,000 |
+| **Overhead & Contingency (15%)** | Administrative costs, benefits, software licenses, unexpected revisions | — | ~$30,000| 
+| **Total Development (6 months)** | **Complete MVP Build (Montréal rates)** | — | ~$325,000| 
 ---
 
 _Last updated: Nov 05,2025_
