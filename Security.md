@@ -17,36 +17,44 @@ Our application uses secure authentication mechanisms to verify user identities 
 We primarily rely on Google OAuth 2.0 for user authentication. This offloads most security responsibilities such as identity verification, password protection, brute-force prevention, and session management to Google’s trusted infrastructure. User tokens and profile data are verified on our backend via Google’s secure API endpoints to prevent token forgery or misuse. We store only the minimal user data needed for authorization and profile management, and we do not store any passwords for Google-linked accounts.
 
 2. Secondary Authentication Method: Email and Password
-For users who choose to create an account directly with us (not using Google), we implement a secure local authentication flow:
-Passwords are hashed using bcrypt, which applies a computationally expensive hashing algorithm with a unique salt for each password. This ensures that even if the database is compromised, the original passwords cannot be recovered. Passwords are never stored or logged in plaintext. Passwords must also meet a minimum complexity standard (length, character variety, etc.).
-
-3. All authentication requests are transmitted securely over HTTPS.
-
+For users who create accounts directly with us, passwords are hashed using bcrypt before storage.
+- Hashing occurs on the backend (trusted environment).
+- Each password is salted and hashed with a computationally expensive algorithm, ensuring strong protection even if the database is compromised.
+- Passwords are never stored or logged in plaintext.
+- A password complexity policy (length and character diversity) will be added in the next iteration.
+3. All authentication data will be transmitted securely via HTTPS, preventing credential interception during login. HTTPS will be implemented before the next production release.
 4. Token Management
-After successful login (whether through Google or local authentication), the backend issues a JSON Web Token (JWT) or similar session token. Tokens are signed using a secret key and have short expiration times to limit exposure. If refresh tokens are used, they are securely stored and rotated regularly.
+The backend issues JSON Web Tokens (JWTs) upon successful authentication.
+Tokens are signed with a secret key and have defined expiration times. For development purposes, expiration is currently extended, but this will be shortened for production deployment. Token rotation and secure storage will be implemented in a later version.
 
 ### Broken Access Control
 
-We will make sure that most, if not all, our access control is done on the server-side. Also, if time permits, we will implement admin alerts when access control failures happen. 
+All access control logic will be implemented on the server side, ensuring client-side manipulation cannot bypass permissions. Administrative alerting mechanisms are planned to detect and log access control violations or privilege escalation attempts.
 
 ### Cryptographic Failures
 
-The main thing that would protect the app from this vulnerability is using HTTPS instead of HTTP.
+The system will rely on HTTPS to encrypt all communication between client and server, protecting credentials, session tokens, and personal information from interception.
+All secret keys and database credentials will be stored securely in environment variables rather than hardcoded in the codebase.
 
 ### Insecure Design
 
-We plan on writing unit tests and performing automated and manual tests to test the overall security of the design.
+We employ unit tests and end-to-end (E2E) tests to detect potential security flaws at the design level.
+Automated tests are integrated into our Continuous Integration (CI) pipeline, which runs on every branch push or pull request to prevent vulnerabilities from reaching production.
 
 The rest of the vulnerabilities listed on OWASP tends to concern larger-scale app, with more users, more functionalities and more groups of privileges.
 
 # Application
 
 ### Identification and Authentification Failure
-Currently we have: <br/>
-1. [Google logging implemented](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py): Since this uses google's very strong architecture, we have a very secure way of logging in
-2. Current we only have [Bcrypt](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py) implemented to hash the password. We are hashing in the backend because that is the trusted environement (compared to the frontend). The minimum password policy will come in next iteration.
-3. Https is not yet implemented but will be before next release.
-4. Currently we have [jwt](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py) implemented for tokens but we have a high token expirery time for developpement purposes which will be reduced when we deploy.We also need to implement a safe token rotation system.
+Currently, we have implemented the following mechanisms: <br/>
+1. [Google logging implemented](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py) provides a secure and reliable authentication process by leveraging Google’s robust infrastructure.
+2. [Bcrypt password hashing](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py) is applied in the backend (trusted environment) to secure locally created accounts. A password policy will be enforced in the next iteration.
+3. HTTPS is not yet implemented but will be added prior to the next release to secure all authentication traffic.
+4.[JWT token management](https://github.com/cristina-trofimov/thinkly/blob/main/backend/src/endpoints/authentification.py) is already in place. Currently, tokens have extended expiration times for development, which will be reduced and complemented with safe token rotation for deployment.
 
 ### Insecure Design
-We currently have Unit tests and end-to-end testing running on all branches for pushes and pulls. ([pipeline]( https://github.com/cristina-trofimov/thinkly/blob/main/.github/workflows/CI_Pipeline.yml), [backend testing folder](https://github.com/cristina-trofimov/thinkly/tree/main/backend/tests), [frontend testing folder](https://github.com/cristina-trofimov/thinkly/tree/main/frontend/tests))
+Our project includes automated unit tests and end-to-end tests for both frontend and backend, triggered automatically in the CI pipeline.
+These ensure continuous verification of system stability and early detection of vulnerabilities.
+- [pipeline]( https://github.com/cristina-trofimov/thinkly/blob/main/.github/workflows/CI_Pipeline.yml)
+- [backend testing folder](https://github.com/cristina-trofimov/thinkly/tree/main/backend/tests)
+- [frontend testing folder](https://github.com/cristina-trofimov/thinkly/tree/main/frontend/tests)
