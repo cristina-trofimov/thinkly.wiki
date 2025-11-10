@@ -26,11 +26,29 @@ The goal is to keep total recurring expenses **under $50/month mentionned by the
 | Brevo | Monthly (Free tier) | N/A | — |
 | Vercel | Free tier | N/A | — |
 
-## 🧠 Cost Optimization Notes
+##  Cost Optimization Notes
 
 - Shut down extra Judge0 instances after contests  
 - Use **GitHub Student Developer Pack** → unlimited Actions minutes & free domains [may be used for staging NOT main Thinkly website due to .me restriction]
 
 total = 23.03 PER MONTH
+
+##  Hypothetical Employee or Consultants Fees
+
+The following breakdown estimates how much it would cost if this project were developed by professional consultants or employees in Montréal, rather than by students for a period of 6 months employing 
+
+
+
+| Category | Description | Annual Salary (CAD, Montréal) | 6-Month Equivalent | Estimated Cost (CAD) |
+|-----------|--------------|-------------------------------|--------------------|----------------------|
+| **Frontend Development** | React/Next.js app with ShadCN UI components, user dashboard, competition page, and forum integration (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | **$90,000 – $110,000** |
+| **Backend Development** | FastAPI or Flask API with PostgreSQL, authentication, Judge0 integration, question bank, leaderboard logic, and REST endpoints (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | **$90,000 – $110,000** |
+| **DevOps & Cloud Engineering** | CI/CD (GitHub Actions), containerization, deployment on Render/AWS, infrastructure management | [~$120,000](https://www.salaryexpert.com/salary/job/devops-engineer/canada/quebec/montreal) | ~$60,000 | **$25,000 – $35,000** |
+| **UI/UX Design** | Figma mockups, branding, accessibility, and responsive design for Concordia/SCS theme | [~$80,000](https://www.payscale.com/research/CA/Job%3DUX_Designer/Salary/dc30a21a/Montreal-QC) | ~$40,000 | **$15,000 – $20,000** |
+| **Quality Assurance (QA)** | Testing across browsers/devices, bug triage, regression tests, usability sessions | [~$70,000](https://www.payscale.com/research/CA/Job%3DQuality_Assurance_(QA)_Engineer/Salary/ca305fae/Montreal-QC) | ~$35,000 | **$10,000 – $15,000** |
+| **Product Management / Coordination** | Sprint planning, documentation, feature roadmap, coordination with SCS stakeholders | [~$130,000](https://www.salaryexpert.com/salary/job/product-manager/canada/quebec/montreal) | ~$65,000 | **$25,000 – $30,000** |
+| **Overhead & Contingency (15%)** | Administrative costs, benefits, software licenses, unexpected revisions | — | — | **$35,000 – $45,000** |
+| **Total Development (6 months)** | **Complete MVP Build (Montréal rates)** | — | — | **≈ $250,000 – $300,000 CAD** |
+---
 
 _Last updated: Nov 05,2025_
