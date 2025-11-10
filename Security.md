@@ -9,7 +9,21 @@ Concerning the regular user inputs (textboxes, image upload, etc.), we will make
 
 # Identification and Authentification Failure
 
-We plan on using a Google sign-in method, so all the identification and authentification will be handled there. 
+Identification and Authentication Failure
+
+Our application uses secure authentication mechanisms to verify user identities and protect credentials.
+
+1. Primary Authentication Method: Google Sign-In
+We primarily rely on Google OAuth 2.0 for user authentication. This offloads most security responsibilities such as identity verification, password protection, brute-force prevention, and session management to Google’s trusted infrastructure. User tokens and profile data are verified on our backend via Google’s secure API endpoints to prevent token forgery or misuse. We store only the minimal user data needed for authorization and profile management, and we do not store any passwords for Google-linked accounts.
+
+2. Secondary Authentication Method: Email and Password
+For users who choose to create an account directly with us (not using Google), we implement a secure local authentication flow:
+Passwords are hashed using bcrypt, which applies a computationally expensive hashing algorithm with a unique salt for each password. This ensures that even if the database is compromised, the original passwords cannot be recovered. Passwords are never stored or logged in plaintext. Passwords must also meet a minimum complexity standard (length, character variety, etc.).
+
+3. All authentication requests are transmitted securely over HTTPS.
+
+4. Token Management
+After successful login (whether through Google or local authentication), the backend issues a JSON Web Token (JWT) or similar session token. Tokens are signed using a secret key and have short expiration times to limit exposure. If refresh tokens are used, they are securely stored and rotated regularly.
 
 # Broken Access Control
 
