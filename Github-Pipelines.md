@@ -18,6 +18,8 @@ This workflow ensures that all commits and pull requests are validated through t
 - Python backend tests (via `pytest`)
 - React frontend unit tests (via `npm test`)
 - End-to-end (E2E) tests (via `Cypress`)
+- Frontend linting (via `ESLint`)
+- Backend linting (via `Ruff`)
 
 ### **Trigger**
 ```yaml
@@ -36,7 +38,6 @@ The workflow runs on all branches for both push and pull request events.
 
 #### Backend Tests — python-tests
 **Environment:** ubuntu-latest
-
 **Language:** Python 3.11
 
 **Steps:**
@@ -44,6 +45,11 @@ The workflow runs on all branches for both push and pull request events.
 - Set up Python
 - Install dependencies from backend/src/requirements.txt
 - Run tests with pytest
+
+**Environment Variables:**
+- `PYTHONPATH`: Set to `.` for proper module resolution
+- `BREVO_API_KEY`: Test API key for email service
+- `DEFAULT_SENDER_EMAIL`: Test sender email
 
 **Key snippet:**
 ```yaml
@@ -53,7 +59,6 @@ This stops after the first test failure for faster feedback.
 
 #### Frontend Tests — react-tests
 **Environment:** ubuntu-latest
-
 **Language:** Node.js (v20.19.0)
 
 **Steps:**
@@ -68,7 +73,6 @@ npm test -- --watchAll=false
 
 #### End-to-End Tests — e2e-tests
 **Tools:** Cypress
-
 **Purpose:** Ensures the frontend app works correctly in a browser environment.
 
 **Steps:**
@@ -81,6 +85,40 @@ npm test -- --watchAll=false
 run: npx start-server-and-test "npm run dev" http://localhost:5173 "npm run cypress:run -- --headless --browser chrome"
 ```
 This spins up the frontend, waits for it to be ready, and then executes Cypress tests in headless Chrome mode.
+
+#### Frontend Linting — lint-frontend
+**Environment:** ubuntu-latest  
+**Language:** Node.js (v20.19.0)  
+**Tool:** ESLint
+
+**Steps:**
+- Check out the code
+- Set up Node.js
+- Install dependencies with npm ci
+- Run linting checks
+
+**Command used:**
+```yaml
+npm run lint
+```
+Validates code style and catches potential errors in the React frontend.
+
+#### Backend Linting — lint-backend
+**Environment:** ubuntu-latest  
+**Language:** Python 3.11  
+**Tool:** Ruff
+
+**Steps:**
+- Check out the code
+- Set up Python
+- Install Ruff (fast Python linter)
+- Run linting checks on the source code
+
+**Command used:**
+```yaml
+ruff check src/
+```
+Ruff is an extremely fast Python linter written in Rust that checks for code quality issues and style violations in the backend code.
 
 ---
 
