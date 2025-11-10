@@ -381,10 +381,11 @@ Roles & Permission:
 * 	Role model: Owner (1) > Admin > User. Only Owner can grant/revoke Admin.
 
 Analytics to track:
-* 	Access requirement: You must have a Thinkly account to participate in competitions.
-* 	Admin dashboard visibility: Only visible to Admin/Owner.
-* 	Account deletion: Keep accounts by default (for longitudinal stats). Include deletion as a rare admin tool.
-* 	Role model: Owner (1) > Admin > User. Only Owner can grant/revoke Admin.
+*        New accounts over last 24h (sparkline + number).
+*        Participation over time (overall & by competition).
+*        Questions solved count (hour, 24h, 7d).
+*        Avg time-to-solve by difficulty (trend).
+*        Number of logins (daily).
 
 Competition flow (backend/logic)
 * 	States: SCHEDULED → LIVE → ENDED.
