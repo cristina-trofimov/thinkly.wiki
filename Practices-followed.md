@@ -1,5 +1,6 @@
 # Backend
 ## Use routers to organize endpoints by resource.
+https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/backend/src/main.py#L39
 
 ## Keep models separate from database schemas.
 
