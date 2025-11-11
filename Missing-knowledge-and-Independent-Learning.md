@@ -32,3 +32,5 @@
 9. Diversity & Accessibility Principles
 -  Studied WCAG 2.1's (https://www.w3.org/TR/WCAG21/) accessibility standars and looked at some popular inclusive UI design (https://www.eleken.co/blog-posts/design-that-benefits-everyone-top-5-inclusive-design-examples)
 
+10. Performance Enhancement Techniques
+- Brandon researched different techniques to mitigate slowdowns due to increases in load during competitions and large AlgoTime sessions.
