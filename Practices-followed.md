@@ -48,6 +48,6 @@ Keeping a single API client for all calls is a best practice because it centrali
 
 In this project, the practice is implemented by creating an `axiosClient` instance configured with a base URL determined dynamically from the environment (supporting Vite and Jest). The client automatically adds JSON headers and includes an interceptor that attaches the user's JWT token from localStorage to each request for authorization. Another response interceptor handles expired or invalid tokens by clearing storage and redirecting to the login page. All API functions in `src/api/auth.ts` then use this shared client instance to make requests, ensuring consistent authentication, error handling, and API access pattern throughout the app. This approach reduces code duplication, eases maintenance, and centralizes critical request logic.
 
-The axios setup can be seen in [axiosClient.tsx](https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/frontend/src/lib/axiosClient.tsx#L1)
+The axios setup can be seen in [axiosClient.tsx](https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/frontend/src/lib/axiosClient.tsx#L1).
 The use of the `axiosClient` can be seen in [auth.tsx](https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/frontend/src/api/auth.tsx#L9)
 
