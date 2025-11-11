@@ -1,19 +1,15 @@
 > Describe in bullet points any legal or ethical issues. If they have been described above in the risks, simply note this. Including environment and discrimination against minority groups. Will this impact/disrupt existing jobs or careers. <br> Include links to your signed IP opt-out, license, and NDA if applicable
 
-1. Privacy: Must encrypt user data (emails, scores).
+*The following outlines any legal and ethical issues that we could encounter throughout our project development.*
 
-2. Fair use: Code execution sandbox (Judge0) must prevent malicious activity.
-
-3. Accessibility: Ensure UI supports diverse users (e.g., text contrast, readable fonts).
-
-4. Equity: No bias in competitions; all students treated fairly.
-
-5. Environment: Cloud hosting is minimal but still consumes energy; we aim to minimize unnecessary compute.
-
-6. Community Safety: Admins have moderator rights in forums and chat to prevent harassment, discrimination, or harmful behavior.
-
-7. Job Disruption: Not applicable — this system supports education and student competitions, not replacing existing jobs.
-
-8. Intellectual Property: Questions and solutions must respect copyright; admins should only upload problem sets that are original or free to use.
-
-9. Transparency: Clear communication to participants about data usage, competition rules, and scoring criteria.
+| **Issue** | **Description** | **Solution** |
+|:------:|-----------------|-----------------|
+| **Privacy** | The collection and storage of personal user data (emails, competition scores, IP addresses) carry the risk of breaches, unauthorized access, or misuse. | Implement encryption for all sensitive data. Adopt a 'privacy by design' approach. Clearly communicate a privacy policy detailing data usage, storage, and retention periods. |
+| **Fair Use/Security** | The system runs user-submitted code in a sandboxed environment (Judge0). A security flaw could allow a malicious user to use the platform for unauthorized activities. | Implement input validation and continuous security monitoring to detect and block malicious code execution attempts. |
+| **Accessibility** | Failure to design the UI to comply with recognized accessibility standards may exclude students with disabilities. | Ensure proper text contrast, as well as support for readable and scalable fonts. Conduct usability testing with diverse users, including those with disabilities. |
+| **Equity** | Biases in the competition design or judging logic, leading to unfair results. | Review problem statements and competition formats for cultural or social bias. Admins should not be able to manually modify a participant's results without any fair justification. |
+| **Environment** | Cloud hosting consumes energy. While minimal for this scale, it still contributes to carbon emissions. | Minimize unnecessary computation by optimizing algorithms and database queries. |
+| **Community Safety** | The chat section risks becoming an area for cyberbullying, harassment, hate speech, or sharing inappropriate/illegal content. | Admins will have moderator rights for quick removal of offending content. |
+| **Job Disruption** | Not applicable, because this system is purely an educational tool and competition platform for students. | N/A, since the system supports skill development rather than replacing jobs. |
+| **Intellectual Property** | The platform needs to host coding problems and user-submitted solutions. Using copyrighted problem sets without permission is illegal. The ownership of student-submitted solutions can also be a point of contention. | Admins should only upload problem sets that are original or free to use. |
+| **Transparency** | Lack of clarity regarding data handling, scoring logic, or rules can lead to distrust, accusations of unfairness, and disputes among participants and organizers. | Clearly and accessibly publish the Terms of Service, Privacy Policy, and Competition Rules. Provide transparent feedback on solution scoring. |
