@@ -2,7 +2,7 @@
 
 | **Risk** | **Description** | **Mitigation** | **Link to Proof** |
 |:------:|-----------------|-----------------|-----------------|
-| **Infrastructure Complexity** | Hosting, scaling, performance, and maintaining an online judge system is challenging. | Start with existing open-source judging tools (e.g., Sphere Engine, DomJudge, Judge0), then customize UI and workflows for AlgoTime. Possibly look into using containers to run the code. Start with a small instance to run Judge0 and expand to a bigger or more instances if needed. | |
+| **Infrastructure Complexity** | Hosting, scaling, performance, and maintaining an online judge system is challenging. | Start with existing open-source judging tools (e.g., Sphere Engine, DomJudge, Judge0), then customize UI and workflows for AlgoTime. Possibly look into using containers to run the code. Start with a small instance to run Judge0 and expand to a bigger or more instances if needed. | [Issue #4](https://github.com/cristina-trofimov/thinkly/issues/4) |
 | **Adoption Risk** | Students may default to familiar platforms like LeetCode. | Incorporate unique Concordia-only features (class tags, live leaderboards, social/chat features) and integrate promotion directly into SCS workshops. | [Issue #22](https://github.com/cristina-trofimov/thinkly/issues/22)|
 | **Engagement Drop-Off** | Attendance could still decline mid-semester. | Gamify workshops with leaderboards and social incentives. | [Issue #18](https://github.com/cristina-trofimov/thinkly/issues/18)  |
 | **Multi-language Environment Support** | May cause runtime and environment management issues.  | Use containerized environments for each supported language, with clear fallback options if one environment becomes unstable. | |
