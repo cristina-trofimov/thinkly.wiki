@@ -1,7 +1,3 @@
-### Logging utility for backend 
-
-
-
-### Logging utility for frontend
+We plan to use ELK tool to centralise the logging. 
 
 
