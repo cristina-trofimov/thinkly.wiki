@@ -36,3 +36,8 @@
 - Brandon researched different techniques to mitigate slowdowns due to increases in load during competitions and large AlgoTime sessions.
   - Looked at backend caching with Redis
   - Looked at Asynchronous Job Queue with Celery
+
+11. integration of Google authentification
+- Cristina looked into different sources on the correct process to integrate Google authentification with our app
+    - The main source was this vide : https://www.youtube.com/watch?v=4ExQYRCwbzw
+    - Some missing points were completed in this article : https://blog.futuresmart.ai/integrating-google-authentication-with-fastapi-a-step-by-step-guide
