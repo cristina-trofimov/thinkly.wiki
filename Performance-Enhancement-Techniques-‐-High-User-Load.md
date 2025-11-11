@@ -1,3 +1,6 @@
+## Caveat
+Since our expected user count is relatively low, we will use our load testing tool (Locust) to see if there is a real performance gain from caching or async job queueing.
+
 ## Problem Definition
 
 Our load requirements are clear and specified. At the time of writing, Thinkly is expected to support 100-200 concurrent users, particularly during competitions and large AlgoTime sessions.
