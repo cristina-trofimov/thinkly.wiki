@@ -34,3 +34,5 @@
 
 10. Performance Enhancement Techniques
 - Brandon researched different techniques to mitigate slowdowns due to increases in load during competitions and large AlgoTime sessions.
+  - Looked at backend caching with Redis
+  - Looked at Asynchronous Job Queue with Celery
