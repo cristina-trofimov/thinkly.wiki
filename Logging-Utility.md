@@ -1,3 +1,3 @@
-We plan to use ELK tool to centralise the logging. 
+We plan to use ELK stack to centralise the logging. 
 
 
