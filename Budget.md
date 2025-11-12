@@ -39,7 +39,7 @@ The following breakdown estimates how much it would cost if this project were de
 
 
 
-| Category | Description | Annual Salary (CAD, Montréal) | 6-Month Equivalent |
+| Category | Description | Annual Salary (CAD, Montréal) | Hourly Equivalent |
 |-----------|--------------|-------------------------------|--------------------|
 | **Frontend Development** | React/Next.js app with ShadCN UI components, user dashboard, competition page, and forum integration (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | 
 | **Backend Development** | FastAPI or Flask API with PostgreSQL, authentication, Judge0 integration, question bank, leaderboard logic, and REST endpoints (2 devs × 6 mo) | [~$110,000](https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal) × 2 | ~$110,000 | 
