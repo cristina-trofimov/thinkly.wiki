@@ -89,5 +89,5 @@ The core configuration that enables color and handles the routing is located in:
 <br><br>
 Key settings include:
 - `ColoredFormatter` class definition.
-- `handlers` (`console` and `file`) defined with their appropriate formatters.
+- `handlers` (`console` and `file`) defined with their appropriate formatters. The `file` handler ensures all logs are written in the file `backend/src/logs/centralLogs.log`.
 - The `client_logger` is explicitly defined to catch all logs routed from the `/log/client-log` endpoint.
