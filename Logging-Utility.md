@@ -19,8 +19,8 @@ We utilize the standard five severity levels. The console output is customized t
 | `CRITICAL` | Highest | Catastrophic failures; system integrity compromise. | BOLD RED |
 | `ERROR` | High | Execution failure, uncaught exceptions, critical processing errors. | RED |
 | `WARNING` | Medium | Unexpected conditions, security audit events (e.g., login failure, deprecated feature use). | YELLOW |
-| `INFO` | Standard | Routine operations, successful resource loading, user state changes. | GREEN |
-| `DEBUG` | Lowest | Detailed information for deep troubleshooting and tracing variables. | GRAY |
+| `INFO` | Standard | Routine operations, successful resource loading, user state changes. | GRAY |
+| `DEBUG` | Lowest | Detailed information for deep troubleshooting and tracing variables. | PINK |
 
 ### 3. Backend Usage (FastAPI Python)
 #### Setup
