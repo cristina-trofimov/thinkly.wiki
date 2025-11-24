@@ -41,3 +41,53 @@ logger.error("This is a ERROR log.")
 logger.warning("This is a WARNING log.")
 logger.critical("This is a CRITICAL log.")
 ```
+
+### 4. Frontend Usage (React/TypeScript)
+All frontend logging must be done via the `logFrontend` function, which ensures the log is correctly packaged and sent to the FastAPI ingestion endpoint.
+
+#### Payload Structure
+You must pass a `LogPayload` object containing the following fields:
+
+```
+type LogLevel = 'DEBUG' | 'INFO' | 'WARNING' | 'ERROR' | 'CRITICAL';
+
+interface LogPayload {
+    level: LogLevel;
+    message: string;
+    component: string; // The React component logging the error
+    url: string;       // window.location.href
+    stack?: string;    // Optional, used for error stack traces
+}
+```
+#### Setup
+To use the logger in any React Typescript file:
+```
+import { logFrontend } from '../api/logFrontend'; 
+```
+
+#### Examples
+Use the appropriate level for the severity of the event (see `LogLevel` from the `LogPayload`):
+```
+logFrontend({
+        level: 'INFO', 
+        message: `Loaded successfully`,
+        component: 'SomePage',
+        url: window.location.href,
+    });
+
+logFrontend({
+        level: 'ERROR',
+        message: `An error occurred. Reason: ${errorMessage}`,
+        component: 'SomePage',
+        url: window.location.href,
+        stack: errorStack, // Include stack trace for backend logging
+    });
+```
+
+### 5. Configuration (Reference)
+The core configuration that enables color and handles the routing is located in: `backend/src/logging_config.py`.
+<br><br>
+Key settings include:
+- `ColoredFormatter` class definition.
+- `handlers` (`console` and `file`) defined with their appropriate formatters.
+- The `client_logger` is explicitly defined to catch all logs routed from the `/log/client-log` endpoint.
