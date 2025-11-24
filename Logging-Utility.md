@@ -39,4 +39,5 @@ logger.debug("This is a DEBUG log.")
 logger.info("This is a INFO log.")
 logger.error("This is a ERROR log.")
 logger.warning("This is a WARNING log.")
+logger.critical("This is a CRITICAL log.")
 ```
