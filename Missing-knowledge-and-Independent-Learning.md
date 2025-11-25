@@ -41,3 +41,97 @@
 - Cristina looked into different sources on the correct process to integrate Google authentification with our app
     - The main source was this vide : https://www.youtube.com/watch?v=4ExQYRCwbzw
     - Some missing points were completed in this article : https://blog.futuresmart.ai/integrating-google-authentication-with-fastapi-a-step-by-step-guide
+
+12. Riddles & Object Hosting 
+ Research Findings: PostgreSQL, Object Storage, and Storage Selection
+
+# 1. PostgreSQL vs Object Storage
+
+# PostgreSQL
+PostgreSQL is a relational database designed for **structured data**, such as:
+- Questions
+- Riddles
+- Competitions
+- Users
+- Metadata and relationships
+
+It is **not optimized** for storing large binary or textual assets.
+
+#### Limitations when storing files/text-assets in PostgreSQL
+- **Database bloat** (rows become oversized)
+- **Expensive storage** (cloud DB storage costs are high)
+- **Slow queries & backups**
+- **Increased I/O usage**
+- **Harder migrations and slower replication**
+
+### Object Storage
+Object storage (S3, R2, Supabase Storage) is designed for:
+- Large text assets
+- Images
+- Audio
+- PDFs
+- Static content
+
+#### Benefits
+- **Cheap** per GB  
+- **Highly scalable**  
+- **Fast** retrieval  
+- **CDN-backed**  
+- **Ideal for app assets**  
+- Database only stores the **reference path**, not the file
+
+---
+
+## 2. Cloudflare R2 vs Supabase Storage
+
+### Cloudflare R2
+
+**Pros**
+- First 10GB free  
+- Zero egress fees  
+- S3-compatible  
+- Very cheap at large scale  
+
+**Cons**
+- No built-in auth or user permissions  
+- Requires backend logic to secure files  
+- No visual dashboard for managing assets  
+- Not tightly integrated with relational data
+
+---
+
+### Supabase Storage
+
+**Pros**
+- Clean dashboard for browsing, uploading, and managing files  
+- Built-in **Postgres Auth** integration  
+- Public and private buckets  
+- **Signed URLs** for controlled access  
+- Simple file API for web/mobile apps  
+- Ideal for application-level assets
+
+**Cons**
+- Small egress cost after free tier  
+- Slightly higher cost than R2 for massive-scale workloads
+
+---
+
+## 3. Conclusion
+
+### We Require Object Storage
+PostgreSQL alone cannot handle file or large text storage efficiently.  
+Object storage is necessary for:
+- Scaling
+- Cost control
+- Performance
+- Simplifying backups and migrations
+
+### We Will Use **Supabase Storage**
+Supabase is the best fit because:
+- It integrates easily with our existing Railway PostgreSQL  
+- It minimizes backend work  
+
+
+Cloudflare R2 is cheaper, but Supabase offers better **integration** for our use case.
+
+
