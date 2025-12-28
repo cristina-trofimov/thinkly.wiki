@@ -62,7 +62,7 @@ interface LogPayload {
 #### Setup
 To use the logger in any React Typescript file:
 ```
-import { logFrontend } from '../api/logFrontend'; 
+import { logFrontend } from '../api/LoggerAPI'; 
 ```
 
 #### Examples
