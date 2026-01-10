@@ -62,5 +62,12 @@ The Leaderboard page allows the user to view the leaderboards of past competitio
 
 ---
 
+# Profile Page
+The Profile page allows the user to view their account information, such as their first name, last name, and email. This page also allows the user to change their info, including their password.
+
+<img width="800" height="470" alt="image" src="https://github.com/user-attachments/assets/8b5ff570-c382-4c71-92f1-7d471eb675a8" />
+
+---
+
 # Links
 [Link](https://www.figma.com/design/r1n5LHTpSjDzdUu0Nq2QGw/Thinkly---SOEN-490?node-id=3003-1352&p=f&t=FTOcanlrFrWPHPoa-0) to Figma.
