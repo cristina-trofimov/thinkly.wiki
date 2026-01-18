@@ -455,3 +455,118 @@ TODO:
 - Peer evaluation (due: 17 nov)
 
 
+***
+# Monday, November 10th, 2025
+**Atendance:** 
+Brandon, Cristina, Jackson, Lawrence, Midhurshaan, Nao, Oviya
+
+**Absent:** 
+Constance, Boudour, Julia
+
+**Note taker:**
+Brandon
+
+**Notes:** 
+Short meeting to review everybody's progress.
+
+**Action items:** 
+- Brandon is still working on Load Testing wiki, gonna be done before the release deadline
+- Mid also needs to finish a few wikis
+- Need to reformat the release
+- Jackson needs to do the cost of this iteration
+- Need to finish the presentation slides
+- Remind everyone that there are still 5 unclaimed slides to work on.
+
+
+***
+# Wednesday, November 12th, 2025
+**Atendance:** 
+Brandon, Cristina, Jackson, Lawrence, Midhurshaan, Nao, Oviya, Julia, Renaud(Stakeholder)
+
+**Absent:** 
+Constance, Boudour
+
+**Note taker:**
+Mid, Brandon
+
+**Notes:** 
+- Fix breadcrumbs for the home page.
+- Update the Past Leaderboards page with pagination or scrolling (scrolling preferred by Alex).
+- Implement a "Copy from table" feature (or Download CSV) for old leaderboards; verify that pasting into Excel maintains cell separation.
+- Transition to messaging for small updates in the future rather than holding full meetings.
+- Ensure riddles are only linked to questions within a competition instance.
+- Maintain the current UI implementation of two separate cooldown timers for riddles and questions.
+- Plan for preset email notifications using an official SCS/Thinkly domain and templates once the domain is purchased.
+- Update Admin Stats to include time period filters and the ability to filter by AlgoTime or competitions individually.
+- Adjust the "Create Competition" button height to match other cells in the manage competitions view.
+
+**Action items:** 
+- Julia – fix breadcrumb bug / research for docker central logger
+- Mid – finish manage accounts page backend connection and remove the create user button
+- Oviya - Algotime competition 
+- Nao -Leaderboards, current, bug 
+- Law - Code editor 
+- Jackson - Riddle documentation, 
+- Brandon - DB tasks, bug for user ID
+- Boudour – continue working on admin dashboard backend
+- Tina – Role based access / refactoring
+
+
+***
+# Wednesday, November 19th, 2025
+**Atendance:** 
+Brandon, Boudour, Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan
+
+**Absent:** 
+Cristina, Julia
+
+**Note taker:**
+Nao, Brandon
+
+**Notes:** 
+- A new .env folder has been added to the backend.
+- Database architecture update: AlgoTimeQuestions and CompetitionQuestion have been merged into a single Question entity.
+- Discussion on AlgoTime sessions: Determined they require start/end times and a repeat function (with a mandatory end-repeat date). Repeated sessions will be linked via an algotime_series_name ID.
+- Riddles update: Audio files will not be included in this iteration; potential future hosting on Supabase depending on reusability.
+- UI considerations: Adding a filter for selecting questions and potentially replacing the banner with a countdown.
+
+**Action items:** 
+- Constance: Push local judging system changes to GitHub and set up temporary hosting on a personal machine.
+- Lawrence: Fix Codecov issues caused by the previous commit (assisted by Nao).
+- Brandon: Rewrite the database and set up the question upload endpoint.
+- Boudour: Continue development on the Admin Dashboard.
+- Oviya: Build the AlgoTime Series UI and implement the question selection filter.
+- Nao: Resolve database connection issues and assist Lawrence with Codecov.
+- Jackson: Link questions with riddles across the frontend and backend.
+
+
+***
+# Thursday, January 8th, 2025
+**Atendance:** 
+Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia
+
+**Absent:** 
+Cristina, Brandon, Boudour
+
+**Note taker:**
+Julia
+
+**Notes:** 
+- We looked through our grading scheme from last release to see what we improved on and what we should still improve on.
+- Remind everybody that the release is on the 26th of January.
+
+**Action items:** 
+- Mid: fix home UI and fix small bugs
+- Oviya: Algotime page
+- Julia: User profile page
+- Jackson: file upload feature
+- Lawrence: still working on the coding page
+- Cristina: available page based on role, also fix being able to access the home page without logging in (by writing the url)
+- Constance: continue on judge0
+- Boudour: connect admin dashboard backend to frontend
+- Brandon: continue on his task
+- Nao: finish edit competition, fix leaderboards
+
+- **Action items for the whole team:**
+    - **Jan 17th** finish all our tasks, and we’ll separate tasks for deployment, user testing, and slide recordings
+    - Finish all recordings on the **23rd** → we will each do our own separate voice recordings, and Julia will edit the visuals and the sounds together
