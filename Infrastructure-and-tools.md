@@ -8,9 +8,9 @@
 **Purpose**: Cloud platform for backend API and Judge0 deployment.  
 Railway provides seamless deployment with automatic scaling, built-in PostgreSQL databases, and environment variable management, making it ideal for hosting our FastAPI backend and Judge0 code execution engine with minimal DevOps overhead.
 
-### Vercel
-**Purpose**: Static site hosting and frontend deployment.  
-Vercel offers edge network distribution, automatic HTTPS, and instant deployments for our React frontend, ensuring fast global performance with built-in CI/CD integration that deploys every Git push automatically.
+### Netlify
+**Purpose**: Static site hosting and frontend deployment.
+Netlify provides global edge network distribution, automatic HTTPS, continuous deployment from Git, and instant previews for every pull request. Our React frontend is deployed automatically on every Git push, ensuring fast global performance and easy CI/CD integration.
 
 ---
 
