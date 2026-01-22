@@ -570,3 +570,52 @@ Julia
 - **Action items for the whole team:**
     - **Jan 17th** finish all our tasks, and we’ll separate tasks for deployment, user testing, and slide recordings
     - Finish all recordings on the **23rd** → we will each do our own separate voice recordings, and Julia will edit the visuals and the sounds together
+
+***
+# Sunday, January 18th, 2025
+**Atendance:** 
+Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia, Cristina, Brandon, Boudour
+
+**Absent:** 
+-
+
+**Note taker:**
+Oviya, Julia
+
+**Notes:** 
+- Clarified misunderstandings around AlgoTime session management
+- Reviewed bugs from recent merges, mainly path-related issues
+- Discussed approach for AlgoTime leaderboard
+- Temporary solution: one general leaderboard for all AlgoTime
+- Reviewed required changes for Manage Competitions page (Nao’s issue):
+- Clicking a competition opens its detail view
+- Add Upcoming / Active / Completed status tags next to the title
+- Leaderboards should display:
+- Top 10 users
+- Current user’s position
+- One user above and below the current user
+- Add pagination for the live leaderboard
+- Checked in on everyone’s current tasks and helped unblock major issues
+- Discussed deployment strategy for the app and database
+- Defined presentation task separation
+- Each person records voice memos
+- Audio will be compiled with time separation
+- Planned user feedback collection via Google Forms
+
+**Action items:** 
+- Mid: Assist with application deployment & Create and manage Google Forms for user feedback & Coordinate feedback collection
+- Oviya: Support user feedback collection & Review and summarize Google Forms responses
+- Julia: Assist with application deployment & Help troubleshoot deployment-related issues
+- Jackson: Assist with application deployment & Support testing after deployment
+- Lawrence: still working on the coding page
+- Cristina: Assist with application deployment & Validate deployment configuration and environment setup
+- Constance: continue on judge0
+- Boudour: continue on her task
+- Brandon: continue on his task
+- Nao: Implement updates to the Manage Competitions page: Enable click-to-view competition details & Add Upcoming / Active / Completed status tags & Update leaderboard view (Show top 10 users & Show current user with one rank above and below & Add pagination for the live leaderboard & Address any path-related issues affecting current tasks)
+
+- **Action items for the whole team:**
+    - Record and submit voice memo for presentation
+    - Ensure recordings follow agreed time separation
+
+Continue reporting blockers during weekly meetings
