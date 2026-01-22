@@ -539,6 +539,12 @@ Nao, Brandon
 - Nao: Resolve database connection issues and assist Lawrence with Codecov.
 - Jackson: Link questions with riddles across the frontend and backend.
 
+***
+# During iteration 6 
+- it was extremely difficult to meet during the test seasons and then during the breaks we also had very split schedules. We decided to cancel meetings for that iteration and instead do a chat version so everyone could participate on their own time
+- we were active on our groupchat and giving updates via text compared to on a voice call
+- most of use finished our task on time
+- some had a bit more difficulties and had to push their task and requested help
 
 ***
 # Thursday, January 8th, 2025
