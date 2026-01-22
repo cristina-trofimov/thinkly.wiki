@@ -17,7 +17,7 @@ Production | Netlify | Railway.app (production) | Railway PostgreSQL | Railway C
 
 
 <h2>Environment Variables Management</h2>
-<h3>Frontend (Vercel)</h3>
+<h3>Frontend (Netlify)</h3>
 <pre><code>VITE_API_URL=&lt;to be filled later&gt;
 VITE_ENVIRONMENT=&lt;to be filled later&gt;
 </code></pre>
@@ -42,11 +42,11 @@ Before deploying any release, ensure the following items are completed:
 Step-by-step instructions for deploying a release:
 <ul>
 <li>[ ] Take a backup of the production database.</li>
-<li>[ ] Set environment variables for production on Vercel and Railway.</li>
+<li>[ ] Set environment variables for production on Netlify and Railway.</li>
 <li>[ ] Ensure Docker containers (Judge0) are running correctly.</li>
 <li>[ ] Push backend changes to Railway production branch.</li>
 <li>[ ] Run database migrations.</li>
-<li>[ ] Deploy frontend build to Vercel production.</li>
+<li>[ ] Deploy frontend build to Netlify production.</li>
 </ul>
 <h2>Post-Deployment checklist</h2>
 After deployment, verify the system’s stability and user accessibility:
@@ -145,7 +145,7 @@ After deployment, verify the system’s stability and user accessibility:
 <ul>
 <li>Complete documentation (deployment, troubleshooting, user guides)</li>
 <li>Admin access and credentials</li>
-<li>Railway/Vercel project ownership transfer</li>
+<li>Railway/Netlify project ownership transfer</li>
 <li>Basic maintenance guide for future volunteers</li>
 </ul>
 <hr>
