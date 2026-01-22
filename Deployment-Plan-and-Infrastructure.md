@@ -12,8 +12,8 @@ Full release (only exceptional teams will have a general release, but everyone s
 Environment | Frontend | Backend | Database | Judge0 | Purpose
 -- | -- | -- | -- | -- | --
 Development | Local (npm dev) | Local  | Local PostgreSQL | Local Docker | Developer testing
-Staging | Vercel Preview | Railway.app (staging) | Railway PostgreSQL | Railway Container | Pre-production & user acceptance testing
-Production | Vercel | Railway.app (production) | Railway PostgreSQL | Railway Container | Live application ready for use 
+Staging | Netlify Branch Deploy | Railway.app (staging) | Railway PostgreSQL | Railway Container | Pre-production & user acceptance testing
+Production | Netlify | Railway.app (production) | Railway PostgreSQL | Railway Container | Live application ready for use 
 
 
 <h2>Environment Variables Management</h2>
