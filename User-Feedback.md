@@ -12,7 +12,7 @@ By minimally interfering during task execution, we were able to assess the intui
 5. Log out 
 6. Create a new account by logging in to Google 
 
-## Creating a competition:
+## Creating a competition
 1. Go to [thinklyscs.com](http://thinklyscs.com/)
 2. Login using the following credentials <br>
     a. Username: <email> <br>
@@ -23,13 +23,13 @@ By minimally interfering during task execution, we were able to assess the intui
 6. Edit an existing competition
 7. View past leaderboards
 
-## Create an algotime session 
+## Creating an algotime session 
 1. Navigate back to dashboard
 2. Click Manage Algotime Sessions
 3. Create a new algotime session 
 4. Verify that the newly created session is displayed on the Manage algotime sessions page
 
-## Create new Riddle
+## Creating a new Riddle
 1. Navigate back to dashboard
 2. Click Manage Riddles
 3. Create a new riddle with a file
