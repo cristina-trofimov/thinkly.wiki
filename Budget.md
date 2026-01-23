@@ -8,9 +8,9 @@ The goal is to keep total recurring expenses **under $50/month mentionned by the
 ##  Monthly Operating Budget
 | Ressource | Tool | Instances | Size | Cost/Month | extra info |
 | --------- | ----- | -------- | ---- | ---- | -------- |
-| FastAPI App Backend | Railway.app services | 1 | 512 MB Ram | 7$ | always on backend |
+| FastAPI App Backend | Railway.app services | 1 | 1 GB Ram | 5$ | always on backend |
 | Judge0 servers | Railway.app services | 2 | 1024 MB Ram | 7+7*0.04 = 7.28$ | extra instance will only run during competitions (when need more processing power) |
-| Postgres DB (railway managed)+ Backend hosting| Railway Managed Database + Deployment| 1 | 5 GB | 5$ | managed will make our life easier |
+| Postgres DB (railway managed)| Railway Managed Database| 1 | 5 GB | 5$ | managed will make our life easier |
 | frontend Hosting | Netlify | 1 | static hosting | 0 | free tier |
 | **Domain (buy + DNS connection)** | GoDaddy  | 1 | .com / .ca | 2.5$ | ~$30/year; connect via DNS to Netlify (frontend), Railway (API), and Brevo (email DomainKey Identified Email so it doesn't go into Junk) |
 | **Email Service (notifications + verification)** | Brevo  | 1 | free tier (300 emails/day) | 0$ | used for verification emails, competition reminders, and leaderboard updates, usually 9$ |
