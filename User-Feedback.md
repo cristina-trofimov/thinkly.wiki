@@ -5,7 +5,7 @@ By minimally interfering during task execution, we were able to assess the intui
 
 # Workflows
 ## Creating an account
-1. Navigate to [thinklyscs.com](http://thinkly.com/)
+1. Navigate to [thinklyscs.com](http://thinklyscs.com/)
 2. Create a new account 
 3. Navigate to your profile
 4. Attempt to change your password
