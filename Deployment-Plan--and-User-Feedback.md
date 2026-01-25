@@ -1,9 +1,26 @@
 # Deployment Plan
-Our deployment plan involved delivering a stable version of the application for user testing and feedback. Both the frontend and the backend were deployed to a publicly accessible environment, allowing users to interact with the system through a real domain (i.e. [thinklyscs.com](https://thinklyscs.com/)).
 
-We first verified the functionality of our website locally in a test environment, and once it was established that the core features of our website were functioning without error, we deployed to production.
+Our deployment strategy focused on delivering a stable, publicly accessible version of the application for user testing and feedback. The system is accessible via our real domain, [thinklyscs.com](https://thinklyscs.com/).
 
-Once it was deployed, we monitored the system to ensure there are no major issues. 
+## Infrastructure
+
+We utilized a split-hosting strategy to optimize for frontend performance and backend reliability:
+
+- **Frontend (Netlify):** The frontend is hosted on Netlify. To support client-side routing (Single Page Application behavior) and prevent common 404 errors on refresh, we configured specific redirect rules to rewrite all requests to `index.html`.
+- **Backend (Railway):** The backend API is deployed as a service on Railway.
+- **Database (Railway):** We provisioned a PostgreSQL database as a separate, dedicated instance within Railway, distinct from the application service, ensuring modularity and data persistence.
+
+## Continuous Deployment (CI/CD)
+
+We implemented an automated deployment pipeline to ensure rapid iteration:
+
+- **GitHub Integration:** Both Netlify and Railway are directly connected to our GitHub repository.
+- **Automated Updates:** The pipeline is configured to trigger automatically. Every Pull Request merged or push made to the `main` branch initiates a fresh build and deployment on both platforms, ensuring the live site always reflects the latest stable code.
+
+## Verification & Monitoring
+
+1. **Local Testing:** Before deploying to production, we verified the functionality of the website locally in a test environment to ensure core features functioned without error.
+2. **Production Monitoring:** Post-deployment, we continue to monitor the system to ensure stability and verify that the integration between the Netlify frontend and Railway backend remains seamless.
 
 # User Feedback
 ## Overview
