@@ -1,6 +1,6 @@
 # Deployment Plan
 
-Our deployment strategy focused on delivering a stable, publicly accessible version of the application for user testing and feedback. The system is accessible via our real domain, [thinklyscs.com](https://thinklyscs.com/).
+Our deployment strategy focused on delivering a stable, publicly accessible version of the application for user testing and feedback. The system is accessible via our domain, [thinklyscs.com](https://thinklyscs.com/).
 
 ## Infrastructure
 
