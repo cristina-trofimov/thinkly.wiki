@@ -15,7 +15,8 @@ Our project is built using a clear, standard structure. We split everything into
 This diagram illustrates the key entities and relationships that define our system’s core structure.
 Since our project is built with a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t that applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
 
-<img width="1000" height="550" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
+<img width="1566" height="801" alt="image" src="https://github.com/user-attachments/assets/e2812e5a-6e29-484c-87b5-f9d056c76c5a" />
+
 
 ###  User & Account Management
 
@@ -91,7 +92,8 @@ This diagram extends the participant flow by including additional functionalitie
 This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
 It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
 
-<img width="6650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
+<img width="1532" height="891" alt="image" src="https://github.com/user-attachments/assets/58e01d51-ba34-49f6-b424-68600161c9a3" />
+
 
 ###  User & Authentication Layer
 
@@ -191,3 +193,9 @@ This sequence shows how an administrator creates and publishes a new competition
 | **1. Login** | The admin provides login credentials to the system, and the system displays the **Home Page** with an option to navigate to the **Admin Dashboard** tab after successful authentication. |
 | **2. Manage Competitions** | The admin navigates to the **Admin Dashboard** and clicks on the link to manage competitions, where the system presents the list of existing competitions. |
 | **3. Competition Creation** | The admin clicks on the **new** button and fills out the form that the system presents to them, which includes fields such as the duration, description, start time, end time, email content, and questions to select. When done, the admin clicks on preview, and the system shows a summary of the competition details, along with the email to be sent. The admin can then click to publish, and the system will let them know that it has been published. |
+
+### Past Diagrams 
+## Domain Model 
+<img width="1000" height="550" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
+## ER Diagram 
+<img width="6650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
