@@ -59,3 +59,7 @@ By minimally interfering during task execution, we were able to assess the intui
 2. Click Manage Riddles
 3. Create a new riddle with a file
 4. Verify that the newly created riddle is displayed on the Manage riddles page
+
+### Moving Forward
+Based on the feedback received, issues were created on GitHub to fix the common problems people faced.
+
