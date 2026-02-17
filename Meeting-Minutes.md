@@ -547,7 +547,7 @@ Nao, Brandon
 - some had a bit more difficulties and had to push their task and requested help
 
 ***
-# Thursday, January 8th, 2025
+# Thursday, January 8th, 2026
 **Atendance:** 
 Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia
 
@@ -578,7 +578,7 @@ Julia
     - Finish all recordings on the **23rd** → we will each do our own separate voice recordings, and Julia will edit the visuals and the sounds together
 
 ***
-# Sunday, January 18th, 2025
+# Sunday, January 18th, 2026
 **Atendance:** 
 Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia, Cristina, Brandon, Boudour
 
@@ -625,3 +625,49 @@ Oviya, Julia
     - Ensure recordings follow agreed time separation
 
 Continue reporting blockers during weekly meetings
+
+***
+# Saturday, January 4th 2026
+**Attendance**
+Jackson, Oviya, Midhurshaan, Julia, Cristina, Alex (Stakeholder)
+
+**Absent** 
+Brandon, Boudour, Lawrence, Nao, Constance
+
+**Note Taker(s)**
+Oviya, Julia
+
+**Notes:** <br>
+
+The meeting was in person with the Stakeholder, where we let Alex test our deployed application while filling out the user feedback Google Form.
+
+**Action items:**  <br>
+- Create issues for fixes based on the user feedback gotten from the Google Form (feedback from not only the stakeholder but everybody else as well).
+
+
+***
+# Sunday, February 8th, 2026
+**Attendance**
+Jackson, Oviya, Midhurshaan, Julia, Cristina, Brandon, Boudour, Lawrence, Nao, Constance
+
+**Absent** 
+Constance
+
+**Note Taker(s)**
+Oviya
+
+**Notes:** <br>
+
+We talked about what everybody's current task is to finish for the next day (end of iteration 9).
+- Lawrence: Competition Dashboard working on it, complete for next iteration, she is working on updating console ui and test cases
+- Jackson: `.env` variable issue, he will look into email scheduling issues, Fix create Riddles
+- Boudour: Login page issue, requirement for password 
+- Tina: Working on refresh token , currently having a race condition issue
+- Brandon: working on questions, need to fix the ui, talked about all the fixes 
+- Oviya: Algotime name issue 
+- Mid: Fixing admin dashboard 
+- Constance: Test cases issue, 
+
+
+**Action items:**  <br>
+- Finish our tasks for the next iteration.
