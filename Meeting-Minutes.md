@@ -666,8 +666,48 @@ We talked about what everybody's current task is to finish for the next day (end
 - Brandon: working on questions, need to fix the ui, talked about all the fixes 
 - Oviya: Algotime name issue 
 - Mid: Fixing admin dashboard 
-- Constance: Test cases issue, 
+- Constance: Test cases issue
 
 
 **Action items:**  <br>
 - Finish our tasks for the next iteration.
+
+
+***
+# Sunday, February 15th, 2026
+**Attendance**
+Jackson, Oviya, Midhurshaan, Cristina, Brandon, Lawrence, Nao, Julia
+
+**Absent** 
+Constance, Boudour
+
+**Note Taker(s)**
+Oviya, Julia
+
+**Notes:** <br>
+
+We talked about what everybody is doing/will do/finished:
+- Cristina: fixing end-to-end problems in her issue, will push soon
+- Law: starting on submission, will need to discuss with Jackson to update the db. Overall, needs to discuss with many team members
+- Brandon: Working on questions 
+- Nao : Working on user feedback, setting up to get user clicks and track
+- Julia : done the fixing sidebar issues, next task to fix profile
+- Oviya : Fix algotime 
+- Mid: Fix manage accounts 
+
+Topics we discussed:
+- We need to define restrictions for the code feature  (ex: user inputs, test case sizes…)
+- Making DB changes to host, we need to keep track of those
+
+**Action items:**  <br>
+- Will need to finish all features by March 23rd (iteration 12) to allow the last iteration for us to do fixes if needed, and to focus on documentation.
+
+Create **Github** issues for the following:
+- Need to change cursor to a hand when a field is clickable
+- Refactor banner to pass comp id
+- Move judge0 to railway
+- Banner redirecting when opened on phone 
+- Need to add the functionality to pass down the owner role to a new owner
+- Need to create a new issue for banner when opened on phone 
+- Make all input field have a purple highlight
+- Need to make all search boxes purple
