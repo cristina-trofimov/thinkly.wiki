@@ -711,3 +711,30 @@ Create **Github** issues for the following:
 - Need to create a new issue for banner when opened on phone 
 - Make all input field have a purple highlight
 - Need to make all search boxes purple
+
+***
+# Sunday, February 22th, 2026
+**Attendance**
+Oviya, Midhurshaan, Constance, Julia, Lawrence, Nao, Brandon, Jackson
+
+**Absent**
+Cristina, Boudour
+
+**Notetaker**
+Midhurshaan, Oviya
+
+**Notes** <br>
+- Law: finish competitions dashboard, currently working on add submission
+- Jackson: Finishing up env task for this week
+- Brandon: Finish Object-oriented question support
+- Mid: finish manage accounts page refactor
+- Oviya: finish up algotime session creation refactor
+- Constance: work on attaching test cases to problems
+- Constance: change favicon on tab
+- Constance & Jackson: Look at hosting judge0 on railway
+- Create issue for algotime: edit and delete
+- Julia: Investigate the issues with logger
+- Plan deadlines for the Poster
+- Make issues related to poster presentation and look into what documents are needed to give in 
+
+
