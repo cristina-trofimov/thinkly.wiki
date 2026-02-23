@@ -134,4 +134,87 @@ Supabase is the best fit because:
 
 Cloudflare R2 is cheaper, but Supabase offers better **integration** for our use case.
 
+## R3 – Why We Chose PostHog for Deployment Metrics
 
+To compete for the Deployment Award, we needed **verifiable numerical evidence** of:
+
+- How many users used the platform  
+- What type of users they were  
+- Which features they interacted with  
+- How users progressed through key workflows  
+
+Basic server logs were insufficient because they only show raw requests and do not provide structured behavioral insights.
+
+---
+
+### Why We Selected PostHog
+
+We chose PostHog because it enabled precise, measurable deployment validation.
+
+#### 1. Accurate User Tracking
+
+PostHog allowed us to:
+
+- Track total registered users  
+- Measure daily and monthly active users  
+- Monitor peak usage during competitions  
+- Segment users by properties (e.g., student type)
+
+This gave us concrete numbers to demonstrate real-world adoption.
+
+---
+
+#### 2. Event-Based Feature Tracking
+
+We implemented custom events such as:
+
+- `problem_started`
+- `problem_submitted`
+- `competition_joined`
+- `leaderboard_viewed`
+
+This allowed us to:
+
+- Quantify which features were clicked  
+- Measure usage frequency per feature  
+- Identify the most and least used components  
+- Provide exact statistics for feature engagement  
+
+---
+
+#### 3. Funnel & Workflow Analysis + Structured Feedback
+
+PostHog’s funnel analysis enabled us to track:
+
+- How many users start a problem  
+- How many submit  
+- How many complete successfully  
+- Where users drop off  
+
+To complement behavioral data, we collected qualitative feedback using **Google Forms**.
+
+We assigned structured tasks to friends and family (e.g., “Join a competition,” “Solve a problem,” “View leaderboard”) and asked them to complete a Google Form reporting:
+
+- Ease of navigation  
+- Confusing steps  
+- Bugs encountered  
+- Overall experience rating  
+
+We then cross-referenced their feedback with PostHog event data to:
+
+- Confirm friction points  
+- Prioritize frequently occurring issues  
+- Validate whether design changes improved workflow completion rates  
+
+---
+
+### Conclusion
+
+By combining PostHog’s quantitative analytics with Google Forms’ qualitative feedback, we were able to:
+
+- Provide numerical proof of deployment scale  
+- Demonstrate real feature engagement  
+- Identify usability bottlenecks  
+- Incorporate measurable, data-driven improvements into design and implementation  
+
+This ensured our deployment was not only large in scale but also validated through structured user evidence.
