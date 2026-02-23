@@ -134,7 +134,7 @@ Supabase is the best fit because:
 
 Cloudflare R2 is cheaper, but Supabase offers better **integration** for our use case.
 
-## R3 – Why We Chose PostHog for Deployment Metrics
+## Why We Chose PostHog for Deployment Metrics
 
 To compete for the Deployment Award, we needed **verifiable numerical evidence** of:
 
