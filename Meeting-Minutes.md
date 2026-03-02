@@ -739,12 +739,12 @@ Midhurshaan, Oviya
 
 ***
 # Sunday, March 1st, 2026
-**Attendance**<br>
-Attendance: Oviya, Midhurshaan, Constance, Lawrence, Nao, Jackson, Boudour, Cristina, Brandon
-**Absent**<br>
-Julia
-**Notetaker**<br>
-Midhurshaan, Nao, oviya
+**Attendance**
+Oviya, Midhurshaan, Constance, Lawrence, Nao, Jackson, Boudour, Cristina, Brandon<br>
+**Absent**
+Julia<br>
+**Notetaker**
+Midhurshaan, Nao, oviya<br>
 
 **Notes** <br>
 - Nao will take care of question_instance filling throught question creation and algotime/competition - CANCELED
