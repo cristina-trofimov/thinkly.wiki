@@ -11,7 +11,7 @@ There are **two main workflows**:
 
 ## CI Pipeline
 
-**File:** `.github/workflows/ci.yml`
+**File:** `.github/workflows/CI_Pipeline.yml`
 
 ### **Overview**
 This workflow ensures that all commits and pull requests are validated through testing before being merged. It covers:
@@ -124,7 +124,7 @@ Ruff is an extremely fast Python linter written in Rust that checks for code qua
 
 ## Code Analysis Pipeline
 
-**File:** `.github/workflows/code-analysis.yml`
+**File:** `.github/workflows/sonarqube.yml`
 
 ### Overview
 This workflow performs code quality analysis and test coverage reporting using:
