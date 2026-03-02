@@ -737,34 +737,40 @@ Midhurshaan, Oviya
 - Plan deadlines for the Poster
 - Make issues related to poster presentation and look into what documents are needed to give in 
 
-Sunday, March 1st, 2026
+***
+# Sunday, March 1st, 2026
+**Attendance**
 Attendance: Oviya, Midhurshaan, Constance, Lawrence, Nao, Jackson, Boudour, Cristina, Brandon
-Absent: Julia
-Notetaker : Midhurshaan, Nao, oviya
-Nao will take care of question_instance filling throught question creation and algotime/competition - CANCELED
-Constance will fix the competition page to make the current competition be on top and remove the join button for other events
-We have a leakage (console.log) of a private key - MAKE AN ISSUE
-Julia will check the transferring from light mode to dark mode in the UI
-Mid will take the endpoint fixes 
-Auth fixes will be taken by Cristina (what is default postures)
-Group backend will be taken by jackson
-CI/CD issues will be taken by Nao
-Leaderboard fix so we dont query all user and only top 10 + 3 (user pre, current, post) - nao will check/ refractor check on the frontend
-Fix docker - nao 
-Email issue will be taken by jackson MAYBE
-ERRORS issues will be taken by no one for now 
-Investigate dynamically assigning page redirect to ‘join competition’ button in banner
+**Absent**
+Julia
+**Notetaker**
+Midhurshaan, Nao, oviya
 
-WORK for this iteration :
-CONSTANCE: attach test case, small ui issues, refactor algotime and competitions
-BRANDON: question feature
-BOUDOUR: preset code feature, she needs to discuss with law 
-JACKSON: Sonarqube issues, coors when creating routing issue 
-NAO: finished her issues, filling question instance
-MID: purple input fields, endpoints issue
-JULIA: will fix dark/light mode, fix central logger, and will do a redirecting banner if opened on phone
-LAW: linking coding pages to events, currently working on it, code constraints 
-OVIYA: edit, delete algotime, coding constraints
-Next week figure out poster 
-TINA: Auth issues, token issue
+**Notes** <br>
+- Nao will take care of question_instance filling throught question creation and algotime/competition - CANCELED
+- Constance will fix the competition page to make the current competition be on top and remove the join button for other events
+- We have a leakage (console.log) of a private key - MAKE AN ISSUE
+- Julia will check the transferring from light mode to dark mode in the UI
+- Mid will take the endpoint fixes 
+- Auth fixes will be taken by Cristina (what is default postures)
+- Group backend will be taken by jackson
+- CI/CD issues will be taken by Nao
+- Leaderboard fix so we dont query all user and only top 10 + 3 (user pre, current, post) - nao will check/ refractor check on the frontend
+- Fix docker - nao 
+- Email issue will be taken by jackson MAYBE
+- ERRORS issues will be taken by no one for now 
+- Investigate dynamically assigning page redirect to ‘join competition’ button in banner<br>
+
+WORK for this iteration :<br>
+- CONSTANCE: attach test case, small ui issues, refactor algotime and competitions
+- BRANDON: question feature
+- BOUDOUR: preset code feature, she needs to discuss with law 
+- JACKSON: Sonarqube issues, coors when creating routing issue 
+- NAO: finished her issues, filling question instance
+- MID: purple input fields, endpoints issue
+- JULIA: will fix dark/light mode, fix central logger, and will do a redirecting banner if opened on phone
+- LAW: linking coding pages to events, currently working on it, code constraints 
+- OVIYA: edit, delete algotime, coding constraints
+- Next week figure out poster 
+- TINA: Auth issues, token issue
 
