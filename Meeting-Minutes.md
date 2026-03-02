@@ -739,11 +739,11 @@ Midhurshaan, Oviya
 
 ***
 # Sunday, March 1st, 2026
-**Attendance**
+**Attendance**<br>
 Attendance: Oviya, Midhurshaan, Constance, Lawrence, Nao, Jackson, Boudour, Cristina, Brandon
-**Absent**
+**Absent**<br>
 Julia
-**Notetaker**
+**Notetaker**<br>
 Midhurshaan, Nao, oviya
 
 **Notes** <br>
