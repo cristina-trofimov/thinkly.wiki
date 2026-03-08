@@ -774,3 +774,33 @@ WORK for this iteration :<br>
 - Next week figure out poster 
 - TINA: Auth issues, token issue
 
+***
+# Sunday, March 8th, 2026
+**Attendance**
+Oviya, Midhurshaan, Lawrence, Nao, Jackson, Boudour, Cristina,<br>
+**Absent**
+Brandon, Constance<br>
+**Notetaker**
+Jackson<br>
+
+## Announcements & General Notes
+- **Iteration Planning:** Issues have been assigned for the next iteration (Iteration 13).
+- **Schedule Change:** Iterations will now end on Sundays instead of Mondays (Julia).
+- **Upcoming Meeting:** Nao announced a meeting tomorrow with Brandon regarding the `questions` class. Anyone who has questions about this class should attend.
+- **Competition Requirements:** Julia confirmed that in the competition, every question must include a riddle (it is a strict 1-to-1 relationship).
+
+## Blockers & Dependencies
+- **PR #252 (Brandon):** Needs SonarQube issues resolved. This is currently **blocking PR #280 (Boudour)** and **blocking Constance**.
+- **Issue #51 (Constance):** Constance is currently blocked on this, which in turn is **blocking Lawrence** from finishing Issue #286.
+
+## Individual Updates & Action Items
+- **Brandon:** Needs to update the PR to resolve SonarQube issues for #252.
+- **Boudour:** Completed issue #298 (assignment was moved from Cristina to Boudour). Will work on improving error handling with PR #330.
+- **Mid:** Moving PR #308 from the backlog into Iteration 11. Reported a bug where an admin is currently able to delete another admin.
+- **Constance:** Currently blocked on issue #51 and blocked by PR #252.
+- **Cristina:** Will fix the bug reported by Mid where an admin can delete another admin. For the testing environment variables issue, the team advised handling it directly within the CI pipeline instead of using a config file, so she is looking into that.
+- **Lawrence:** Finishing issue #286, which will be split into two subtasks due to the dependency on Constance completing issue #51. Teaming up with Nao to speak with stakeholders to figure out pointing calculations. *(Note: Lawrence was unaware of the 1-to-1 question-to-riddle requirement because that discussion happened during a hackathon).*
+- **Nao:** Teaming up with Lawrence to speak with stakeholders about the pointing calculations.
+- **Oviya:** The code constraint issue will not be completed this iteration; asked the team to clarify if these constraints are actually needed. Noted that owner-related features were not completed. Created a new issue to verify that only 1 instance of an owner exists in the database.
+- **Jackson:** Raised questions regarding the feature for uploading questions via JSON to verify if it is functioning correctly. Will join Julia on issue #281 for the poster.
+- **Julia:** Assigned to issue #281 for the poster, alongside Jackson.
