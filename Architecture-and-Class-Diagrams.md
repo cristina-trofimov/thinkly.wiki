@@ -6,7 +6,7 @@ For all existing arch diagrams, please only describe changes in your arch
 
 Our project is built using a clear, standard structure. We split everything into two main folders: `frontend` and `backend`. This matches the Model-View-Controller (MVC) way of building software. The `frontend` (the View) is what the user sees, built with **React**. The `backend` (the Controller and Model) handles all the data. For the backend, we are currently using **Flask**, but we are migrating to **FastAPI** because it’s fast and more modern. To keep the code clean, we keep the database setup files (**SQLAlchemy** Model logic) separate from the API files (**FastAPI** Controller routes) so they communicate cleanly with each other. This separation helps us manage all our data and business rules effectively.
 
-<img width="804" height="804" alt="image" src="https://github.com/user-attachments/assets/3fc3b8ab-f46b-4450-a627-c11c3b406618" />
+<img width="429" height="421" alt="image" src="https://github.com/user-attachments/assets/d8a852e8-2f79-4b1f-a34d-774d06e24b1f" />
 
 ***
 
