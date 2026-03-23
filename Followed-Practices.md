@@ -51,3 +51,5 @@ In this project, the practice is implemented by creating an `axiosClient` instan
 The axios setup can be seen in [axiosClient.tsx](https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/frontend/src/lib/axiosClient.tsx#L1).
 The use of the `axiosClient` can be seen in [auth.tsx](https://github.com/cristina-trofimov/thinkly/blob/36047d2edf4c44d50a4e03a318e6b0247c33aa2d/frontend/src/api/auth.tsx#L9)
 
+## Use Pre-defined Colours
+Using the pre-defined colours found in `frontend/src/index.css` instead of hardcoded HEX codes will allow the UI to look more consistent. This will also facilitate when switching themes (light mode to dark mode).
