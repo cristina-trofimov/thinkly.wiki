@@ -28,6 +28,8 @@ After deploying the website, we collected user feedback using a Google Form that
 
 By minimally interfering during task execution, we were able to assess the intuitiveness of the interface, the clarity of navigation, and the effectiveness of system feedback following user actions, such as form submissions and publishing workflows. This helped us determine whether users received clear and immediate confirmation when actions were successful, as well as appropriate feedback when errors occurred.
 
+For release 3, we organized a few in-person sessions of usability testing. Each of these was planned with a small group of 3-4 new users who had never seen the app and we first gave time for users to free roam the app before asking them to do a few tasks. We also held a small mock competition to test the load and to see how users would react in the moment. Since this is the last iteration, we fixed most issues right after they came up.
+
 ## Workflows
 ### Creating an account
 1. Navigate to [thinklyscs.com](http://thinklyscs.com/)
@@ -45,21 +47,38 @@ By minimally interfering during task execution, we were able to assess the intui
 3. Create a new competition.
 4. Disable email notification
 5. Publish competition
-6. Edit an existing competition
-7. View past leaderboards
+6. Edit an existing competition so it sends email to thinklycsc@gmail.com
+7. View past leaderboards and telling us which position they got for competition X
+8. Download the algotime leaderboard and add a competition leaderboard in the same excel
 
 ### Creating an algotime session 
 1. Navigate back to dashboard
 2. Click Manage Algotime Sessions
-3. Create a new algotime session 
+3. Create a new algotime session that spans over many weeks
 4. Verify that the newly created session is displayed on the Manage algotime sessions page
+5. change the riddle for the algotime and the name of one of the sessions
 
 ### Creating a new Riddle
 1. Navigate back to dashboard
 2. Click Manage Riddles
-3. Create a new riddle with a file
+3. Create a new riddle with a specific picture
 4. Verify that the newly created riddle is displayed on the Manage riddles page
 
-## Moving Forward
-Based on the feedback received, issues were created on GitHub to fix the common problems people faced.
+### Creating a new Question
+1. Navigate back to dashboard
+2. Click Manage Questions
+3. Create a few new questions
+4. Put 2 questions on the homepage
+5. Modify one of the question's test cases and title
+
+### Coding on the app
+1. Accessing the coding page for a question on the homepage
+2. Change language
+3. Solve the question and view the submission
+
+### Participating in a competition
+1. Finding 2 different ways of accessing a competiton
+2. looking at a past competition from users point of view
+3. completing 2 questions in the competiton (which includes the riddles that come with it)
+4. find you score in the leaderboard
 
