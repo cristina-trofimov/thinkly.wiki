@@ -856,5 +856,65 @@ Brandon, Oviya<br>
 - Wiki page 
 - Get riddles and testcases 
 
+**Nao**:
+- Finishing her last issue
+
 ## Action Items
 - Have a mid-week meeting as release is approaching 
+
+
+***
+# Sunday, March 22nd, 2026
+**Attendance**
+Oviya, Julia, Brandon, Constance, Jackson, Nao, Cristina, Boudour, Lawrence<br>
+**Absent**
+Mid<br>
+**Notetaker**
+Constance<br>
+
+## Notes
+- Explanation of the poster presentation
+- Discussion of who does what for the release slides
+
+### Individual Updates
+**Julia**: 
+- We have to reserve something for the plotter -> Cristina and Julia will saty on call afterwards to talk about this
+- Canva is going well
+
+**Brandon**:
+- Had to fix a few merge conflicts, without issues
+- Checkbox feature is done 
+
+**Constance**:
+- Attaching test cases to problems => everything is all ready, just need to attach to the API endpoint
+- AlgoTime got worked on in parallel, will be fixed for tomorrow
+
+**Lawrence**:
+- Working on linking things right now
+
+**Boudour**:
+- Finished her tasks
+- Will text Lawrence to see if she needs help 
+
+**Oviya**:
+- Will work on the algotime success/error message
+
+**Mid**:
+- ManageQuestions and ManageAlgotime is basically done, 
+- Need to add a few skeletons still
+
+**Jackson**:
+- Databases are created, and filled up
+- Deleted the algotime_id
+- Deployed earlier this week
+- Will finished the eCoNoMiCs WiKi PaGe
+
+**Cristina**:
+- Will fix tests for the AUTH refactoring soon, should be easy
+
+**Nao**:
+- Competitions part is done, waiting for AlgoTime Page refactor
+
+## Action Items
+- Will need to test for error messages upon multiple submissions -> We could do a competition between us or with a few friends, no big stress from that
+- UPCOMING FRIDAY IS THE LATEST DEADLINE FOR ALL CODE RELATED ISSUES
