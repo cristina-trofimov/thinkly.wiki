@@ -783,17 +783,17 @@ Brandon, Constance<br>
 **Notetaker**
 Jackson<br>
 
-## Announcements & General Notes
+**Announcements & General Notes**
 - **Iteration Planning:** Issues have been assigned for the next iteration (Iteration 13).
 - **Schedule Change:** Iterations will now end on Sundays instead of Mondays (Julia).
 - **Upcoming Meeting:** Nao announced a meeting tomorrow with Brandon regarding the `questions` class. Anyone who has questions about this class should attend.
 - **Competition Requirements:** Julia confirmed that in the competition, every question must include a riddle (it is a strict 1-to-1 relationship).
 
-## Blockers & Dependencies
+**Blockers & Dependencies**
 - **PR #252 (Brandon):** Needs SonarQube issues resolved. This is currently **blocking PR #280 (Boudour)** and **blocking Constance**.
 - **Issue #51 (Constance):** Constance is currently blocked on this, which in turn is **blocking Lawrence** from finishing Issue #286.
 
-## Individual Updates & Action Items
+**Individual Updates & Action Items**
 - **Brandon:** Needs to update the PR to resolve SonarQube issues for #252.
 - **Boudour:** Completed issue #298 (assignment was moved from Cristina to Boudour). Will work on improving error handling with PR #330.
 - **Mid:** Moving PR #308 from the backlog into Iteration 11. Reported a bug where an admin is currently able to delete another admin.
@@ -814,11 +814,11 @@ Cristina, Boudour, Nao<br>
 **Notetaker**
 Brandon, Oviya<br>
 
-## Notes
+**Notes**
 - Closed two issues as not planned
 - Will not work on custom testcases because it is not a core feature, and it wasn't requested by the stakeholders.
 
-### Individual Updates
+**Individual Updates**
 - **Julia**: 
    - Started working on the poster
    - Uses template from professor and some blurbs from our Wiki
@@ -859,7 +859,7 @@ Brandon, Oviya<br>
 - **Nao**:
    - Finishing her last issue
 
-## Action Items
+**Action Items**
 - Have a mid-week meeting as release is approaching 
 
 
@@ -872,11 +872,11 @@ Mid<br>
 **Notetaker**
 Constance<br>
 
-## Notes
+**Notes**
 - Explanation of the poster presentation
 - Discussion of who does what for the release slides
 
-### Individual Updates
+**Individual Updates**
 - **Julia**: 
    - We have to reserve something for the plotter -> Cristina and Julia will saty on call afterwards to talk about this
    - Canva is going well
@@ -915,7 +915,7 @@ Constance<br>
 - **Nao**:
    - Competitions part is done, waiting for AlgoTime Page refactor
 
-## Action Items
+**Action Items**
 - Will need to test for error messages upon multiple submissions -> We could do a competition between us or with a few friends, no big stress from that
 - UPCOMING FRIDAY IS THE LATEST DEADLINE FOR ALL CODE RELATED ISSUES
 
@@ -929,7 +929,7 @@ Julia, Brandon, Constance, Jackson, Boudour, Lawrence <br>
 **Notetaker**
 Oviya<br>
 
-## Notes
+**Notes**
 Showing stakeholder our website to date:
 - Owner issues
 - Submissions 
