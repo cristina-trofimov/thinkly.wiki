@@ -918,3 +918,22 @@ Constance<br>
 ## Action Items
 - Will need to test for error messages upon multiple submissions -> We could do a competition between us or with a few friends, no big stress from that
 - UPCOMING FRIDAY IS THE LATEST DEADLINE FOR ALL CODE RELATED ISSUES
+
+
+***
+# Thursday, March 26th, 2026
+**Attendance**
+Oviya, Nao, Cristina, Midhurshaan, Alex (Stakeholder)<br>
+**Absent**
+Julia, Brandon, Constance, Jackson, Boudour, Lawrence <br>
+**Notetaker**
+Oviya<br>
+
+## Notes
+Showing stakeholder our website to date:
+- Owner issues
+- Submissions 
+- Leaderboard resets 
+- Public questions 
+- Security for api requests
+- Authentication security - can't access endpoints without sign in 
