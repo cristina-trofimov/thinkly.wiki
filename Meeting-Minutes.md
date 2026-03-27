@@ -583,7 +583,7 @@ Julia
 Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia, Cristina, Brandon, Boudour
 
 **Absent:** 
-N/A
+Nobody
 
 **Note taker:**
 Oviya, Julia
