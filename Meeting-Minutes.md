@@ -819,45 +819,45 @@ Brandon, Oviya<br>
 - Will not work on custom testcases because it is not a core feature, and it wasn't requested by the stakeholders.
 
 ### Individual Updates
-**Julia**: 
-- Started working on the poster
-- Uses template from professor and some blurbs from our Wiki
-- Need the school VPN for printing the poster
+- **Julia**: 
+   - Started working on the poster
+   - Uses template from professor and some blurbs from our Wiki
+   - Need the school VPN for printing the poster
 
-**Brandon**:
-- Won't come to the poster presentation because of a holiday
-- will help with the printing
-- Question for homepage
+- **Brandon**:
+   - Won't come to the poster presentation because of a holiday
+   - will help with the printing
+   - Question for homepage
 
-**Constance**:
-- Attaching test cases to problems
-- Spoke with Alex, Brandon and Lawrence
-- Working better than expected
-- Progress, but not enough for a PR
-- Fixing algotime page (dark mode, session names)
+- **Constance**:
+   - Attaching test cases to problems
+   - Spoke with Alex, Brandon and Lawrence
+   - Working better than expected
+   - Progress, but not enough for a PR
+   - Fixing algotime page (dark mode, session names)
 
-**Lawrence**:
-- Fetching Questions is failing -> Works for Brandon, will sync up to try and see why it's not consistent
-- Merging with the side buttons for AlgoTime will be next PR (not trivial)
-- Language refactor PR has been waiting for review
-- Julia will help with some failing test cases
+- **Lawrence**:
+   - Fetching Questions is failing -> Works for Brandon, will sync up to try and see why it's not consistent
+   - Merging with the side buttons for AlgoTime will be next PR (not trivial)
+   - Language refactor PR has been waiting for review
+   - Julia will help with some failing test cases
 
-**Boudour**:
-- Preset code PR up
+- **Boudour**:
+   - Preset code PR up
 
-**Oviya**:
-- Working this week on AlgoTime leaderboard
+- **Oviya**:
+   - Working this week on AlgoTime leaderboard
 
-**Mid**:
-- Working on prettying up the Judge0 UI
-- Tool tip issue 
+- **Mid**:
+   - Working on prettying up the Judge0 UI
+   - Tool tip issue 
 
-**Jackson**:
-- Wiki page 
-- Get riddles and testcases 
+- **Jackson**:
+   - Wiki page 
+   - Get riddles and testcases 
 
-**Nao**:
-- Finishing her last issue
+- **Nao**:
+   - Finishing her last issue
 
 ## Action Items
 - Have a mid-week meeting as release is approaching 
@@ -877,43 +877,43 @@ Constance<br>
 - Discussion of who does what for the release slides
 
 ### Individual Updates
-**Julia**: 
-- We have to reserve something for the plotter -> Cristina and Julia will saty on call afterwards to talk about this
-- Canva is going well
+- **Julia**: 
+   - We have to reserve something for the plotter -> Cristina and Julia will saty on call afterwards to talk about this
+   - Canva is going well
 
-**Brandon**:
-- Had to fix a few merge conflicts, without issues
-- Checkbox feature is done 
+- **Brandon**:
+   - Had to fix a few merge conflicts, without issues
+   - Checkbox feature is done 
 
-**Constance**:
-- Attaching test cases to problems => everything is all ready, just need to attach to the API endpoint
-- AlgoTime got worked on in parallel, will be fixed for tomorrow
+- **Constance**:
+   - Attaching test cases to problems => everything is all ready, just need to attach to the API endpoint
+   - AlgoTime got worked on in parallel, will be fixed for tomorrow
 
-**Lawrence**:
-- Working on linking things right now
+- **Lawrence**:
+   - Working on linking things right now
 
-**Boudour**:
-- Finished her tasks
-- Will text Lawrence to see if she needs help 
+- **Boudour**:
+   - Finished her tasks
+   - Will text Lawrence to see if she needs help 
 
-**Oviya**:
-- Will work on the algotime success/error message
+- **Oviya**:
+   - Will work on the algotime success/error message
 
-**Mid**:
-- ManageQuestions and ManageAlgotime is basically done, 
-- Need to add a few skeletons still
+- **Mid**:
+   - ManageQuestions and ManageAlgotime is basically done, 
+   - Need to add a few skeletons still
 
-**Jackson**:
-- Databases are created, and filled up
-- Deleted the algotime_id
-- Deployed earlier this week
-- Will finished the eCoNoMiCs WiKi PaGe
+- **Jackson**:
+   - Databases are created, and filled up
+   - Deleted the algotime_id
+   - Deployed earlier this week
+   - Will finished the eCoNoMiCs WiKi PaGe
 
-**Cristina**:
-- Will fix tests for the AUTH refactoring soon, should be easy
+- **Cristina**:
+   - Will fix tests for the AUTH refactoring soon, should be easy
 
-**Nao**:
-- Competitions part is done, waiting for AlgoTime Page refactor
+- **Nao**:
+   - Competitions part is done, waiting for AlgoTime Page refactor
 
 ## Action Items
 - Will need to test for error messages upon multiple submissions -> We could do a competition between us or with a few friends, no big stress from that
