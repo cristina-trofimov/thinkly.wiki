@@ -804,3 +804,57 @@ Jackson<br>
 - **Oviya:** The code constraint issue will not be completed this iteration; asked the team to clarify if these constraints are actually needed. Noted that owner-related features were not completed. Created a new issue to verify that only 1 instance of an owner exists in the database.
 - **Jackson:** Raised questions regarding the feature for uploading questions via JSON to verify if it is functioning correctly. Will join Julia on issue #281 for the poster.
 - **Julia:** Assigned to issue #281 for the poster, alongside Jackson.
+
+***
+# Sunday, March 15th, 2026
+**Attendance**
+Oviya, Midhurshaan, Lawrence, Julia, Brnadon, Constance, Jackson<br>
+**Absent**
+Cristina, Boudour, Nao<br>
+**Notetaker**
+Brandon, Oviya<br>
+
+## Notes
+- Closed two issues as not planned
+- Will not work on custom testcases because it is not a core feature, and it wasn't requested by the stakeholders.
+
+### Individual Updates
+**Julia**: 
+- Started working on the poster
+- Uses template from professor and some blurbs from our Wiki
+- Need the school VPN for printing the poster
+
+**Brandon**:
+- Won't come to the poster presentation because of a holiday
+- will help with the printing
+- Question for homepage
+
+**Constance**:
+- Attaching test cases to problems
+- Spoke with Alex, Brandon and Lawrence
+- Working better than expected
+- Progress, but not enough for a PR
+- Fixing algotime page (dark mode, session names)
+
+**Lawrence**:
+- Fetching Questions is failing -> Works for Brandon, will sync up to try and see why it's not consistent
+- Merging with the side buttons for AlgoTime will be next PR (not trivial)
+- Language refactor PR has been waiting for review
+- Julia will help with some failing test cases
+
+**Boudour**:
+- Preset code PR up
+
+**Oviya**:
+- Working this week on AlgoTime leaderboard
+
+**Mid**:
+- Working on prettying up the Judge0 UI
+- Tool tip issue 
+
+**Jackson**:
+- Wiki page 
+- Get riddles and testcases 
+
+## Action Items
+- Have a mid-week meeting as release is approaching 
