@@ -2,6 +2,18 @@
 Put in your highlevel arch diagram (ie the major components)
 For all existing arch diagrams, please only describe changes in your arch
 
+
+## Architectural Model
+
+Presentation Layer: A TypeScript-based Web UI hosted on Netlify handles the user-facing coding environment, chat, and leaderboards.
+
+Application Layer: A core Python API processes business logic via REST and safely dispatches unvalidated user code to isolated, language-specific execution sandboxes (Python, Java, C++, JS/TS).
+
+Data Storage: Relational data—including users, problems, test cases, and submissions—is managed securely using PostgreSQL and Supabase.
+
+<img width="429" height="421" alt="Captsone poster" src="https://github.com/user-attachments/assets/e801683c-a2bd-40ac-bc6b-bfc700be59e2" />
+
+
 ## MVC Model
 
 Our project is built using a clear, standard structure. We split everything into two main folders: `frontend` and `backend`. This matches the Model-View-Controller (MVC) way of building software. The `frontend` (the View) is what the user sees, built with **React**. The `backend` (the Controller and Model) handles all the data. For the backend, we are currently using **Flask**, but we are migrating to **FastAPI** because it’s fast and more modern. To keep the code clean, we keep the database setup files (**SQLAlchemy** Model logic) separate from the API files (**FastAPI** Controller routes) so they communicate cleanly with each other. This separation helps us manage all our data and business rules effectively.
