@@ -104,7 +104,9 @@ This diagram extends the participant flow by including additional functionalitie
 This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
 It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
 
-<img width="1532" height="891" alt="image" src="https://github.com/user-attachments/assets/58e01d51-ba34-49f6-b424-68600161c9a3" />
+<img width="468" height="165" alt="image" src="https://github.com/user-attachments/assets/e687ac7c-9dc2-476f-8d69-e4e05a39003a" />
+
+
 
 
 ###  User & Authentication Layer
@@ -210,4 +212,7 @@ This sequence shows how an administrator creates and publishes a new competition
 ## Domain Model 
 <img width="1000" height="550" alt="SOEN490_diagrams-Domain Model drawio" src="https://github.com/user-attachments/assets/5057fc27-460f-4506-82a3-13cc45a161e6" />
 ## ER Diagram 
+Second iteration
+<img width="1532" height="891" alt="image" src="https://github.com/user-attachments/assets/58e01d51-ba34-49f6-b424-68600161c9a3" />
+First iteration
 <img width="6650" height="800" alt="ORM model" src="https://github.com/user-attachments/assets/5bab1723-ae85-46ae-afe1-688676010628" />
