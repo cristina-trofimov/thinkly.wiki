@@ -5,11 +5,11 @@ For all existing arch diagrams, please only describe changes in your arch
 
 ## Architectural Model
 
-Presentation Layer: A TypeScript-based Web UI hosted on Netlify handles the user-facing coding environment, chat, and leaderboards.
+**Presentation Layer:** A TypeScript-based Web UI hosted on Netlify handles the user-facing coding environment, chat, and leaderboards.
 
-Application Layer: A core Python API processes business logic via REST and safely dispatches unvalidated user code to isolated, language-specific execution sandboxes (Python, Java, C++, JS/TS).
+**Application Layer:** A core Python API processes business logic via REST and safely dispatches unvalidated user code to isolated, language-specific execution sandboxes (Python, Java, C++, JS/TS).
 
-Data Storage: Relational data—including users, problems, test cases, and submissions—is managed securely using PostgreSQL and Supabase.
+**Data Storage:** Relational data—including users, problems, test cases, and submissions—is managed securely using PostgreSQL and Supabase.
 
 <img width="429" height="421" alt="Captsone poster" src="https://github.com/user-attachments/assets/e801683c-a2bd-40ac-bc6b-bfc700be59e2" />
 
@@ -42,7 +42,9 @@ Since our project is built with a backend framework that doesn’t heavily rely 
 
 | Entity | Description |
 |---------|--------------|
-| **Competition** | Represents an active or upcoming competition that contains multiple problems. |
+| **BaseEvent** | Represents an event that has a start and end time. |
+| **AlgotimeSession** | Represents an active, past, or upcoming AlgoTime session that contains multiple questions. |
+| **Competition** | Represents an active, past, or upcoming competition that contains multiple questions with a corresponding riddle. |
 | **Leaderboard** | Displays rankings and results for all participants in a competition. |
 | **FinalScore** | Tracks performance metrics such as position, problems solved, completion time, and total points. |
 
@@ -104,7 +106,7 @@ This diagram extends the participant flow by including additional functionalitie
 This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
 It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
 
-<img width="468" height="165" alt="image" src="https://github.com/user-attachments/assets/e687ac7c-9dc2-476f-8d69-e4e05a39003a" />
+<img width="1500" height="700" alt="image" src="https://github.com/user-attachments/assets/e687ac7c-9dc2-476f-8d69-e4e05a39003a" />
 
 
 
