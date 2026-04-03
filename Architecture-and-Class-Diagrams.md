@@ -112,38 +112,39 @@ It captures entities related to **users**, **competitions**, **questions**, and 
 
 | Entity | Description |
 |---------|--------------|
-| **User** | Core table storing platform users. Contains username, email, names, user preferences, password salt, and type (`user`, `admin`, or `owner`). |
+| **UserAccount** | Core table storing platform users. Contains username, email, names, user preferences, password salt, and type (`user`, `admin`, or `owner`). |
 | **UserPreferences** | Linked 1-to-1 with User; holds customizable UI settings such as theme, notification toggles, and favourite programming language. |
-| **Session** | Manages authentication tokens (`jwt_token`), timestamps (`created_at`, `expires_at`), and active session states per user. |
+| **UserSession** | Manages authentication tokens (`jwt_token`), timestamps (`created_at`, `expires_at`), and active session states per user. |
 
 ### Question System
 
 | Entity | Description |
 |---------|--------------|
-| **BaseQuestion** | Base model for all questions. Includes basic information such as title, description, media, difficulty (`easy`, `medium`, `hard`), and solution fields. |
-| **QuestionTag** | Stores tags associated with each question for topic categorization, meant for filterization. |
-| **QuestionSet** | Groups all questions together [question bank] then separated into (e.g., weekly sets, themed challenges, comeptition questions). |
-| **algo_question_set** | Many-to-many junction linking algorithm questions to question sets. |
-| **AlgoTimeQuestion** | Extends `BaseQuestion` for “AlgoTime” mode questions, tracking a base score value. |
+| **Question** | The central repository for coding problems. Stores metadata including name, description, media, difficulty level, and audit timestamps. |
+| **Tag / QuestionTag** | Provides a categorization system (e.g., "Strings", "Graphs") through a many-to-many relationship to allow for efficient question filtering. |
+| **TestCase** | Stores JSON-formatted input and expected output data used to validate user code submissions against specific questions. |
+| **Language** | Defines supported programming languages, mapping Monaco Editor IDs to the specific Judge0 IDs used for remote code execution. |
+| **QuestionLanguageProperties** | Stores language-specific configurations for each question, such as boilerplate imports, preset classes, and the required starter template code. |
+| **Riddle** | Stores logic puzzles (question, answer, and optional files) that must be solved to "unlock" associated coding challenges. |
 
-### Competition Layer
-
-| Entity | Description |
-|---------|--------------|
-| **Competition** | Represents a coding competition event. Includes fields like name, location, date, start/end times, and cooldown. |
-| **CompetitionQuestion** | Links specific questions to a competition, with a base score per question. |
-| **Participation** | Tracks user particpation per competition. |
-| **CompetitionQuestionStats** | Logs user metrics for analytics such as attempts, completion status, and scores. |
-| **UserResult** | Aggregates total score and rank per user in each competition. |
-| **Scoreboard** | Similar to `UserResult` but designed for leaderboard updates. |
-| **UserCooldown** | Manages per-user cooldowns after submissions (e.g., preventing repeated spam submissions). |
-
-### Performance Tracking
+### Event & Instance Layer
 
 | Entity | Description |
 |---------|--------------|
-| **UserAnswer** | Stores each user’s submission text and timestamp per question. |
-| **UserAlgoTimeStats** | Tracks per-user performance for AlgoTime mode: number of attempts, best time, completion state, and awarded score. |
+| **BaseEvent** | The parent entity for all scheduled activities. Tracks event name, location, time windows, and submission cooldowns. |
+| **Competition** | A specialized event type that includes competition-specific logic, such as riddle cooldown timers and automated email notifications. |
+| **AlgoTimeSession** | A specialized event type belonging to an `AlgoTimeSeries`, grouping weekly algorithm sessions under a common series name. |
+| **QuestionInstance** | Acts as the bridge between a Question and an Event (Competition or AlgoTime), optionally attaching a Riddle requirement to that specific occurrence. |
+
+### Submission & Performance Tracking
+
+| Entity | Description |
+|---------|--------------|
+| **UserQuestionInstance** | Tracks a specific user's progress on a question instance, including points earned, riddle completion status, total time spent, and attempt count. |
+| **Submission** | Detailed log of every code execution. Captures the Judge0 output (stdout, stderr, memory, runtime), compilation results, and final status. |
+| **MostRecentSubmission** | A cache table that stores the latest code snippet and language choice per user per question for quick retrieval during active sessions. |
+| **CompetitionLeaderboard** | Aggregates user performance within a specific competition, tracking total score, problems solved, and total time. |
+| **AlgoTimeLeaderboard** | Tracks cumulative historical performance across AlgoTime sessions, ranking users by total score and algorithmic proficiency. |
 
 
 ***
