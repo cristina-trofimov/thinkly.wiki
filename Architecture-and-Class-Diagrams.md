@@ -106,9 +106,7 @@ This diagram extends the participant flow by including additional functionalitie
 This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
 It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
 
-<img width="1036" height="430" alt="image" src="https://github.com/user-attachments/assets/1744705e-110d-48f0-b03f-b40828eb97aa" />
-
-
+<img width="2500" height="600" alt="image" src="https://github.com/user-attachments/assets/4838083d-a76f-40bd-b776-82db9ab06626" />
 
 ###  User & Authentication Layer
 
