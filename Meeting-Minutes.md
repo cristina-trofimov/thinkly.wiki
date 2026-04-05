@@ -937,3 +937,60 @@ Showing stakeholder our website to date:
 - Public questions 
 - Security for api requests
 - Authentication security - can't access endpoints without sign in 
+
+***
+# Sunday, March 29, 2026
+**Attendance**
+Oviya, Nao, Cristina, Midhurshaan, Julia, Brandon, Constance, Jackson, Lawrence <br>
+**Absent**
+Boudour<br>
+**Notetaker**
+Nao<br>
+
+**Notes**
+- Looked over incomplete issues -> we are on track
+- Going over the website to see if we can find any issues
+- Any last UI/Bugs to fix
+- Discuss overall security
+
+**Individual Updates**
+- **Julia**: 
+   - Finish editing the presentation video
+   - Make sure all wiki pages are updated
+
+- **Brandon**:
+   - Finish his issue
+   - Look over the ERD that Oviya will make
+
+- **Constance**:
+   - Finished her PR so for now she doesn't have anything
+   - Might help Cristina with her PR for all the fixes
+
+- **Lawrence**:
+   - Finish her pr which fixes coding Area
+   - Warning so if user switches pages he doesn't lose all of his work
+
+- **Boudour**:
+   - Finished her tasks
+   - Will text Lawrence to see if she needs help 
+
+- **Oviya**:
+   - Fix Safari issues for input times 
+   - Fix ER diagram and update videos
+
+- **Mid**:
+   - Small UI fixes PR
+
+- **Jackson**:
+   - Finish econ wiki page after all issues are passed
+   - Push the last pr to deployment to update the website
+
+- **Cristina**:
+   - UI fixes
+   - Film the demo tonight
+
+- **Nao**:
+   - Fix the email sending so it doesn't break on first bad email
+
+**Action Items**
+- Get ready for the poster presentation day
