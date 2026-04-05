@@ -84,7 +84,7 @@ Midhurshaan, Julia, Nao, Jackson, Boudour, Constance, Julia, Jackson, Renaud(Sta
 Brandon, Cristina, Lawrence 
 
 **Note Taker(s)**
-Oviya 
+Oviya, Lawrence
 
 **Notes**
 Constance worked on Architecture 
@@ -464,7 +464,7 @@ Brandon, Cristina, Jackson, Lawrence, Midhurshaan, Nao, Oviya
 Constance, Boudour, Julia
 
 **Note taker:**
-Brandon
+Lawrence, Brandon
 
 **Notes:** 
 Short meeting to review everybody's progress.
@@ -555,7 +555,7 @@ Jackson, Lawrence, Nao, Oviya, Constance, Midhurshaan, Julia
 Cristina, Brandon, Boudour
 
 **Note taker:**
-Julia
+Julia, Lawrence
 
 **Notes:** 
 - We looked through our grading scheme from last release to see what we improved on and what we should still improve on.
@@ -654,7 +654,7 @@ Jackson, Oviya, Midhurshaan, Julia, Cristina, Brandon, Boudour, Lawrence, Nao, C
 Constance
 
 **Note Taker(s)**
-Oviya
+Oviya, Lawrence
 
 **Notes:** <br>
 
@@ -781,7 +781,7 @@ Oviya, Midhurshaan, Lawrence, Nao, Jackson, Boudour, Cristina,<br>
 **Absent**
 Brandon, Constance<br>
 **Notetaker**
-Jackson<br>
+Jackson, Lawrence<br>
 
 **Announcements & General Notes**
 - **Iteration Planning:** Issues have been assigned for the next iteration (Iteration 13).
@@ -870,7 +870,7 @@ Oviya, Julia, Brandon, Constance, Jackson, Nao, Cristina, Boudour, Lawrence<br>
 **Absent**
 Mid<br>
 **Notetaker**
-Constance<br>
+Constance, Lawrence<br>
 
 **Notes**
 - Explanation of the poster presentation
