@@ -968,3 +968,28 @@ Nao<br>
 
 **Action Items**
 - Get ready for the poster presentation day
+
+***
+# Sunday, April 5, 2026
+**Attendance**
+Oviya, Nao, Cristina, Midhurshaan, Julia, Constance, Boudour, Brandon <br>
+**Absent**
+Lawrence, Jackson<br>
+**Notetaker**
+Julia, Oviya<br>
+
+**Notes**
+- Went over what was left and bugs we found
+- Cristina will fix admin dashboard
+   - owner not being able to see stats
+      - Change if statement to include owner
+   - Bar graph shows the wrong dates
+- Brandon will fix the admin dashboard stats card
+   - When comp is done, data is deleted so graphs become empty
+   - add a table in the db to store those stats
+      - Submissions, number of questions solved, and avg solved time column
+- Brandon’s PR is done, needs a review
+
+
+**Action Items**
+- Finalize all of our tasks
