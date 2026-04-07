@@ -906,9 +906,9 @@ Constance, Lawrence<br>
 ***
 # Thursday, March 26th, 2026
 **Attendance**
-Oviya, Nao, Cristina, Midhurshaan, Alex (Stakeholder)<br>
+Oviya, Nao, Cristina, Midhurshaan,Jackson, Alex (Stakeholder)<br>
 **Absent**
-Julia, Brandon, Constance, Jackson, Boudour, Lawrence <br>
+Julia, Brandon, Constance, Boudour, Lawrence <br>
 **Notetaker**
 Oviya, Jackson<br>
 
