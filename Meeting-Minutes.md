@@ -292,7 +292,7 @@ Midhurshaan, Tina, Boudour, Brandon, Jackson, Lawrence, Nao, Oviya
 Constance, Julia
 
 **Note Taker(s)**
-Midhurshaan 
+Midhurshaan, Jackson
 
 **Notes:** <br>
 Finished DB schemas<br>
@@ -910,7 +910,7 @@ Oviya, Nao, Cristina, Midhurshaan, Alex (Stakeholder)<br>
 **Absent**
 Julia, Brandon, Constance, Jackson, Boudour, Lawrence <br>
 **Notetaker**
-Oviya<br>
+Oviya, Jackson<br>
 
 **Notes**
 Showing stakeholder our website to date:
