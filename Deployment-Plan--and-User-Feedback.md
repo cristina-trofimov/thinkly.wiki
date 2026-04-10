@@ -18,9 +18,30 @@ We implemented an automated deployment pipeline to ensure rapid iteration:
 - **Automated Updates:** The pipeline is configured to trigger automatically. Every Pull Request merged or push made to the `main` branch initiates a fresh build and deployment on both platforms, ensuring the live site always reflects the latest stable code.
 
 ## Verification & Monitoring
+How many total users:
+- 1 Owners
+- 2 Admins
+- 14 new users (8 active) <br/>
 
-1. **Local Testing:** Before deploying to production, we verified the functionality of the website locally in a test environment to ensure core features functioned without error.
-2. **Production Monitoring:** Post-deployment, we continue to monitor the system to ensure stability and verify that the integration between the Netlify frontend and Railway backend remains seamless.
+**how:**  The numbers came from the database directly where we removed all of OUR (the teams) accounts and check when they were created at (new users are users that join during the second half of the third release).
+  The active users where ones that made submissions.
+  The owner is our stakeholder.<br/>
+
+Most popular features:
+- Coding page: <br/>
+21 submissions and 12 solves with the most popular questions being No 51 (60 total page views). 9 solves were “easy” level and 3 were “medium”
+- Manage Questions page: <br/>
+28 questions were created by the admins and it is the most visited page by the admins and owner (24 views)
+Competition page and algotime page each got 15 and 9 views
+From the database, 88% of users are in dark mode<br/>
+
+**how:** Dark mode, number of questions created, solves and submissions all came from the database. (User preferences, question, submissions tables were used for this). Page views were collected from posthog where we log user activity and api calls.
+
+Here is an example of 1 user:
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/09554983-5739-40b8-86ac-813d47725dde" />
+
+## The numbers:
+
 
 # User Feedback
 ## Overview
