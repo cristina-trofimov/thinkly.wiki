@@ -45,7 +45,7 @@ From the database, 88% of users are in dark mode<br/>
 
 Here is an example of 1 user:
 <img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/09554983-5739-40b8-86ac-813d47725dde" />
-
+Here we see our user: logged in, solved a question and then navigated the website a bit
 
 # User Feedback
 ## Overview
