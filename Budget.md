@@ -136,9 +136,7 @@ Only **completed** story points in the **Done** column are included in the econo
 
 ## Cost Per Story Point
 
-\[
-\text{Cost per story point} = \frac{325000}{591} \approx 549.92
-\]
+**Cost per story point = 325,000 / 591 = ~$549.92 CAD**
 
 **Estimated cost per completed story point = ~$549.92 CAD**
 
