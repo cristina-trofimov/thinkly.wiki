@@ -17,7 +17,9 @@
 
 ## Environment Variables Management
 
+
 ### Frontend (Netlify)
+```
 DATABASE_URL=redacted
 GOOGLE_CLIENT_ID=redacted
 BREVO_API_KEY=redacted
@@ -28,8 +30,11 @@ VITE_SUPABASE_ANON_KEY=redacted
 VITE_PUBLIC_POSTHOG_KEY=redacted
 VITE_PUBLIC_POSTHOG_HOST=redacted
 VITE_BACKEND_URL=redacted
+```
+
 
 ### Backend (Railway)
+```
 DATABASE_URL=redacted
 GOOGLE_CLIENT_ID=redacted
 BREVO_API_KEY=redacted
@@ -39,6 +44,7 @@ SUPABASE_URL=redacted
 SUPABASE_ANON_KEY=redacted
 JUDGE0_URL=redacted
 JWT_SECRET_KEY=redacted
+```
 
 # Deployment Plan
 
