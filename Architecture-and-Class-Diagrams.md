@@ -62,7 +62,7 @@ Since our project is built with a backend framework that doesn’t heavily rely 
 | Entity | Description |
 |---------|--------------|
 | **Catalogs** | Collections organizing system data (`UserCatalog`, `ProblemCatalog`, `LeaderboardCatalog`). |
-| **Enums** | Defines fixed categories used throughout the system, such as `CodingLanguage` (Java, Python, C++, C#) and `SubmissionStatus` (Success, CompileError). |
+| **Enums** | Defines fixed categories used throughout the system, such as `CodingLanguage` (Java, Python, C++, C#, etc.) and `SubmissionStatus` (Success, CompileError, etc.). |
 
 
 ***
