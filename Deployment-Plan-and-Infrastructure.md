@@ -113,29 +113,29 @@ After deployment, verify the system’s stability and user accessibility:
 </ul>
 <hr>
 <h2>Phase 3: Beta Release </h2>
-<p><strong>Timeline</strong>: Iteration 10 - Due February 23rd<br>
+<p><strong>Timeline</strong>: Capstone Presentation Demo - April 2nd<br>
 <strong>Audience</strong>: Around 30 friends and peers in CS/SOEN programs at Concordia<br>
 <strong>Purpose</strong>: Real-world validation with target users who represent typical AlgoTime participants</p>
 <h3>Goals</h3>
 <ul>
 <li>Assess system performance and reliability under moderate load (~30 concurrent users)</li>
 <li>Evaluate overall user experience (UX)</li>
-<li>Gather feedback again on current workflow (survey on Google Form)</li>
+<li>Gather feedback again on current workflow</li>
 </ul>
 <h3>Deployment</h3>
 <ul>
 <li><strong>Environment</strong>: Production with limited access</li>
-<li><strong>Access</strong>: Invitation-only, email whitelist</li>
+<li><strong>Access</strong>: Invitation-only</li>
 </ul>
 <hr>
 <h2>Phase 4: Full Release (General Public)</h2>
 <p><strong>Timeline</strong>: Release 3 - Due April 13th<br>
-<strong>Audience</strong>: General public — particularly students and participants in SCS Concordia workshops.<br>
+<strong>Audience</strong>: General public<br>
 <strong>Purpose</strong>: Deliver a stable, fully functional version of Thinkly</p>
 <h3>Deployment</h3>
 <ul>
 <li><strong>Environment</strong>:  Production (public access)</li>
-<li><strong>Access</strong>: Public URL available to all users (no whitelist restrictions)</li>
+<li><strong>Access</strong>: Public URL available to all users</li>
 </ul>
 <h3>Launch Checklist</h3>
 <ul>
@@ -154,14 +154,6 @@ After deployment, verify the system’s stability and user accessibility:
 <li>Basic maintenance guide for future volunteers</li>
 </ul>
 <hr>
-<html><head></head><body><h1>Deployment Record</h1>
-<p>Track all deployments across environments with details, status, and any issues encountered.</p>
-
-Date | Version | Environment | Deployed By | Status | Changes/Features | Issues | Rollback
--- | -- | -- | -- | -- | -- | -- | --
-TBD |TBD| TBD | TBD | TBD | TBD | TBD | TBD
-
-
 </pre>
 
 
