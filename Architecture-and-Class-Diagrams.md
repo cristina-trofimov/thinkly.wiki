@@ -66,12 +66,14 @@ Since our project is built with a backend framework that doesn’t heavily rely 
 | **Catalogs** | Collections organizing system data (`UserCatalog`, `ProblemCatalog`, `LeaderboardCatalog`). |
 | **Enums** | Defines fixed categories used throughout the system, such as `CodingLanguage` (Java, Python, C++, C#, etc.) and `SubmissionStatus` (Success, CompileError, etc.). |
 
-###  Questions
+###  Questions & Submissions
 
 | Entity | Description |
 |---------|--------------|
 | **Question Instance** | Links a base event with a question. |
 | **User Question Instance** | Links a question instance to a user.  |
+| **Submission** | Stores a users submission. |
+| **Most Recent Submission** | Logs a users last submission to display later if needed.  |
 
 
 ***
