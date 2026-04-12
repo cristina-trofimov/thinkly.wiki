@@ -16,35 +16,117 @@ We implemented an automated deployment pipeline to ensure rapid iteration:
 - **GitHub Integration:** Both Netlify and Railway are directly connected to our GitHub repository.
 - **Automated Updates:** The pipeline is configured to trigger automatically. Every Pull Request merged or push made to the `main` branch initiates a fresh build and deployment on both platforms, ensuring the live site always reflects the latest stable code.
 
+## Pre-deployment Checklist
+Before deploying any release, ensure the following items are completed:
+
+- [ ] All code merged into `main` branch (or release branch if applicable)
+- [ ] CI/CD pipelines successfully pass build
+- [ ] End-to-end tests (Cypress) passing
+- [ ] No critical bugs or security vulnerabilities
+- [ ] Stakeholders have signed off on current sprint features
+
+## Deployment Procedure
+Step-by-step instructions for deploying a release:
+
+- [ ] Take a backup of the production database
+- [ ] Set environment variables for production on Netlify and Railway
+- [ ] Ensure Docker containers (Judge0) are running correctly
+- [ ] Push backend changes to Railway production branch
+- [ ] Run database migrations
+- [ ] Deploy frontend build to Netlify production
+
+## Post-Deployment Checklist
+After deployment, verify the system’s stability and user accessibility:
+
+- [ ] Monitor logs and dashboards for any anomalies
+- [ ] Check system health (frontend, backend & database queries)
+- [ ] Post release notes on GitHub (tag the new version e.g. `v1.0.0`, `v1.1.0`)
+- [ ] Update team and stakeholders on team Discord
+- [ ] Send URL to alpha/beta users when applicable
+
 ## Verification & Monitoring
 
 1. **Local Testing:** Before deploying to production, we verified the functionality of the website locally in a test environment to ensure core features functioned without error.
 2. **Production Monitoring:** Post-deployment, we continue to monitor the system to ensure stability and verify that the integration between the Netlify frontend and Railway backend remains seamless.
 
-## The numbers:
+## Deployment Diagram
+![Deployment Diagram](https://github.com/user-attachments/assets/fb72191e-7367-4db4-b5ff-e8f24fde6727)
 
-How many total users:
-- 1 Owners
-- 2 Admins
-- 14 new users (8 active) <br/>
+# Release Strategy
 
-**how:**  The numbers came from the database directly where we removed all of OUR (the teams) accounts and check when they were created at (new users are users that join during the second half of the third release).
-  The active users where ones that made submissions.
-  The owner is our stakeholder.<br/>
+Our release strategy follows a phased approach to ensure stability, gather feedback from our target community, and minimize risk. Each phase gradually expands our user base from internal stakeholders to the general public.
 
-Most popular features:
-- Coding page: <br/>
-21 submissions and 12 solves with the most popular questions being No 51 (60 total page views). 9 solves were “easy” level and 3 were “medium”
-- Manage Questions page: <br/>
-28 questions were created by the admins and it is the most visited page by the admins and owner (24 views)
-Competition page and algotime page each got 15 and 9 views
-From the database, 88% of users are in dark mode<br/>
+## Phase 1: Internal Release (Stakeholder Signoffs)
 
-**how:** Dark mode, number of questions created, solves and submissions all came from the database. (User preferences, question, submissions tables were used for this). Page views were collected from posthog where we log user activity and api calls.
+**Timeline:** End of each iteration (every 2 weeks)  
+**Audience:** Stakeholders, Team Members (13 people)  
+**Purpose:** Validate core functionality and ensure the platform meets the requirements  
 
-Here is an example of 1 user:
-<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/09554983-5739-40b8-86ac-813d47725dde" />
-Here we see our user: logged in, solved a question (number 78) and then navigated the website a bit
+### Criteria for Signoff
+- [ ] All user stories from current sprint completed
+- [ ] No critical bugs for deployed features
+- [ ] Workflow tested and approved
+
+### Deployment
+- **Environment:** Staging
+- **Access:** Invitation-only via private link
+
+## Phase 2: Alpha Release
+
+**Timeline:** Release 2 - Due January 26th  
+**Audience:** ~20 SCS Concordia members (exec team, volunteers...)  
+**Purpose:** Test with the core community who understand AlgoTime’s purpose and can provide valuable feedback  
+
+### Goals
+- Validate main functionalities with users familiar with AlgoTime’s weekly format and competitions
+- Identify usability issues from organizer/admin perspective
+- Identify gaps or missing features
+- Gather feedback on workflow (survey via Google Form)
+
+### Deployment
+- **Environment:** Production with limited access
+- **Access:** Invitation-only (email whitelist)
+
+## Phase 3: Beta Release
+
+**Timeline:** Capstone Presentation Demo - April 2nd  
+**Audience:** ~30 friends and peers in CS/SOEN at Concordia  
+**Purpose:** Real-world validation with representative users  
+
+### Goals
+- Assess system performance under moderate load (~30 concurrent users)
+- Evaluate overall user experience (UX)
+- Gather feedback on workflow
+
+### Deployment
+- **Environment:** Production with limited access
+- **Access:** Invitation-only
+
+## Phase 4: Full Release (General Public)
+
+**Timeline:** Release 3 - Due April 13th  
+**Audience:** General public  
+**Purpose:** Deliver a stable, fully functional version of Thinkly  
+
+### Deployment
+- **Environment:** Production (public access)
+- **Access:** Public URL available to all users
+
+### Launch Checklist
+- [ ] Stakeholder approval for public launch obtained
+- [ ] Frontend and backend successfully deployed to production
+- [ ] User and organizer documentation complete
+- [ ] All critical and high-priority bugs resolved
+- [ ] Privacy policy and terms of service ready
+
+## Handoff Plan for SCS Concordia
+
+Since the team will be graduating, the platform will be handed off to SCS Concordia with:
+
+- Complete documentation (deployment, troubleshooting, user guides)
+- Admin access and credentials
+- Railway/Netlify project ownership transfer
+- Basic maintenance guide for future volunteers
 
 # User Feedback
 ## Overview
@@ -105,4 +187,34 @@ For release 3, we organized a few in-person sessions of usability testing. Each 
 2. looking at a past competition from users point of view
 3. completing 2 questions in the competiton (which includes the riddles that come with it)
 4. find you score in the leaderboard
+
+## General Feedback from Users
+- Output tab too small for long error messages in the coding view → added a new popup window on code submission
+- Logout hard to find for non-technical users → moved to a familiar, Google-style position
+- Algotime creation page disliked → full visual redesign for better UX
+- Errors weren't obvious in form fields → invalid components now highlight bright red
+
+## Data
+How many total users:
+- 1 Owners
+- 2 Admins
+- 14 new users (8 active) <br/>
+
+**how:**  The numbers came from the database directly where we removed all of OUR (the teams) accounts and check when they were created at (new users are users that join during the second half of the third release).
+  The active users where ones that made submissions.
+  The owner is our stakeholder.<br/>
+
+Most popular features:
+- Coding page: <br/>
+21 submissions and 12 solves with the most popular questions being No 51 (60 total page views). 9 solves were “easy” level and 3 were “medium”
+- Manage Questions page: <br/>
+28 questions were created by the admins and it is the most visited page by the admins and owner (24 views)
+Competition page and algotime page each got 15 and 9 views
+From the database, 88% of users are in dark mode<br/>
+
+**how:** Dark mode, number of questions created, solves and submissions all came from the database. (User preferences, question, submissions tables were used for this). Page views were collected from posthog where we log user activity and api calls.
+
+Here is an example of 1 user:
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/09554983-5739-40b8-86ac-813d47725dde" />
+Here we see our user: logged in, solved a question (number 78) and then navigated the website a bit
 
