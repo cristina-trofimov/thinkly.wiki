@@ -66,7 +66,7 @@ For the **final capstone presentation**, an additional infrastructure cost was i
 
 The following breakdown estimates how much it would cost if this project were developed by professional consultants or employees in Montréal, instead of by students, over a period of **6 months**.
 
-| Category | Description | Annual Salary (CAD, Montréal) | Estimated 6-Month Cost |
+| Category | Description | Annual Salary (CAD, Montréal) | Estimated Cost for Project |
 |-----------|-------------|-------------------------------|------------------------|
 | Frontend Development | React/Next.js app with ShadCN UI, user dashboard, competition page, and forum integration (2 devs × 6 months) | ~$110,000 × 2 | ~$110,000 |
 | Backend Development | FastAPI/Flask API with PostgreSQL, authentication, Judge0 integration, question bank, leaderboard logic, and REST endpoints (2 devs × 6 months) | ~$110,000 × 2 | ~$110,000 |
