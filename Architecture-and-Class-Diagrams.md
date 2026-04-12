@@ -49,6 +49,7 @@ Since our project is built with a backend framework that doesn’t heavily rely 
 | **Competition** | Represents an active, past, or upcoming competition that contains multiple questions with a corresponding riddle. |
 | **Leaderboard** | Displays rankings and results for all participants in a competition. |
 | **FinalScore** | Tracks performance metrics such as position, problems solved, completion time, and total points. |
+| **LongTermStatistics** | Tracks all statistics to show in the admin dashboard. |
 
 ###  User Participation
 
@@ -64,6 +65,13 @@ Since our project is built with a backend framework that doesn’t heavily rely 
 |---------|--------------|
 | **Catalogs** | Collections organizing system data (`UserCatalog`, `ProblemCatalog`, `LeaderboardCatalog`). |
 | **Enums** | Defines fixed categories used throughout the system, such as `CodingLanguage` (Java, Python, C++, C#, etc.) and `SubmissionStatus` (Success, CompileError, etc.). |
+
+###  Questions
+
+| Entity | Description |
+|---------|--------------|
+| **Question Instance** | Links a base event with a question. |
+| **User Question Instance** | Links a question instance to a user.  |
 
 
 ***
