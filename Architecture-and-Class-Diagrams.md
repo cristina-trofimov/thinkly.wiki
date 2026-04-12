@@ -171,7 +171,8 @@ These diagrams illustrate the step-by-step interactions between users and the sy
 
 This sequence shows how a user engages with the AlgoTime workshotmode, from logging in to submitting solutions.
 
-<img width="733" height="773" alt="image" src="https://github.com/user-attachments/assets/8b99227c-c0b3-4634-92fc-5c25bdea5cdd" />
+<img width="733" height="772" alt="image" src="https://github.com/user-attachments/assets/f7bab32d-4d39-40b0-9e52-0389e0bc0a2b" />
+
 
 | Step | Description |
 |---------|--------------|
