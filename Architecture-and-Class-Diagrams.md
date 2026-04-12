@@ -171,7 +171,7 @@ These diagrams illustrate the step-by-step interactions between users and the sy
 
 This sequence shows how a user engages with the AlgoTime workshotmode, from logging in to submitting solutions.
 
-<img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AlgotimeUserInAlgotime drawio" src="https://github.com/user-attachments/assets/b3f11b34-517d-4a4c-8c7b-53df8016f452" />
+<img width="733" height="773" alt="image" src="https://github.com/user-attachments/assets/8b99227c-c0b3-4634-92fc-5c25bdea5cdd" />
 
 | Step | Description |
 |---------|--------------|
