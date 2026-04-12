@@ -26,8 +26,8 @@ Our project is built using a clear, standard structure. We split everything into
 
 This diagram illustrates the key entities and relationships that define our system’s core structure.
 Since our project is built with a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t that applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
+<img width="1633" height="801" alt="image" src="https://github.com/user-attachments/assets/09d94813-ccae-4a1e-a6f6-3c0308cc9d7d" />
 
-<img width="1566" height="801" alt="image" src="https://github.com/user-attachments/assets/e2812e5a-6e29-484c-87b5-f9d056c76c5a" />
 
 
 ###  User & Account Management
