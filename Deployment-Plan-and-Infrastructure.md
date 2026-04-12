@@ -23,7 +23,6 @@ GOOGLE_CLIENT_ID=redacted
 BREVO_API_KEY=redacted
 DEFAULT_SENDER_EMAIL=redacted
 DEFAULT_SENDER_NAME=redacted
-
 VITE_SUPABASE_URL=redacted
 VITE_SUPABASE_ANON_KEY=redacted
 VITE_PUBLIC_POSTHOG_KEY=redacted
@@ -36,10 +35,8 @@ GOOGLE_CLIENT_ID=redacted
 BREVO_API_KEY=redacted
 DEFAULT_SENDER_EMAIL=redacted
 DEFAULT_SENDER_NAME=redacted
-
 SUPABASE_URL=redacted
 SUPABASE_ANON_KEY=redacted
-
 JUDGE0_URL=redacted
 JWT_SECRET_KEY=redacted
 </code></pre>
