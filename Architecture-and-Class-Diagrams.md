@@ -11,7 +11,7 @@ For all existing arch diagrams, please only describe changes in your arch
 
 **Data Storage:** Relational data—including users, problems, test cases, and submissions—is managed securely using PostgreSQL and Supabase.
 
-<img width="429" height="421" alt="Captsone poster" src="https://github.com/user-attachments/assets/e801683c-a2bd-40ac-bc6b-bfc700be59e2" />
+<img width="450" height="421" alt="image" src="https://github.com/user-attachments/assets/404919d0-6af4-44f3-bb0b-51aede7861c0" />
 
 
 ## MVC Model
