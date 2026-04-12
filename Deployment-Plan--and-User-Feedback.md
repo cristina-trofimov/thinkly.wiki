@@ -1,6 +1,5 @@
 # Deployment Plan
-
-Our deployment strategy focused on delivering a stable, publicly accessible version of the application for user testing and feedback. The system is accessible via our domain, [thinklyscs.com](https://thinklyscs.com/).
+Our final deployment focused on delivering a stable version of the application for public use. The application still uses railway for backend and DB and Netlify for frontend. Since this release will allow the public (and stakeholders) to officially use the platform, we wanted to ensure all core functionality not only is fully implemented, but also works as expected without any issues. We also wanted to deploy a stable version to ensure that the transfer of the project to stakeholders is as easy and simple as possible. This included providing stakeholders with all relevant information regarding the project.
 
 ## Infrastructure
 
