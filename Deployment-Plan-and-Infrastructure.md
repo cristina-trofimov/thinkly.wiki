@@ -71,14 +71,6 @@ After deployment, verify the system’s stability and user accessibility:
 <li>[ ] Update team and stakeholders on team Discord  </li>
 <li>[ ] Send URL to alpha/beta users when applicable  </li>
 </ul>
-<h2>Rollback Strategy</h2>
-<p>In case of critical issues during any release phase:</p>
-<ol>
-<li><strong>Immediate Actions</strong>: Notify users, revert to previous stable deployment, document issue</li>
-<li><strong>Communication</strong>: Share post-mortem with stakeholders and timeline for fix</li>
-<li><strong>Recovery</strong>: Fix in staging, conduct regression testing, re-deploy the updated version</li>
-</ol>
-<hr>
 
 <html><head></head><body><h1>Deployment Diagram</h1>
 <img width="1201" height="1744" alt="image" src="https://github.com/user-attachments/assets/fb72191e-7367-4db4-b5ff-e8f24fde6727" />
