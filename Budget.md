@@ -72,6 +72,18 @@ Additionally, certain roles were only required during specific phases of the pro
 
 Taking these factors into account, the estimated professional equivalent effort is closer to **6 months of full-time development**, rather than 6–8 months. This adjusted timeline more accurately reflects the true distribution of workload and role involvement across the project lifecycle.
 
+The salaries information was based on:
+
+https://www.salaryexpert.com/salary/job/software-engineer-developer/canada/quebec/montreal
+
+https://www.salaryexpert.com/salary/job/devops-engineer/canada/quebec/montreal
+
+https://www.payscale.com/research/CA/Job=UX_Designer/Salary/6af4ca97/Montr%C3%A9al-QC
+
+https://www.payscale.com/research/CA/Job=Quality_Assurance_(QA)_Specialist/Salary/a29cb398/Montr%C3%A9al-QC
+
+https://www.payscale.com/research/CA/Job=Senior_Product_Manager/Salary/c0bd2d30/Montr%C3%A9al-QC
+
 | Category | Description | Annual Salary (CAD, Montréal) | Estimated Cost for Project |
 |-----------|-------------|-------------------------------|------------------------|
 | Frontend Development | React/Next.js app with ShadCN UI, user dashboard, competition page, and forum integration (2 devs × 6 months) | ~$110,000 × 2 | ~$110,000 |
