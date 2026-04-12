@@ -185,7 +185,8 @@ This sequence shows how a user engages with the AlgoTime workshotmode, from logg
 
 This sequence demonstrates how an administrator manipulates questions in the system.
 
-<img width="500" height="600" alt="SOEN490_diagrams-Sequence Diagram-AdminManipulatingQuestion drawio" src="https://github.com/user-attachments/assets/6f77db5c-cd6a-4d0d-a284-5765592a72cc"/>
+<img width="733" height="773" alt="image" src="https://github.com/user-attachments/assets/99f04948-bc2d-4257-807c-632b5a228c2f" />
+
 
 | Step | Description |
 |---------|--------------|
