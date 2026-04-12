@@ -27,7 +27,7 @@ Our project is built using a clear, standard structure. We split everything into
 This diagram illustrates the key entities and relationships that define our system’s core structure.
 Since our project is built with a backend framework that doesn’t heavily rely on object-oriented classes, a traditional class diagram isn’t that applicable. Instead, we use a domain model to visually represent the system’s main components and how they interact.
 <img width="1633" height="800" alt="image" src="https://github.com/user-attachments/assets/5dec4687-b4bf-4ed3-a8c2-bbc3819ae5eb" />
-
+\* right-click on the image, and then choose "open in a new tab" to see the non-squished image
 
 
 
@@ -108,7 +108,7 @@ This diagram extends the participant flow by including additional functionalitie
 This diagram represents the **relational schema** and ORM model design for the platform’s backend database.  
 It captures entities related to **users**, **competitions**, **questions**, and **activity tracking**, as well as relationships for **authentication**, **preferences**, and **stats**.
 <img width="2602" height="846" alt="image" src="https://github.com/user-attachments/assets/8dfd278b-2e86-4f02-bdf2-8066e5f58ad9" />
-
+\* right-click on the image, and then choose "open in a new tab" to see the non-squished image
 
 ###  User & Authentication Layer
 
