@@ -993,3 +993,13 @@ Julia, Oviya<br>
 
 **Action Items**
 - Finalize all of our tasks
+
+# Sunday April 12th
+Atendance: Brandon, Constance, Oviya, Midhurshaan, Boudour, Jackson
+Absent: Julia, Cristina, Nao, Lawrence
+Note taker: Constance 
+Notes:
+- Went over what is left for the porject
+- Went over the structure for 490 and completed the project before the release
+- Fixed the upload JSON bug (Brandon)
+- Fixed the genAI feature (Jackson's PR)
