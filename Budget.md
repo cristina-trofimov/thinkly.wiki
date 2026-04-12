@@ -64,7 +64,13 @@ For the **final capstone presentation**, an additional infrastructure cost was i
 
 # Hypothetical Employee / Consultant Cost Estimate
 
-The following breakdown estimates how much it would cost if this project were developed by professional consultants or employees in Montréal, instead of by students, over a period of **6 months**.
+The following breakdown estimates the cost of developing this project if it were carried out by professional consultants or full-time employees in Montréal.
+
+While the academic capstone spans approximately **8 months**, the actual development effort is not equivalent to full-time industry work. Team members contributed on a part-time basis alongside academic responsibilities, resulting in a lower effective development capacity.
+
+Additionally, certain roles were only required during specific phases of the project. For example, responsibilities such as DevOps and deployment infrastructure were primarily introduced after the initial release milestone, rather than being active throughout the entire timeline.
+
+Taking these factors into account, the estimated professional equivalent effort is closer to **6 months of full-time development**, rather than 6–8 months. This adjusted timeline more accurately reflects the true distribution of workload and role involvement across the project lifecycle.
 
 | Category | Description | Annual Salary (CAD, Montréal) | Estimated Cost for Project |
 |-----------|-------------|-------------------------------|------------------------|
