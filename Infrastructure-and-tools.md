@@ -242,7 +242,7 @@ next-themes provides system preference detection, theme persistence, and smooth 
 
 | Category | Tool | Primary Purpose |
 |----------|------|-----------------|
-| **Cloud** | Railway | Backend & Judge0 hosting |
+| **Cloud** | Railway | Backend |
 | **Cloud** | Vercel | Frontend deployment |
 | **Database** | PostgreSQL | Relational data storage |
 | **Backend** | FastAPI | REST API framework |
