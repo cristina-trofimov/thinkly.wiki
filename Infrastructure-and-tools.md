@@ -68,10 +68,6 @@ These libraries handle communication with external services like Judge0, Google 
 **Purpose**: Environment variable management for configuration.  
 Python-dotenv loads configuration from `.env` files into environment variables, keeping sensitive data like API keys, database credentials, and JWT secrets out of source code and enabling different configurations for development, testing, and production.
 
-### NumPy & Pandas
-**Purpose**: Data manipulation and numerical computing libraries.  
-NumPy provides efficient array operations for scoring calculations, while Pandas offers powerful data structures (DataFrames) for analyzing competition results, generating reports, and processing bulk user data with SQL-like operations.
-
 ### Pytest & pytest-cov
 **Purpose**: Testing framework and coverage reporting for backend.  
 Pytest provides a simple yet powerful testing framework with fixtures, parametrization, and plugins, while pytest-cov measures code coverage to ensure comprehensive test suites that catch bugs before deployment.
@@ -119,10 +115,6 @@ React Table provides sorting, filtering, pagination, column resizing, and row se
 ### React Hook Form
 **Purpose**: Performant form validation library with minimal re-renders.  
 React Hook Form manages form state, validation rules (via Zod schemas), and error handling with excellent performance by reducing unnecessary component re-renders, making login/signup forms fast and providing great user experience with inline validation.
-
-### Zod
-**Purpose**: TypeScript-first schema validation library.  
-Zod defines runtime validation schemas that infer TypeScript types, ensuring form inputs, API responses, and user data match expected formats with type-safe error handling, catching data inconsistencies before they cause bugs.
 
 ### Axios
 **Purpose**: Promise-based HTTP client for API requests.  
@@ -215,26 +207,6 @@ Railway provides encrypted environment variable storage accessible only to deplo
 ### Certifi & urllib3
 **Purpose**: SSL/TLS certificate validation and HTTP client libraries.  
 These libraries ensure secure HTTPS connections to external APIs by validating SSL certificates, preventing man-in-the-middle attacks, and providing reliable HTTP connection pooling for efficient API communication.
-
----
-
-## Development Utilities
-
-### python-dateutil & pytz
-**Purpose**: Enhanced date/time handling and timezone support.  
-python-dateutil extends Python's datetime with relative deltas, flexible parsing, and recurrence rules, while pytz provides IANA timezone database for handling competitions across different timezones accurately.
-
-### class-variance-authority (CVA)
-**Purpose**: Utility for creating variant-based component styles.  
-CVA enables defining multiple component variants (sizes, colors, states) with TypeScript autocomplete, making it easy to create consistent, reusable component APIs like `<Button variant="primary" size="lg">` while maintaining type safety.
-
-### clsx & tailwind-merge
-**Purpose**: Utilities for conditional CSS class management.  
-clsx conditionally joins class names (e.g., active states), while tailwind-merge intelligently merges Tailwind classes resolving conflicts (e.g., `px-4 px-2` → `px-2`), essential for component libraries where users pass custom classes.
-
-### next-themes
-**Purpose**: Theme management library for dark mode support.  
-next-themes provides system preference detection, theme persistence, and smooth transitions between light/dark modes without flashing, enhancing user experience by respecting OS-level appearance preferences.
 
 ---
 
