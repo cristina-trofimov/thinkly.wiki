@@ -5,7 +5,7 @@ For all existing arch diagrams, please only describe changes in your arch
 
 ## Architectural Model
 
-**Presentation Layer:** A TypeScript-based Web UI hosted on Netlify handles the user-facing coding environment, chat, and leaderboards.
+**Presentation Layer:** A JavaScript-based Web UI hosted on Netlify handles the user-facing coding environment, chat, and leaderboards.
 
 **Application Layer:** A core Python API processes business logic via REST and safely dispatches unvalidated user code to isolated, language-specific execution sandboxes (Python, Java, C++, JS/TS).
 
