@@ -1,13 +1,12 @@
 > What knowledge were you missing? How did you acquire the knowledge?
 1. As a team we need to learn about system architecture and different cloud services. 
-- Nao did an in depth research and then presented her findings to the rest of the team. See [issue #6](https://github.com/cristina-trofimov/thinkly/issues/6) for details.
+- Nao did an in depth research and then presented her findings to the rest of the team. See [issue #6](https://github.com/cristina-trofimov/thinkly/issues/6) for details. Knowledge was acquired by using resources such as Youtube, StackOverflow, LLMs, the cloud services' websites and comparing the results.
 
 2. Self-hosting
-- Self-hosting our own server (for Judge0) and linking it to a domain name so that it is accessible from anywhere on the internet was another skill acquired during this project.
+- Constance looked into self-hosting our own server (for Judge0) and linking it to a domain name so that it is accessible from anywhere on the internet via CLoudFlare. Knowledge was acquired through the CloudFlare website and online tutorials/videos.
 
 3. Design
-- We researched similar competitive programming platforms to model Thinkly’s interface and experience.
-- Analyzed LeetCode, HackerRank, and CodeSignal for layout, problem workflows, and leaderboard design.
+- We were missing knowledge on how coding website such as Leetcode CodeChef, etc. really worked in the backscenes. We analyzed LeetCode, HackerRank, and CodeSignal for layout, problem workflows, and leaderboard design.
 
 4. Budget Planning & Cloud Pricing
 - We had to research pricing models for hosting services (Railway, Vercel, PostgreSQL storage).
@@ -30,15 +29,13 @@
   - Looked at backend caching with Redis
   - Looked at Asynchronous Job Queue with Celery
 
-9. integration of Google authentification
+9. Integration of Google authentification
 - Cristina looked into different sources on the correct process to integrate Google authentification with our app
-    - The main source was this vide : https://www.youtube.com/watch?v=4ExQYRCwbzw
+    - The main source was this video : https://www.youtube.com/watch?v=4ExQYRCwbzw
     - Some missing points were completed in this article : https://blog.futuresmart.ai/integrating-google-authentication-with-fastapi-a-step-by-step-guide
 
 10. Storage Architecture
-- PostgreSQL is designed for structured relational data — questions, riddles, users, competitions, and metadata. It is **not optimized** for storing large binary or text assets.
-- **Object storage** (S3, R2, Supabase Storage) solves this. The database stores only a reference path; the file lives elsewhere — cheap, scalable, and CDN-backed.
-- We chose **Supabase Storage** because it integrates directly with our existing Railway PostgreSQL setup and minimises backend work — even though R2 is slightly cheaper at large scale.
+- We were missing knowledge on architecture of storage. We compared solutions with some forums, tutorials, videos found online.
 
 11. Deployment Metrics
-- We needed verifiable numerical evidence: how many users engaged with the platform, which features they used, and how they progressed through key workflows. Basic server logs only show raw requests — they don't provide structured behavioural insights. We therefore learned to use PostHog
+- We needed verifiable numerical evidence: how many users engaged with the platform, which features they used, and how they progressed through key workflows. Basic server logs only show raw requests — they don't provide structured behavioural insights. We therefore learned to use PostHog.
