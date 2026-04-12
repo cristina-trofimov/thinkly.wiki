@@ -11,7 +11,7 @@ Suzie McDonald represents the engaged participant who is passionate about improv
 
 ## John Ross
 
-John Ross represents the new participant and beginner who is keen to learn but feels lost and isolated. Due to his unfamiliarity with programming and the current communication channels, he has a hard time finding peers, mentors, and centralized learning resources.
+John Ross represents the new participant and beginner who is keen to learn but feels lost. Due to his unfamiliarity with programming and the current communication channels, he has a hard time finding peers, mentors, and centralized learning resources.
 
 <img width="892" height="502" alt="Screenshot 2025-10-02 at 12 07 57 PM" src="https://github.com/user-attachments/assets/26da04bc-0370-44da-8940-a9f02186211b" />
 
