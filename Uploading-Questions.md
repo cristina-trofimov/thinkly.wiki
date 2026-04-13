@@ -232,55 +232,96 @@ Generate a DOWNLOADABLE JSON file.
 ## Complete JSON Example (Reference)
 
 ```json
-[
-  {
-    "question_name": "Two Sum",
-    "question_description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.",
-    "difficulty": "easy",
-    "tags": [
-      "array",
-      "hash-table"
-    ],
-    "testcases": [
-      {
-        "input_data": [[2, 7, 11, 15], 9],
-        "expected_output": [0, 1]
-      }
-    ],
-    "language_specific_properties": [
-      {
-        "language_name": "python",
-        "imports": "import json",
-        "preset_classes": "",
-        "preset_functions": "def from_json(data):\n    lines = data.strip().split('\\n')\n    return json.loads(lines[0]), json.loads(lines[1])\n\ndef to_json(res):\n    return json.dumps(sorted(res))",
-        "main_function": "if __name__ == '__main__':\n    twoSum()",
-        "template_code": "def twoSum(args):\n    nums, target = args\n    # Your code here\n    pass"
-      },
-      {
-        "language_name": "cpp",
-        "imports": "#include <vector>\n#include <unordered_map>\n#include <algorithm>\n#include <string>\n#include <sstream>",
-        "preset_classes": "",
-        "preset_functions": "using namespace std;\n\npair<vector<int>, int> from_json(string data) {\n    vector<int> nums;\n    size_t newline_pos = data.find('\\n');\n    string arrStr = data.substr(1, newline_pos - 2);\n    stringstream ss(arrStr);\n    string item;\n    while(getline(ss, item, ',')) nums.push_back(stoi(item));\n    int target = stoi(data.substr(newline_pos + 1));\n    return {nums, target};\n}\n\nstring to_json(vector<int> res) {\n    sort(res.begin(), res.end());\n    return \"[\" + to_string(res[0]) + \",\" + to_string(res[1]) + \"]\";\n}",
-        "main_function": "int main() {\n    twoSum();\n    return 0;\n}",
-        "template_code": "vector<int> twoSum(pair<vector<int>, int> args) {\n    vector<int> nums = args.first;\n    int target = args.second;\n    // Your code here\n    return {};\n}"
-      },
-      {
-        "language_name": "typescript",
-        "imports": "",
-        "preset_classes": "",
-        "preset_functions": "const from_json = (data: string) => {\n    const lines = data.trim().split('\\n');\n    return [JSON.parse(lines[0]), JSON.parse(lines[1])];\n}\n\nconst to_json = (res: number[]) => JSON.stringify(res.sort((a, b) => a - b))",
-        "main_function": "function main() {\n    twoSum();\n}\nmain();",
-        "template_code": "function twoSum(args: [number[], number]): number[] {\n    const [nums, target] = args;\n    // Your code here\n    return [];\n}"
-      },
-      {
-        "language_name": "csharp",
-        "imports": "using System;\nusing System.Collections.Generic;\nusing System.Text.Json;",
-        "preset_classes": "",
-        "preset_functions": "public Tuple<int[], int> FromJson(string data) {\n    string[] lines = data.Trim().Split('\\n');\n    int[] nums = JsonSerializer.Deserialize<int[]>(lines[0]);\n    int target = JsonSerializer.Deserialize<int>(lines[1]);\n    return Tuple.Create(nums, target);\n}\n\npublic string ToJson(int[] res) {\n    Array.Sort(res);\n    return JsonSerializer.Serialize(res);\n}",
-        "main_function": "public static void Main() {\n    TwoSum();\n}",
-        "template_code": "public int[] TwoSum(Tuple<int[], int> args) {\n    int[] nums = args.Item1;\n    int target = args.Item2;\n    // Your code here\n    return new int[0];\n}"
-      }
-    ]
-  }
-]
+[{
+  "question_name": "Missing Number",
+  "question_description": "Given an array nums containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array.",
+  "media": null,
+  "difficulty": "easy",
+  "language_specific_properties": [
+    {
+      "language_name": "JavaScript",
+      "imports": "const fs = require('fs');",
+      "preset_classes": "",
+      "preset_functions": "const from_json = (data) => JSON.parse(data);\nconst to_json = (res) => res.toString();",
+      "main_function": "const raw_input = fs.readFileSync(0, 'utf-8').trim();\nif (raw_input) {\n    const parsed_input = from_json(raw_input);\n    const result = missingNumber(parsed_input);\n    console.log(to_json(result));\n}",
+      "template_code": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar missingNumber = function(nums) {\n    // Your code here\n    return 0;\n};"
+    },
+    {
+      "language_name": "Python",
+      "imports": "import sys\nimport json\nfrom typing import List",
+      "preset_classes": "",
+      "preset_functions": "def from_json(data):\n    return json.loads(data)\n\ndef to_json(res):\n    return str(res)",
+      "main_function": "if __name__ == \"__main__\":\n    raw_input = sys.stdin.read().strip()\n    if raw_input:\n        parsed_input = from_json(raw_input)\n        result = missingNumber(parsed_input)\n        print(to_json(result))",
+      "template_code": "def missingNumber(nums: List[int]) -> int:\n    # Your code here\n    pass"
+    },
+    {
+      "language_name": "C++",
+      "imports": "#include <iostream>\n#include <vector>\n#include <string>\n#include <sstream>\n#include <algorithm>\n\nusing namespace std;",
+      "preset_classes": "",
+      "preset_functions": "vector<int> parseInput(string data) {\n    vector<int> res;\n    data.erase(remove(data.begin(), data.end(), '['), data.end());\n    data.erase(remove(data.begin(), data.end(), ']'), data.end());\n    data.erase(remove(data.begin(), data.end(), ' '), data.end());\n    if (data.empty()) return res;\n    stringstream ss(data);\n    string item;\n    while (getline(ss, item, ',')) {\n        res.push_back(stoi(item));\n    }\n    return res;\n}",
+      "main_function": "int main() {\n    string rawInput;\n    if (getline(cin, rawInput)) {\n        vector<int> nums = parseInput(rawInput);\n        Solution solution;\n        cout << solution.missingNumber(nums) << endl;\n    }\n    return 0;\n}",
+      "template_code": "class Solution {\npublic:\n    int missingNumber(vector<int>& nums) {\n        // Your code here\n        return 0;\n    }\n};"
+    },
+    {
+      "language_name": "Java",
+      "imports": "import java.io.*;\nimport java.util.*;",
+      "preset_classes": "",
+      "preset_functions": "class InputParser {\n    public static int[] from_json(String data) {\n        data = data.trim();\n        if (data.startsWith(\"[\")) data = data.substring(1);\n        if (data.endsWith(\"]\")) data = data.substring(0, data.length() - 1);\n        if (data.isEmpty()) return new int[0];\n        String[] parts = data.split(\",\");\n        int[] res = new int[parts.length];\n        for (int i = 0; i < parts.length; i++) {\n            res[i] = Integer.parseInt(parts[i].trim());\n        }\n        return res;\n    }\n}",
+      "main_function": "public class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));\n        String rawInput = reader.readLine();\n        if (rawInput != null && !rawInput.trim().isEmpty()) {\n            int[] nums = InputParser.from_json(rawInput);\n            Solution solution = new Solution();\n            System.out.println(solution.missingNumber(nums));\n        }\n    }\n}",
+      "template_code": "class Solution {\n    public int missingNumber(int[] nums) {\n        // Your code here\n        return 0;\n    }\n}"
+    }
+  ],
+  "tags": [
+    "array",
+    "math",
+    "bit-manipulation"
+  ],
+  "testcases": [
+    {
+      "input_data": [
+        3,
+        0,
+        1
+      ],
+      "expected_output": 2
+    },
+    {
+      "input_data": [
+        0,
+        1
+      ],
+      "expected_output": 2
+    },
+    {
+      "input_data": [
+        9,
+        6,
+        4,
+        2,
+        3,
+        5,
+        7,
+        0,
+        1
+      ],
+      "expected_output": 8
+    },
+    {
+      "input_data": [
+        0
+      ],
+      "expected_output": 1
+    },
+    {
+      "input_data": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_output": 0
+    }
+  ]
+}
+  ]
 ```
