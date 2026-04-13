@@ -19,15 +19,15 @@ This document outlines the JSON structure required to add new coding challenges 
 
 Each object inside the `testcases` array represents a single execution run and must contain:
 
-* **`input_data` (String):** A **single string** representing the complete standard input for the test case. Multiple arguments should be separated by newlines (`\n`) or spaces, exactly as they would appear in a raw text file or `stdin`.
-* **`expected_output` (String):** The correct answer the user's function must return, formatted as a string.
+* **`input_data` (any JSON native type):** A **JSON native type** representing the complete standard input for the test case.
+* **`expected_output` (any JSON native type):** The correct answer the user's function must return, formatted as a JSON native type.
 
 **Example:**
 ```json
 "testcases": [
   {
-    "input_data": "[2, 7, 11, 15]\n9",
-    "expected_output": "[0, 1]"
+    "input_data": [[2, 7, 11, 15], true],
+    "expected_output": { "color": "green" }
   }
 ]
 ```
@@ -243,8 +243,8 @@ Generate a DOWNLOADABLE JSON file.
     ],
     "testcases": [
       {
-        "input_data": "[2, 7, 11, 15]\n9",
-        "expected_output": "[0, 1]"
+        "input_data": [[2, 7, 11, 15], 9],
+        "expected_output": [0, 1]
       }
     ],
     "language_specific_properties": [
