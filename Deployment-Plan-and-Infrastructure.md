@@ -142,7 +142,121 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 | 2026-03-11 16:11:27 | `ALTER TABLE` | `most_recent_submission`| `DROP CONSTRAINT uix_most_recent_submission` |
 | 2026-04-3  05:47:84| `CREATE TABLE` | `long_term_statistics` | Created (not in deployment logs, first used 2026-04-13, but errors show column mismatch) |
 
+# 📊 Supabase Usage Analysis
 
+## 🧾 Plan Overview
+- **Plan:** Free Plan  
+- **Billing Period:** 28 Mar 2026 – 28 Apr 2026  
+- **Projects:** 1 (j-ackamir's Project)
+
+---
+
+## 💾 Storage Usage
+
+- **Storage Size:** 0.064 GB (~64 MB)
+- **Database Size:** 0.027 GB (~27 MB)
+
+### 📌 Analysis
+- Usage is **very low** relative to free tier limits.
+- Database is lightweight → likely early-stage or MVP.
+- Storage includes files (images, uploads, etc.) but still minimal.
+
+---
+
+## 🌐 Network Usage
+
+### 📤 Egress (Outbound Data)
+- **Total Egress:** 0.003 GB (~3 MB)
+- **Cached Egress:** 0.013 GB (~13 MB)
+
+### 📊 Daily Activity Insights
+- Peak usage observed on **April 2**:
+  - Storage Egress: ~3.027 MB
+  - Cached Egress: ~12.374 MB
+
+- Other days:
+  - Minimal traffic (~66 KB – 132 KB)
+
+### 📌 Analysis
+- Traffic is **extremely low and sporadic**
+- Likely usage:
+  - Testing
+  - Small API calls
+  - Limited frontend interaction
+
+- Cached egress > direct egress:
+  - Indicates **good caching efficiency**
+  - Most requests are served from cache (CDN benefit)
+
+---
+
+## 📈 Storage Trends
+
+- **Average Storage per Day:** ~65.679 MB
+- Storage remains **stable across days**
+
+### 📌 Analysis
+- No significant data growth
+- No heavy uploads or scaling yet
+- Consistent footprint → predictable usage
+
+---
+
+## ⚠️ Limits & Risk
+
+- Free plan includes:
+  - ~500 MB database limit
+  - Limited bandwidth
+
+### 📌 Current Status
+- You are using:
+  - ~5% of DB limit
+  - ~13% of storage (approx)
+
+👉 **No immediate risk of hitting limits**
+
+---
+
+## 🧠 Overall Assessment
+
+### ✅ Strengths
+- Very low resource usage → cost efficient
+- Stable storage footprint
+- Good caching behavior
+- No scaling bottlenecks yet
+
+### ⚠️ Weaknesses
+- Low traffic → product likely not in active use
+- No stress on system → performance untested at scale
+
+---
+
+## 🚀 Recommendations
+
+### 1. Prepare for Growth
+- Add monitoring (queries/sec, latency)
+- Track API usage patterns
+
+### 2. Optimize Early
+- Structure DB indexes now (before scaling)
+- Normalize or denormalize depending on use case
+
+### 3. Simulate Load
+- Test with:
+  - Concurrent users
+  - Bulk reads/writes
+
+### 4. Plan Upgrade Trigger
+Upgrade from Free Plan when:
+- DB size > 300–400 MB
+- Egress spikes (real users onboarded)
+- Need for reliability / SLA
+
+---
+
+## 🧩 Key Takeaway
+
+> Your Supabase usage reflects an **early-stage / development environment** with minimal load, stable storage, and efficient caching — ideal for iteration but not yet production-scale.
 
 # Deployment History (Netlify)
 
