@@ -45,7 +45,7 @@ SUPABASE_ANON_KEY=redacted
 JUDGE0_URL=redacted
 JWT_SECRET_KEY=redacted
 ```
-# Deployment History
+# Deployment History (Railway) 
 
 | # | Date & Time | Status | Commit Hash | Message |
 | :--- | :--- | :--- | :--- | :--- |
@@ -142,7 +142,118 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 | 2026-03-11 16:11:27 | `ALTER TABLE` | `most_recent_submission`| `DROP CONSTRAINT uix_most_recent_submission` |
 | 2026-04-3  05:47:84| `CREATE TABLE` | `long_term_statistics` | Created (not in deployment logs, first used 2026-04-13, but errors show column mismatch) |
 
+
+
+# Deployment History (Netlify)
+
+| Deploy ID | Date | Status | Branch |
+|-----------|------|--------|--------|
+| 69dc2fcf9d2b3d0008bd156c | 04/12/2026 19:50:39 | ready | main |
+| 69da9edcb2dfa60008ceeca6 | 04/11/2026 15:19:56 | ready | main |
+| 69da961a5c4c1200085a0d3a | 04/11/2026 14:42:34 | ready | main |
+| 69d9aa678b688c00087bcdbb | 04/10/2026 21:56:55 | error | main |
+| 69d964fa209bee00080a2ac4 | 04/10/2026 17:00:42 | ready | main |
+| 69d19999f768f500083a6eb3 | 04/04/2026 19:07:05 | ready | main |
+| 69ce01469451ad0008afd7c2 | 04/02/2026 01:40:22 | ready | main |
+| 69cdfeeab6c36c00097667d1 | 04/02/2026 01:30:18 | ready | fix-google-sign-in-button-ui |
+| 69cdfee8e267fc000896a09e | 04/02/2026 01:30:16 | ready | fix-google-sign-in-button-ui |
+| 69cdfbf178803d0008bde510 | 04/02/2026 01:17:37 | ready | fix-google-sign-in-button-ui |
+| 69cdfb08ab7bdd00080059d6 | 04/02/2026 01:13:44 | ready | fix-google-sign-in-button-ui |
+| 69cdf688d8c98000084de241 | 04/02/2026 00:54:32 | ready | main |
+| 69cdf415be69900008dc8f3b | 04/02/2026 00:44:05 | ready | fix-google-sign-in-button-ui |
+| 69cdf413bbe9ca0008f2305a | 04/02/2026 00:44:03 | ready | fix-google-sign-in-button-ui |
+| 69cdef409099e100088f96a2 | 04/02/2026 00:23:28 | ready | fix-google-sign-in-button-ui |
+| 69cdef3debf1cd0008640f9d | 04/02/2026 00:23:25 | ready | fix-google-sign-in-button-ui |
+| 69cdeb6fb6c36c000971baab | 04/02/2026 00:07:11 | ready | fix-google-sign-in-button-ui |
+| 69cdeaf006e9230008cde145 | 04/02/2026 00:05:04 | ready | fix-google-sign-in-button-ui |
+| 69cde99a14c184000853b2d6 | 04/01/2026 23:59:22 | ready | main |
+| 69cde4529099e100088dab12 | 04/01/2026 23:36:50 | ready | 430-refresh-token-not-intercepted |
+| 69cde44ffbc7e9000812dffa | 04/01/2026 23:36:47 | ready | 430-refresh-token-not-intercepted |
+| 69cde26c342f960008a3d43d | 04/01/2026 23:28:44 | ready | 430-refresh-token-not-intercepted |
+| 69cde26a9099e100088da1a4 | 04/01/2026 23:28:42 | ready | 430-refresh-token-not-intercepted |
+| 69cde0a369d89500086be860 | 04/01/2026 23:21:07 | ready | 430-refresh-token-not-intercepted |
+| 69cde0a11aa7730008f11379 | 04/01/2026 23:21:05 | ready | 430-refresh-token-not-intercepted |
+| 69cddefdb6c36c00096d6059 | 04/01/2026 23:14:05 | ready | 430-refresh-token-not-intercepted |
+| 69cddefb06e9230008cc9e94 | 04/01/2026 23:14:03 | ready | 430-refresh-token-not-intercepted |
+| 69cddd2b503fe40008874c93 | 04/01/2026 23:06:19 | ready | 430-refresh-token-not-intercepted |
+| 69cddcd114c184000851c809 | 04/01/2026 23:04:49 | ready | 430-refresh-token-not-intercepted |
+| 69cdcfe30ae19900087b748f | 04/01/2026 22:09:39 | ready | 430-refresh-token-not-intercepted |
+| 69cdc577c90ff80008774aee | 04/01/2026 21:25:11 | ready | main |
+| 69cd8399edb6750008b817ca | 04/01/2026 16:44:09 | ready | fix-judge0-submission |
+| 69cd8397b6c36c00095c3cfb | 04/01/2026 16:44:07 | ready | fix-judge0-submission |
+| 69cd76f06d3a9700081b0a73 | 04/01/2026 15:50:08 | ready | fix-judge0-submission |
+| 69cd76eded8290000829ad8d | 04/01/2026 15:50:05 | ready | fix-judge0-submission |
+| 69cd6ceb78803d0008a2684a | 04/01/2026 15:07:23 | ready | main |
+| 69cd6a9914c1840008ff424d | 04/01/2026 14:57:29 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd6a96a1acc900088029c1 | 04/01/2026 14:57:26 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd62c9c90ff8000860f574 | 04/01/2026 14:24:09 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd62c74dbed80008758c99 | 04/01/2026 14:24:07 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd62bf78da9f00084c50d9 | 04/01/2026 14:23:59 | ready | fix-judge0-submission |
+| 69cd6023af100d00083e500b | 04/01/2026 14:12:51 | ready | fix-judge0-submission |
+| 69cd5f2e503fe400086e838f | 04/01/2026 14:08:46 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd5f2ced82900008230a1d | 04/01/2026 14:08:44 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd5e5a9a34030008d59cf0 | 04/01/2026 14:05:14 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd5e5998caae0008ebd883 | 04/01/2026 14:05:13 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd5534c0dfd700091f0a48 | 04/01/2026 13:26:12 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd553152d5490008b69122 | 04/01/2026 13:26:09 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd4efdc5ed0400083dcc91 | 04/01/2026 12:59:41 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd47b7be29130008f7bedb | 04/01/2026 12:28:39 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd45d448514a00083b8362 | 04/01/2026 12:20:36 | ready | fix-judge0-submission |
+| 69cd453c40fb6f000897645f | 04/01/2026 12:18:04 | ready | fix-judge0-submission |
+| 69cd440cd8f0ae000894f070 | 04/01/2026 12:13:00 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cd3dce913b5b00095c37d6 | 04/01/2026 11:46:22 | ready | fix-judge0-submission |
+| 69cc562c60ba2600086f5d4e | 03/31/2026 19:18:04 | ready | fix-judge0-submission |
+| 69cc2b169320cf0008c9d293 | 03/31/2026 16:14:14 | error | Documentation-QuestionUpload |
+| 69cc2b146073ce0008a839a1 | 03/31/2026 16:14:12 | error | Documentation-QuestionUpload |
+| 69cc26fd24657200087d08d9 | 03/31/2026 15:56:45 | ready | Documentation-QuestionUpload |
+| 69cc26fbeb3eba0008670758 | 03/31/2026 15:56:43 | ready | Documentation-QuestionUpload |
+| 69cc19e48b26590008124c81 | 03/31/2026 15:00:52 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cc16c8f078470008285e8f | 03/31/2026 14:47:36 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cc1331ae6ef500083d90db | 03/31/2026 14:32:17 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cc1265fdbac50008a85be4 | 03/31/2026 14:28:53 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cc0e5140990d0009eeeeb7 | 03/31/2026 14:11:29 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cc02ebd694080008545919 | 03/31/2026 13:22:51 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cbfc7deaeffa0008184470 | 03/31/2026 12:55:25 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69cbf0cba5008e0008d5b103 | 03/31/2026 12:05:31 | ready | feat/425-fix-skeleton-ui-enhancements |
+| 69caeff2e0f9cf000897a6e8 | 03/30/2026 17:49:38 | ready | fix-leaderboard |
+| 69cac6f10e0dc70008ec2e62 | 03/30/2026 14:54:41 | ready | Documentation-QuestionUpload |
+| 69cac6ef9e66d50008d32a35 | 03/30/2026 14:54:39 | ready | Documentation-QuestionUpload |
+| 69cac3cad48a8e000876cc0c | 03/30/2026 14:41:14 | ready | Documentation-QuestionUpload |
+| 69cac3c75d470e0008d31a2d | 03/30/2026 14:41:11 | ready | Documentation-QuestionUpload |
+| 69cac32245be5000074373ac | 03/30/2026 14:38:26 | ready | Documentation-QuestionUpload |
+| 69cac31ffacb180008701190 | 03/30/2026 14:38:23 | ready | Documentation-QuestionUpload |
+| 69cac0d7726eac0008eb6fa1 | 03/30/2026 14:28:39 | ready | Documentation-QuestionUpload |
+| 69cac0d46b32f900086c7d1f | 03/30/2026 14:28:36 | ready | Documentation-QuestionUpload |
+| 69ca942223cd3e0008a5091c | 03/30/2026 11:17:54 | ready | main |
+| 69c9fe88429d090008714c2c | 03/30/2026 00:39:36 | ready | fix/423-fix-managequestions-skeleton |
+| 69c9fe8661291400084bd958 | 03/30/2026 00:39:34 | ready | fix/423-fix-managequestions-skeleton |
+| 69c9fca31a9e6f0008c6ef12 | 03/30/2026 00:31:31 | ready | main |
+| 69c9f9f658ac790008da277e | 03/30/2026 00:20:06 | ready | fix/423-fix-managequestions-skeleton |
+| 69c9f98835f4a00008fcf5c1 | 03/30/2026 00:18:16 | ready | fix/423-fix-managequestions-skeleton |
+| 69c9f83593e9bb00081b2bf0 | 03/30/2026 00:12:37 | ready | cristina/quick-fix |
+| 69c9f83336e3b30008987756 | 03/30/2026 00:12:35 | ready | cristina/quick-fix |
+| 69c9f4791674860008253888 | 03/29/2026 23:56:41 | ready | cristina/quick-fix |
+| 69c9f477f8b5c100081be262 | 03/29/2026 23:56:39 | ready | cristina/quick-fix |
+| 69c9eb451edbb100082b26e3 | 03/29/2026 23:17:25 | ready | cristina/quick-fix |
+| 69c9eb42a44afe0008d0023a | 03/29/2026 23:17:22 | ready | cristina/quick-fix |
+| 69c9e6ba723cc50008032455 | 03/29/2026 22:58:02 | ready | hosting |
+| 69c9df7ebeb0360008d590b5 | 03/29/2026 22:27:10 | ready | main |
+| 69c9cd7261291400076d127f | 03/29/2026 21:10:10 | error | main |
+| 69c9c81721735500089cf942 | 03/29/2026 20:47:19 | ready | main |
+| 69c9be441a9e6f0008d3c81d | 03/29/2026 20:05:24 | ready | main |
+| 69c9a4d1f8b5c1000812dffc | 03/29/2026 18:16:49 | ready | main |
+| 69c94d64429d0900085beac5 | 03/29/2026 12:03:48 | ready | main |
+| 69c8044516748600086d2e22 | 03/28/2026 12:39:33 | ready | main |
+| 69c7e5558f65c6000874a33d | 03/28/2026 10:27:33 | error | main |
+| 69c6efbee1ace20008797249 | 03/27/2026 16:59:42 | ready | main |
+| 69c68ea0a881dc0009f48067 | 03/27/2026 10:05:20 | ready | main |
+| 69c5bdf446a63f00082e0139 | 03/26/2026 19:15:00 | ready | main |
+ 
 ---
+
+
+**Total:** 100 deployments 
+
 
 ### Key Issues Found
 
