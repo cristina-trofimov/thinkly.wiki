@@ -142,34 +142,40 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 | 2026-03-11 16:11:27 | `ALTER TABLE` | `most_recent_submission`| `DROP CONSTRAINT uix_most_recent_submission` |
 | 2026-04-3  05:47:84| `CREATE TABLE` | `long_term_statistics` | Created (not in deployment logs, first used 2026-04-13, but errors show column mismatch) |
 
-# 📊 Supabase Usage Analysis
+## Some Railways metrics
 
-## 🧾 Plan Overview
+<img width="1544" height="740" alt="image" src="https://github.com/user-attachments/assets/35f0ca20-cb99-44da-a258-5e9988d1dae4" />
+<img width="1500" height="605" alt="image" src="https://github.com/user-attachments/assets/9eed3bcb-c886-4f79-b288-c362c854243f" />
+<img width="1519" height="629" alt="image" src="https://github.com/user-attachments/assets/a2e2aac9-b2a0-4120-893c-b2fd20491011" />
+
+# Supabase Usage Analysis
+
+## Plan Overview
 - **Plan:** Free Plan  
 - **Billing Period:** 28 Mar 2026 – 28 Apr 2026  
 - **Projects:** 1 (j-ackamir's Project)
 
 ---
 
-## 💾 Storage Usage
+## Storage Usage
 
 - **Storage Size:** 0.064 GB (~64 MB)
 - **Database Size:** 0.027 GB (~27 MB)
 
-### 📌 Analysis
+### Analysis
 - Usage is **very low** relative to free tier limits.
 - Database is lightweight → likely early-stage or MVP.
 - Storage includes files (images, uploads, etc.) but still minimal.
 
 ---
 
-## 🌐 Network Usage
+## Network Usage
 
-### 📤 Egress (Outbound Data)
+### Egress (Outbound Data)
 - **Total Egress:** 0.003 GB (~3 MB)
 - **Cached Egress:** 0.013 GB (~13 MB)
 
-### 📊 Daily Activity Insights
+### Daily Activity Insights
 - Peak usage observed on **April 2**:
   - Storage Egress: ~3.027 MB
   - Cached Egress: ~12.374 MB
@@ -177,7 +183,7 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 - Other days:
   - Minimal traffic (~66 KB – 132 KB)
 
-### 📌 Analysis
+### Analysis
 - Traffic is **extremely low and sporadic**
 - Likely usage:
   - Testing
@@ -190,48 +196,47 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 
 ---
 
-## 📈 Storage Trends
+## Storage Trends
 
 - **Average Storage per Day:** ~65.679 MB
 - Storage remains **stable across days**
 
-### 📌 Analysis
+### Analysis
 - No significant data growth
 - No heavy uploads or scaling yet
 - Consistent footprint → predictable usage
 
 ---
 
-## ⚠️ Limits & Risk
+## Limits & Risk
 
 - Free plan includes:
   - ~500 MB database limit
   - Limited bandwidth
 
-### 📌 Current Status
+### Current Status
 - You are using:
   - ~5% of DB limit
   - ~13% of storage (approx)
-
-👉 **No immediate risk of hitting limits**
+**No immediate risk of hitting limits**
 
 ---
 
-## 🧠 Overall Assessment
+## Overall Assessment
 
-### ✅ Strengths
+### Strengths
 - Very low resource usage → cost efficient
 - Stable storage footprint
 - Good caching behavior
 - No scaling bottlenecks yet
 
-### ⚠️ Weaknesses
+### Weaknesses
 - Low traffic → product likely not in active use
 - No stress on system → performance untested at scale
 
 ---
 
-## 🚀 Recommendations
+## Recommendations
 
 ### 1. Prepare for Growth
 - Add monitoring (queries/sec, latency)
@@ -254,9 +259,9 @@ Upgrade from Free Plan when:
 
 ---
 
-## 🧩 Key Takeaway
+## Key Takeaway
 
-> Your Supabase usage reflects an **early-stage / development environment** with minimal load, stable storage, and efficient caching — ideal for iteration but not yet production-scale.
+> Our Supabase usage reflects an **early-stage / development environment** with minimal load, stable storage, and efficient caching ideal for iteration but not yet production-scale.
 
 # Deployment History (Netlify)
 
