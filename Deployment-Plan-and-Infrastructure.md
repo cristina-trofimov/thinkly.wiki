@@ -12,8 +12,8 @@
 | Environment  | Frontend                   | Backend                   | Database             | Judge0           | Purpose                                      |
 |-------------|----------------------------|----------------------------|----------------------|------------------|----------------------------------------------|
 | Development | Local (npm dev)           | Local                     | Local PostgreSQL     | Local Docker     | Developer testing                            |
-| Staging     | Netlify Branch Deploy     | Railway.app (staging)     | Railway PostgreSQL   | Railway Container| Pre-production & user acceptance testing     |
-| Production  | Netlify                  | Railway.app (production)  | Railway PostgreSQL   | Railway Container| Live application ready for use               |
+| Staging     | Netlify Branch Deploy     | Railway.app (staging)     | Railway PostgreSQL & Supabase Bucket  | Railway Container| Pre-production & user acceptance testing     |
+| Production  | Netlify                  | Railway.app (production)  | Railway PostgreSQL &  Supabase Bucket  | Railway Container| Live application ready for use               |
 
 ## Environment Variables Management
 
@@ -225,7 +225,7 @@ Based on the comprehensive log search, here is the complete list of ALL relevant
 
 | Deploy ID | Date | Status | Branch |
 |-----------|------|--------|--------|
-| 69dc2fcf9d2b3d0008bd156c | 04/12/2026 19:50:39 | ready | main |
+| 69dc2fcf9d2b3d0008bd156c | 04/12/2026 19:50:39 | active | main |
 | 69da9edcb2dfa60008ceeca6 | 04/11/2026 15:19:56 | ready | main |
 | 69da961a5c4c1200085a0d3a | 04/11/2026 14:42:34 | ready | main |
 | 69d9aa678b688c00087bcdbb | 04/10/2026 21:56:55 | error | main |
